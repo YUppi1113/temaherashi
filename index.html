@@ -41,7 +41,7 @@ b,strong{font-weight:700;color:var(--k)}
 @media(min-width:1400px){.wrap{padding-inline:24px}}
 .vh{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 :focus-visible{outline:3px solid var(--b);outline-offset:3px}
-h1,h2,h3,h4,.lead,.l1,.l2,.kh,.kv,.tab,.sq li,.cl,.sv-h,.ban b,.cend b,.n1,.n2,.n3,.nx,.ag-band p,.pzh,.red,.q,.bar,.pc p,.qa h3,.fcv span,.ban2 p{word-break:auto-phrase}
+h1,h2,h3,h4,.lead,.l1,.l2,.kh,.kv,.tab,.sq li,.cl,.sv-h,.ban b,.cend b,.n1,.n2,.n3,.nx,.ag-band p,.pzh,.red,.q,.bar,.pc p,.qa h3,.fcv span,.ban2 p,.cft dt{word-break:auto-phrase}
 p,li,dd{text-wrap:pretty}
 .hl{background:linear-gradient(transparent 8%,var(--y) 8%,var(--y) 92%,transparent 92%);padding:0 2px}
 .bl{color:var(--b);font-weight:700}
@@ -1040,6 +1040,24 @@ p,li,dd{text-wrap:pretty}
 .ferr b{color:var(--r);display:block}
 .ferr ul{margin:6px 0 0;padding-left:1.2em;font-size:15px}
 .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.cf,.done{outline:none}
+.cf[hidden]{display:none}
+.cf .subh{display:table;margin-bottom:14px}
+.cfl{margin-bottom:16px;color:var(--k)}
+.cft{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);border-top:1px dotted var(--g5)}
+.cft dt{background:var(--m);color:#fff;font-weight:700;line-height:1.5;padding:13px 14px;border-bottom:3px solid #fff}
+.cft dd{color:var(--k);padding:13px 0 13px clamp(14px,2vw,24px);border-bottom:1px dotted var(--g5);white-space:pre-wrap;overflow-wrap:anywhere}
+.cfn{list-style:none;display:grid;gap:4px;margin-top:16px;font-size:14px;line-height:1.75;color:var(--m)}
+.cfn li{padding-left:1.3em;text-indent:-1.3em}
+.cfn li::before{content:"※ "}
+.cfb{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 20px;margin-top:26px}
+.btn.bk{min-height:64px}
+.btn.bk::after{display:none}
+.btn.bk::before{content:"";width:0;height:0;border-right:8px solid currentColor;border-block:5px solid transparent}
+#ferr2{margin-top:16px}
+@media(max-width:700px){.cft{grid-template-columns:minmax(0,1fr)}.cft dt{border-bottom:0;margin-top:10px;padding:9px 12px}.cft dd{padding:10px 0 14px}.cfb .btn{width:100%}}
+.cpn{max-width:36em;margin:14px auto 0!important;font-size:15px;color:var(--k)}
+.cpn[hidden]{display:none}
 .done{text-align:center;padding:clamp(10px,2vw,24px) 0}
 .done[hidden]{display:none}
 .done svg{width:64px;height:64px;color:var(--b);margin:0 auto 14px}
@@ -1064,7 +1082,7 @@ p,li,dd{text-wrap:pretty}
 
     <div class="fbox">
       <form id="cform" action="https://formsubmit.co/yutowork1113@gmail.com" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="【てまへらし】新しいご相談"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="【てまへらし】新しいご相談"><input type="hidden" name="_template" value="table"><input type="hidden" name="_autoresponse" value="てまへらしにご相談いただき、ありがとうございます。以下の内容でお申し込みを受け付けました。内容を確認し、益田からご入力のメールアドレスへご連絡します。ご希望の日時は、メールで調整したうえで確定します。このメールにお心当たりがない場合は、お手数ですが破棄してください。てまへらし 益田 勇斗">
         <h3 class="subh">あなたのこと・ご相談内容</h3>
         <div class="ft2">
           <div class="fr">
@@ -1112,10 +1130,24 @@ p,li,dd{text-wrap:pretty}
         </div>
         <div class="sendrow">
           <p class="note">このお申し込みだけで契約や費用は発生しません。</p>
-          <button class="btn sub" type="submit" id="sub">無料相談を申し込む</button>
+          <button class="btn sub" type="submit" id="sub">入力内容を確認する</button>
           <div class="ferr" id="ferr" role="alert"></div>
         </div>
       </form>
+
+      <div class="cf" id="cf" hidden tabindex="-1" aria-labelledby="cf-h">
+        <h3 class="subh" id="cf-h">入力内容の確認</h3>
+        <p class="cfl">以下の内容でお申し込みします。よろしければ「無料相談を申し込む」を押してください。</p>
+        <dl class="cft" id="cf-t"></dl>
+        <ul class="cfn">
+          <li>送信すると、迷惑送信を防ぐための確認画面（FormSubmit）が表示されます。確認が終わると、このページに戻ります。</li>
+          <li>ご入力のメールアドレスに、申込内容の控えが自動で届きます。</li>
+          <li>このお申し込みだけで契約や費用は発生しません。</li>
+        </ul>
+        <div class="cfb"><button class="btn o bk" type="button" id="back">修正する</button><button class="btn sub" type="button" id="send">無料相談を申し込む</button></div>
+        <div class="ferr" id="ferr2" role="alert"></div>
+      </div>
+      <form id="sendf" method="POST" hidden></form>
 
       <div class="done" id="done" hidden tabindex="-1">
         <p class="pvt" id="pvt" hidden>プレビュー表示：この画面では実際の送信は行いません。公開したサイトでは、担当者のメールに届きます。</p>
@@ -1123,6 +1155,7 @@ p,li,dd{text-wrap:pretty}
         <h3>ご相談を受け付けました。</h3>
         <p>内容を確認し、ご入力のメールアドレスへご連絡します。<br>希望日時は、メールで調整後に確定します。</p>
         <p class="rcpt">受付番号：<span class="en" id="rno"></span></p>
+        <p class="cpn" id="cpn">ご入力のメールアドレスに、申込内容の控えをお送りしました。届かない場合は、迷惑メールフォルダもご確認ください。</p>
         <div class="part" id="part" hidden><p>ご相談は保存されましたが、担当者への通知が完了していません。<br>お急ぎの場合は、受付番号を添えてメールでご連絡ください。</p><p><a href="mailto:yutowork1113@gmail.com">yutowork1113@gmail.com</a></p></div>
         <button class="btn o" type="button" id="again">別の相談を送る</button>
       </div>
@@ -1181,9 +1214,9 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
   <div class="ppi">
     <div class="pph"><h2 id="pp-h">個人情報の取り扱い</h2><button class="ppx" type="button" aria-label="閉じる" data-ppx>×</button></div>
     <p>てまへらし（代表：益田勇斗）は、お申し込みでお預かりする氏名、会社名・屋号、メールアドレス、ご相談内容、相談方法、希望日時を、ご相談への対応と日程調整のために使用します。</p>
-    <p>これらの情報はサイトの保管先で管理し、サービス提供に必要な委託先や法令に基づく場合を除き、第三者へ提供しません。開示・訂正・削除をご希望の際は、yutowork1113@gmail.com までお知らせください。</p>
-    <p>担当者への通知メールを送るため、フォームの内容、受付番号、受付日時をメール送信サービス FormSubmit に送信します。同サービスは送信内容を30日間保管します。</p>
-    <p>フォームの不正利用を防ぐため、接続元情報のハッシュ値と受付時刻を記録します。本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
+    <p>これらの情報は担当者のメールで管理し、サービス提供に必要な委託先や法令に基づく場合を除き、第三者へ提供しません。開示・訂正・削除をご希望の際は、yutowork1113@gmail.com までお知らせください。</p>
+    <p>担当者への通知メールを送るため、フォームの内容、受付番号、受付日時をメール送信サービス FormSubmit に送信します。同サービスは送信内容を30日間保管します。また、ご入力のメールアドレスには、FormSubmit から申込内容の控えを自動でお送りします。</p>
+    <p>フォームの不正利用を防ぐため、送信時に FormSubmit の確認画面（Google reCAPTCHA）を利用します。本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
     <button class="btn" type="button" data-ppx>確認して閉じる</button>
   </div>
 </dialog>
@@ -1191,21 +1224,22 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
 <script>
 {
 /* ===== 送信先の設定 ==========================================
-   mode 'formsubmit' : FormSubmit（https://formsubmit.co）へ直接送信。静的ホスティングでも動きます。
+   mode 'formsubmit' : FormSubmit（https://formsubmit.co）の通常送信。申込者への控えメール（自動返信）付き。
+                       送信時に FormSubmit の確認画面（reCAPTCHA）を通り、_next でこのページの完了画面へ戻ります。
    mode 'api'        : サイトの受付API（内容保存 → 担当者へ通知）へ JSON を POST。
                        応答例 { ok:true, receiptId:"…", notified:true } ／ { ok:false, code:"rate" }
                        code: too_large / unreadable / invalid / origin / format / blocked / rate / unavailable / verify / save
    ============================================================ */
 const CONFIG = {
   mode: 'formsubmit',
-  formsubmit: 'https://formsubmit.co/ajax/yutowork1113@gmail.com',
+  formsubmit: 'https://formsubmit.co/yutowork1113@gmail.com',
   endpoint: '/api/consultations',
   minInterval: 60000
 };
 /* プレビュー環境（ローカルファイル・claude.ai 内など）では外部へ送信できないため、送信せずに完了画面だけを表示 */
 const SANDBOX = /^(file|blob|about|data):$/.test(location.protocol) || self.origin === 'null' || /(^|\.)(claude\.ai|claudeusercontent\.com)$/.test(location.hostname);
 let cspBlocked = false;
-document.addEventListener('securitypolicyviolation', e => { if (/^(connect-src|default-src)/.test(e.effectiveDirective || e.violatedDirective || '')) cspBlocked = true; });
+document.addEventListener('securitypolicyviolation', e => { if (/^(connect-src|default-src|form-action)/.test(e.effectiveDirective || e.violatedDirective || '')) cspBlocked = true; });
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const pad = n => String(n).padStart(2, '0');
@@ -1351,8 +1385,8 @@ F.later.addEventListener('change', () => {
 });
 drawCal();
 
-/* submit */
-const sub = $('#sub'), ferr = $('#ferr'), done = $('#done');
+/* submit: 入力 → 確認 → 送信 */
+const sub = $('#sub'), ferr = $('#ferr'), done = $('#done'), cf = $('#cf'), cft = $('#cf-t'), send = $('#send'), ferr2 = $('#ferr2'), sendf = $('#sendf');
 const CONTACT = '送信できない場合は、yutowork1113@gmail.com または 070-4019-2743 へご連絡ください。';
 const MSG = {
   too_large: '入力内容が長すぎます。短くしてお試しください。', unreadable: '入力内容を確認してください。',
@@ -1362,13 +1396,19 @@ const MSG = {
   verify: '送信を確認できませんでした。もう一度お試しください。', save: '受付を完了できませんでした。時間をおいてもう一度お試しください。',
   network: '送信できませんでした。時間をおいてお試しください。', range: '希望日時は、明日から60日以内の日時をお選びください。'
 };
-const showErr = k => { ferr.textContent = ''; const b = document.createElement('b'); b.textContent = MSG[k] || MSG.network; const p = document.createElement('p'); p.textContent = CONTACT; ferr.append(b, p); };
+const showErr = (k, box = ferr) => {
+  box.textContent = '';
+  const b = document.createElement('b'); b.textContent = MSG[k] || MSG.network;
+  const p = document.createElement('p'); p.textContent = CONTACT;
+  box.append(b, p); box.setAttribute('tabindex', '-1'); box.focus();
+};
 const rid = () => {
   const n = new Date(), ch = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', a = new Uint32Array(4); crypto.getRandomValues(a);
   return `TMH-${String(n.getFullYear()).slice(2)}${pad(n.getMonth() + 1)}${pad(n.getDate())}-` + [...a].map(x => ch[x % ch.length]).join('');
 };
 const jst = d => new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(d);
-let busy = false;
+const AUTO = id => `てまへらしにご相談いただき、ありがとうございます。以下の内容でお申し込みを受け付けました（受付番号：${id}）。内容を確認し、益田からご入力のメールアドレスへご連絡します。ご希望の日時は、メールで調整したうえで確定します。このメールにお心当たりがない場合は、お手数ですが破棄してください。\nてまへらし 益田 勇斗`;
+let busy = false, draft = null, navTimer = 0;
 const summary = () => {
   ferr.textContent = '';
   const b = document.createElement('b'); b.textContent = '入力内容を確認してください。';
@@ -1376,60 +1416,92 @@ const summary = () => {
   Object.values(E).forEach(el => { if (el.textContent) { const li = document.createElement('li'); li.textContent = el.textContent; ul.append(li); } });
   ferr.append(b, ul);
 };
-const send = async () => {
+const toConfirm = () => {
   if (busy) return;
   ferr.textContent = '';
   const ok = [V.name(), V.company(), V.email(), V.msg(), V.date(), V.agree()];
   if (ok.includes(false)) { summary(); const first = $('[aria-invalid="true"]', f); (first || F.agree).focus(); return; }
   if (F.hp.value) { showErr('blocked'); return; }
+  draft = {
+    name: F.name.value.trim(), company: F.company.value.trim(), email: F.email.value.trim(), message: F.msg.value.trim(),
+    method: $('input[name="相談方法"]:checked', f).value,
+    when: F.later.checked || !cal.sel ? '日程はあとで相談' : `${ymd(cal.sel)} ${F.slot.value}`,
+    date: cal.sel ? ymd(cal.sel) : null, slot: F.slot.value || null, later: F.later.checked || !cal.sel
+  };
+  cft.textContent = '';
+  [['お名前', draft.name], ['会社名・屋号', draft.company || '未入力'], ['メールアドレス', draft.email], ['ご相談内容', draft.message], ['ご希望の相談方法', draft.method], ['ご相談の希望日時（日本時間）', draft.when]]
+    .forEach(([k, v]) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; cft.append(dt, dd); });
+  ferr2.textContent = '';
+  f.hidden = true; cf.hidden = false; cf.focus();
+};
+/* ボタンのクリックで処理（サンドボックス内でフォームの submit が止められても動くように） */
+sub.addEventListener('click', e => { e.preventDefault(); toConfirm(); });
+f.addEventListener('submit', e => { e.preventDefault(); toConfirm(); });
+$('#back').addEventListener('click', () => { cf.hidden = true; f.hidden = false; sub.focus(); });
+const showDone = res => {
+  $('#rno').textContent = res.id;
+  $('#part').hidden = res.notified !== false;
+  $('#pvt').hidden = !res.preview;
+  $('#cpn').hidden = !!res.preview || CONFIG.mode !== 'formsubmit';
+  f.hidden = true; cf.hidden = true; done.hidden = false; done.focus();
+};
+const resetSend = () => { busy = false; send.disabled = false; send.textContent = '無料相談を申し込む'; };
+const finalSend = async () => {
+  if (busy || !draft) return;
+  ferr2.textContent = '';
   let last = 0; try { last = +sessionStorage.getItem('tmh-last') || 0; } catch (_) {}
-  if (Date.now() - last < CONFIG.minInterval) { showErr('rate'); return; }
+  if (Date.now() - last < CONFIG.minInterval) { showErr('rate', ferr2); return; }
   const id = rid(), now = new Date();
-  const method = $('input[name="相談方法"]:checked', f).value;
-  const when = F.later.checked || !cal.sel ? '日程はあとで相談' : `${ymd(cal.sel)} ${F.slot.value}`;
-  const v = { name: F.name.value.trim(), company: F.company.value.trim(), email: F.email.value.trim(), message: F.msg.value.trim() };
-  busy = true; sub.disabled = true; sub.textContent = '送信しています…'; f.setAttribute('aria-busy', 'true');
-  let res = { ok: false, code: 'network' };
-  try {
-    if (SANDBOX) {
-      await new Promise(r => setTimeout(r, 700));
-      res = { ok: true, id, notified: true, preview: true };
-    } else if (CONFIG.mode === 'api') {
-      const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ ...v, method, date: cal.sel ? ymd(cal.sel) : null, slot: F.slot.value || null, later: F.later.checked || !cal.sel, agree: true, website: F.hp.value }) });
+  busy = true; send.disabled = true; send.textContent = '送信しています…';
+  if (SANDBOX) { await new Promise(r => setTimeout(r, 700)); resetSend(); showDone({ ok: true, id, notified: true, preview: true }); return; }
+  if (CONFIG.mode === 'api') {
+    let res;
+    try {
+      const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ name: draft.name, company: draft.company, email: draft.email, message: draft.message, method: draft.method, date: draft.date, slot: draft.slot, later: draft.later, agree: true, website: F.hp.value }) });
       const j = await r.json().catch(() => ({}));
       if (r.ok && j.ok) res = { ok: true, id: j.receiptId || j.id || id, notified: j.notified !== false };
       else {
         const map = { 400: 'unreadable', 413: 'too_large', 415: 'format', 422: 'invalid', 429: 'rate', 500: 'save', 503: 'unavailable' };
         res = { ok: false, code: (j.code && MSG[j.code]) ? j.code : r.status === 403 ? 'blocked' : (map[r.status] || 'save') };
       }
-    } else {
-      const r = await fetch(CONFIG.formsubmit, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({
-        'お名前': v.name, 'メールアドレス': v.email, '会社名・屋号': v.company || '未入力', '相談内容': v.message, '相談方法': method,
-        '希望日時（日本時間）': when, '受付番号': id, '受付日時': jst(now),
-        _subject: `【てまへらし】新しいご相談 ${id}`, _replyto: v.email, _template: 'table', _captcha: 'false', _honey: F.hp.value }) });
-      const j = await r.json().catch(() => ({}));
-      res = r.ok && String(j.success) === 'true' ? { ok: true, id, notified: true } : { ok: false, code: r.status === 429 ? 'rate' : r.status >= 500 ? 'unavailable' : 'verify' };
+    } catch (_) {
+      await new Promise(r => setTimeout(r, 60));
+      res = cspBlocked ? { ok: true, id, notified: true, preview: true } : { ok: false, code: 'network' };
     }
-  } catch (_) {
-    await new Promise(r => setTimeout(r, 60));
-    res = cspBlocked ? { ok: true, id, notified: true, preview: true } : { ok: false, code: 'network' };
+    resetSend();
+    if (!res.ok) { showErr(res.code, ferr2); return; }
+    if (!res.preview) { try { sessionStorage.setItem('tmh-last', String(Date.now())); } catch (_) {} }
+    showDone(res);
+    return;
   }
-  busy = false; sub.disabled = false; sub.textContent = '無料相談を申し込む'; f.removeAttribute('aria-busy');
-  if (!res.ok) { showErr(res.code); ferr.setAttribute('tabindex', '-1'); ferr.focus(); return; }
-  if (!res.preview) { try { sessionStorage.setItem('tmh-last', String(Date.now())); } catch (_) {} }
-  $('#rno').textContent = res.id;
-  $('#part').hidden = res.notified !== false;
-  $('#pvt').hidden = !res.preview;
-  f.hidden = true; done.hidden = false; done.focus();
+  /* FormSubmit の通常送信：確認画面（reCAPTCHA）→ 担当者へ通知・申込者へ控えメール → _next でこのページへ戻る */
+  const fields = {
+    'お名前': draft.name, 'email': draft.email, '会社名・屋号': draft.company || '未入力', '相談内容': draft.message,
+    '相談方法': draft.method, '希望日時（日本時間）': draft.when, '受付番号': id, '受付日時': jst(now),
+    _subject: `【てまへらし】新しいご相談 ${id}`, _template: 'table', _autoresponse: AUTO(id),
+    _next: location.origin + location.pathname + '?sent=' + encodeURIComponent(id) + '#contact', _honey: ''
+  };
+  sendf.action = CONFIG.formsubmit; sendf.textContent = '';
+  Object.entries(fields).forEach(([k, v]) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; sendf.append(i); });
+  sendf.submit();
+  setTimeout(() => { if (busy && cspBlocked) { resetSend(); showDone({ ok: true, id, notified: true, preview: true }); } }, 400);
+  navTimer = setTimeout(() => { if (busy) { resetSend(); showErr('network', ferr2); } }, 20000);
 };
-/* ボタンのクリックで送信（サンドボックス内でフォームの submit が止められても動くように） */
-sub.addEventListener('click', e => { e.preventDefault(); send(); });
-f.addEventListener('submit', e => { e.preventDefault(); send(); });
+send.addEventListener('click', finalSend);
+window.addEventListener('pagehide', () => clearTimeout(navTimer));
+window.addEventListener('pageshow', e => { if (e.persisted && busy) { clearTimeout(navTimer); resetSend(); } });
+/* FormSubmit から戻ってきたとき（?sent=受付番号）は完了画面を表示 */
+const sentId = new URLSearchParams(location.search).get('sent');
+if (sentId && /^TMH-\d{6}-[A-Z0-9]{4}$/.test(sentId)) {
+  try { sessionStorage.setItem('tmh-last', String(Date.now())); } catch (_) {}
+  showDone({ ok: true, id: sentId, notified: true });
+  try { history.replaceState(null, '', location.pathname + '#contact'); } catch (_) {}
+}
 $('#again').addEventListener('click', () => {
-  f.reset(); cal.sel = null; F.slot.disabled = false; $('#dtw').classList.remove('dis');
+  f.reset(); cal.sel = null; draft = null; F.slot.disabled = false; $('#dtw').classList.remove('dis');
   Object.keys(E).forEach(k => { E[k].textContent = ''; }); $$('[aria-invalid]', f).forEach(x => x.removeAttribute('aria-invalid'));
-  drawCal(); showSel(); count(); ferr.textContent = '';
-  done.hidden = true; f.hidden = false; F.name.focus();
+  drawCal(); showSel(); count(); ferr.textContent = ''; ferr2.textContent = '';
+  done.hidden = true; cf.hidden = true; f.hidden = false; F.name.focus();
 });
 }
 </script>
