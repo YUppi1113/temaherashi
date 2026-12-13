@@ -1267,9 +1267,9 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
   <div class="ppi">
     <div class="pph"><h2 id="pp-h">個人情報の取り扱い</h2><button class="ppx" type="button" aria-label="閉じる" data-ppx>×</button></div>
     <p>てまへらし（代表：益田勇斗）は、お申し込みでお預かりする氏名、会社名・屋号、メールアドレス、ご相談内容、相談方法、希望日時を、ご相談への対応と日程調整のために使用します。</p>
-    <p>これらの情報は担当者のメールで管理し、サービス提供に必要な委託先や法令に基づく場合を除き、第三者へ提供しません。開示・訂正・削除をご希望の際は、temaherashi.masuda@gmail.com までお知らせください。</p>
-    <p>担当者への通知メールを送るため、フォームの内容、受付番号、受付日時をメール送信サービス FormSubmit に送信します。同サービスは送信内容を30日間保管します。また、ご入力のメールアドレスには、FormSubmit から申込内容の控えを自動でお送りします。</p>
-    <p>申込者への控えメールは、FormSubmit から担当者宛てと同じ内容をお送りします。フォームの不正利用を防ぐため、同サービスの迷惑送信対策を利用します。本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
+    <p>これらの情報は担当者のメールと、担当者のGoogleアカウント内のスプレッドシートで管理し、サービス提供に必要な委託先や法令に基づく場合を除き、第三者へ提供しません。開示・訂正・削除をご希望の際は、temaherashi.masuda@gmail.com までお知らせください。</p>
+    <p>お申し込みの受付には Google Apps Script を利用し、フォームの内容、受付番号、受付日時を Google のサービス上で処理します。担当者への通知と、ご入力のメールアドレスへの申込内容の控えは、担当者の Gmail から自動でお送りします。</p>
+    <p>本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
     <button class="btn" type="button" data-ppx>確認して閉じる</button>
   </div>
 </dialog>
@@ -1284,9 +1284,9 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
                        code: too_large / unreadable / invalid / origin / format / blocked / rate / unavailable / verify / save
    ============================================================ */
 const CONFIG = {
-  mode: 'formsubmit',
+  mode: 'api',
   formsubmit: 'https://formsubmit.co/temaherashi.masuda@gmail.com',
-  endpoint: '/api/consultations',
+  endpoint: 'https://script.google.com/macros/s/AKfycbwGqt-LfAJFc6HF3FtFo-Q6LgWIqdU2LUL2Rwf7me_vFa4-oxG04MtCMtwvtUfI1wv4tg/exec',
   minInterval: 60000
 };
 /* プレビュー環境（ローカルファイル・claude.ai 内など）では外部へ送信できないため、送信せずに完了画面だけを表示 */
@@ -1510,7 +1510,7 @@ const finalSend = async () => {
   if (CONFIG.mode === 'api') {
     let res;
     try {
-      const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ name: draft.name, company: draft.company, email: draft.email, message: draft.message, method: draft.method, date: draft.date, slot: draft.slot, later: draft.later, agree: true, website: F.hp.value }) });
+      const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ receiptId: id, name: draft.name, company: draft.company, email: draft.email, message: draft.message, method: draft.method, when: draft.when, agree: true, website: F.hp.value }) });
       const j = await r.json().catch(() => ({}));
       if (r.ok && j.ok) res = { ok: true, id: j.receiptId || j.id || id, notified: j.notified !== false };
       else {
