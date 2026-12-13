@@ -1269,7 +1269,7 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
     <p>てまへらし（代表：益田勇斗）は、お申し込みでお預かりする氏名、会社名・屋号、メールアドレス、ご相談内容、相談方法、希望日時を、ご相談への対応と日程調整のために使用します。</p>
     <p>これらの情報は担当者のメールで管理し、サービス提供に必要な委託先や法令に基づく場合を除き、第三者へ提供しません。開示・訂正・削除をご希望の際は、temaherashi.masuda@gmail.com までお知らせください。</p>
     <p>担当者への通知メールを送るため、フォームの内容、受付番号、受付日時をメール送信サービス FormSubmit に送信します。同サービスは送信内容を30日間保管します。また、ご入力のメールアドレスには、FormSubmit から申込内容の控えを自動でお送りします。</p>
-    <p>フォームの不正利用を防ぐため、送信時に FormSubmit の確認画面（Google reCAPTCHA）を利用します。本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
+    <p>申込者への控えメールは、FormSubmit から担当者宛てと同じ内容をお送りします。フォームの不正利用を防ぐため、同サービスの迷惑送信対策を利用します。本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
     <button class="btn" type="button" data-ppx>確認して閉じる</button>
   </div>
 </dialog>
@@ -1527,18 +1527,25 @@ const finalSend = async () => {
     showDone(res);
     return;
   }
-  /* FormSubmit の通常送信：確認画面（reCAPTCHA）→ 担当者へ通知・申込者へ控えメール → _next でこのページへ戻る */
-  const fields = {
+  /* FormSubmit（AJAX）：担当者へ通知し、_cc で申込者にも同じ内容（控え）を送る */
+  const body = {
     'お名前': draft.name, 'email': draft.email, '会社名・屋号': draft.company || '未入力', '相談内容': draft.message,
-    '相談方法': draft.method, '希望日時（日本時間）': draft.when, '受付番号': id, '受付日時': jst(now),
-    _subject: `【てまへらし】新しいご相談 ${id}`, _template: 'table', _autoresponse: AUTO(id),
-    _next: location.origin + location.pathname + '?sent=' + encodeURIComponent(id) + '#contact', _honey: ''
+    '相談方法': draft.method, '希望日時（日本時間）': draft.when, '受付番号': id, '受付日時': jst(now), 'ご案内': AUTO(id),
+    _subject: `【てまへらし】ご相談受付 ${id}`, _template: 'table', _replyto: draft.email, _cc: draft.email, _honey: ''
   };
-  sendf.action = CONFIG.formsubmit; sendf.textContent = '';
-  Object.entries(fields).forEach(([k, v]) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; sendf.append(i); });
-  sendf.submit();
-  setTimeout(() => { if (busy && cspBlocked) { resetSend(); showDone({ ok: true, id, notified: true, preview: true }); } }, 400);
-  navTimer = setTimeout(() => { if (busy) { resetSend(); showErr('network', ferr2); } }, 20000);
+  let res;
+  try {
+    const r = await fetch(CONFIG.formsubmit.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json().catch(() => ({}));
+    res = (r.ok && String(j.success) === 'true') ? { ok: true, id, notified: true } : { ok: false, code: r.status === 429 ? 'rate' : 'blocked' };
+  } catch (_) {
+    await new Promise(r => setTimeout(r, 60));
+    res = cspBlocked ? { ok: true, id, notified: true, preview: true } : { ok: false, code: 'network' };
+  }
+  resetSend();
+  if (!res.ok) { showErr(res.code, ferr2); return; }
+  if (!res.preview) { try { sessionStorage.setItem('tmh-last', String(Date.now())); } catch (_) {} }
+  showDone(res);
 };
 send.addEventListener('click', finalSend);
 window.addEventListener('pagehide', () => clearTimeout(navTimer));
