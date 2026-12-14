@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>てまへらし｜京都発の業務改善支援・ITツール導入・システム開発</title>
 <meta name="claude:search" content="京都発の業務改善支援サービス「てまへらし」の1ページ完結の公式サイト。ITツール導入、自動化・システム連携、業務アプリ・AIアシスタント開発の内容、5つの活用例、規模別の料金表と保守プラン、プロフィール、よくある質問、希望日時カレンダー付きの無料相談フォームを掲載。白地に純色の青、細い青罫線、青地に白文字のロゴ、図解とピクトグラムのイラストで構成した、コンサルティング資料風のデザイン。">
-<meta name="description" content="京都発の業務改善支援「てまへらし」。ITツールの導入、自動化・システム連携、業務アプリ・AIアシスタントの開発を益田勇斗が支援。相談・提案は無料。開発・導入は4万円〜（他社相場の半分以下）。保守・点検は月2万円〜（税込）。全国オンライン対応。">
+<meta name="description" content="京都発の業務改善支援「てまへらし」。ITツールの導入、自動化・システム連携、業務アプリ・AIアシスタントの開発を益田勇斗が支援。相談・提案は無料。開発・導入は4万円〜（他社相場の半額以下）。保守・点検は月2万円〜（税込）。全国オンライン対応。">
 <link rel="canonical" href="https://temaherashi.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="てまへらし">
@@ -373,10 +373,10 @@ p,li,dd{text-wrap:pretty}
   <div class="wrap">
     <ul class="kpi">
       <li><span class="vh">相談・提案は無料</span><span aria-hidden="true" class="kh">相談・提案</span><span aria-hidden="true" class="kv">無料<small class="kf">相談だけでも大丈夫です</small></span></li>
-      <li><span class="vh">開発・導入は4万円〜（税込。他社相場の半分以下）</span><span aria-hidden="true" class="kh">開発・導入</span><span aria-hidden="true" class="kv"><span class="en">4</span>万円〜<small class="kt">（税込）</small><small class="kf kfr">他社相場の半分以下</small></span></li>
+      <li><span class="vh">開発・導入は4万円〜（税込。他社相場の半額以下）</span><span aria-hidden="true" class="kh">開発・導入</span><span aria-hidden="true" class="kv"><span class="en">4</span>万円〜<small class="kt">（税込）</small><small class="kf kfr">他社相場の半額以下</small></span></li>
       <li><span class="vh">保守・点検は月2万円〜（税込。ご希望の方のみ）</span><span aria-hidden="true" class="kh">保守・点検</span><span aria-hidden="true" class="kv">月<span class="en">2</span>万円〜<small class="kt">（税込）</small><small class="kf">ご希望の方のみ</small></span></li>
     </ul>
-    <p class="kpin">同じ内容を、他社相場の<b>半分以下から10分の1ほど</b>の料金でご提供します。<a class="lnk" href="#flow">料金を見る</a></p>
+    <p class="kpin"><b>他社相場の半額以下</b>で支援します。<a class="lnk" href="#flow">料金を見る</a></p>
   </div>
 </section>
 <script>
@@ -889,6 +889,18 @@ try {
 .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:clamp(28px,3vw,40px)}
 .tab{position:relative;display:flex;align-items:center;gap:10px;min-height:66px;padding:10px 12px;background:#fff;border:1px solid var(--g4);color:var(--k);font:700 15px/1.45 var(--jp);text-align:left;cursor:pointer}
 .tab .en{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--b);color:var(--b);font-size:14px;line-height:24px;text-align:center}
+.tab-main{display:grid;flex:1;gap:3px;min-width:0}
+.tab-main>span{overflow-wrap:anywhere}
+.tab-price{color:var(--b);font-size:13px;font-weight:700;line-height:1.35;white-space:nowrap}
+.tab[aria-selected=true] .tab-price,.tab[aria-expanded=true] .tab-price{color:#fff}
+.case-price-note{margin-top:14px;font-size:14px;line-height:1.75;color:var(--m)}
+.case-price-note a{margin-left:.4em;font-weight:700;white-space:nowrap}
+.case-price-note+.tabs{margin-top:clamp(16px,2vw,24px)}
+.cprice{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 12px;margin-top:14px;padding:12px 14px;background:var(--pl);border-left:3px solid var(--b);line-height:1.4}
+.cprice-k{flex-basis:100%;font-size:13px;color:var(--m);font-weight:700}
+.cprice-v{color:var(--b);font-size:clamp(23px,2.3vw,31px);font-weight:700;white-space:nowrap}
+.cprice-tier{font-size:13px;color:var(--m);white-space:nowrap}
+@media(max-width:760px){.tabs.acc .tab{min-height:68px}.cprice{padding:10px 12px}.tab-price{font-size:13px}}
 .tab:hover{border-color:var(--b);background:var(--pl)}
 .tab[aria-selected=true]{background:var(--b);border-color:var(--b);color:#fff}
 .tab[aria-selected=true] .en{background:#fff;border-color:#fff}
@@ -963,12 +975,13 @@ try {
     <p class="lead">日々の仕事に置き換えると、どんなことができるのか。<br>身近な5つの例をご紹介します。</p>
     <p class="assume"><b>活用イメージ</b><span>以下は、日々の業務にITやAIを活用するイメージです。現在の業務や利用中のツールに合わせて、実現する範囲と進め方をご提案します。</span></p>
 
+    <p class="case-price-note">各例の開発・導入費用の目安（税込）を掲載しています。機能や連携範囲により変動し、ツール利用料は別途となります。<a href="#flow">料金表を見る</a></p>
     <div class="tabs" role="tablist" aria-label="業務改善の活用例">
-      <button class="tab" role="tab" type="button" id="t1" aria-controls="c1" aria-selected="true"><span class="en" aria-hidden="true">1</span>見積・問い合わせメール</button>
-      <button class="tab" role="tab" type="button" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">2</span>Excel集計・帳票</button>
-      <button class="tab" role="tab" type="button" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">3</span>予約・顧客管理</button>
-      <button class="tab" role="tab" type="button" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">4</span>議事録・文書作成</button>
-      <button class="tab" role="tab" type="button" id="t5" aria-controls="c5" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">5</span>社内FAQ・マニュアル検索</button>
+      <button class="tab" role="tab" type="button" id="t1" aria-controls="c1" aria-selected="true"><span class="en" aria-hidden="true">1</span><span class="tab-main"><span>見積・問い合わせメール</span><small class="tab-price">8〜16万円</small></span></button>
+      <button class="tab" role="tab" type="button" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">2</span><span class="tab-main"><span>Excel集計・帳票</span><small class="tab-price">4〜16万円</small></span></button>
+      <button class="tab" role="tab" type="button" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">3</span><span class="tab-main"><span>予約・顧客管理</span><small class="tab-price">16〜30万円</small></span></button>
+      <button class="tab" role="tab" type="button" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">4</span><span class="tab-main"><span>議事録・文書作成</span><small class="tab-price">8〜16万円</small></span></button>
+      <button class="tab" role="tab" type="button" id="t5" aria-controls="c5" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">5</span><span class="tab-main"><span>社内FAQ・マニュアル検索</span><small class="tab-price">16〜30万円</small></span></button>
     </div>
 
     <!-- case 1 -->
@@ -978,6 +991,7 @@ try {
           <h3><span class="cno">活用例1<span class="vh">：</span></span>見積依頼・問い合わせメールの自動整理</h3>
           <p class="cfor"><b>対象</b>営業・事務・個人事業</p>
           <p class="cl">メールを探す時間を減らし、対応すべきことを分かりやすく。</p>
+          <div class="cprice"><span class="cprice-k">開発・導入費用の目安（税込）</span><strong class="cprice-v">8〜16万円</strong><span class="cprice-tier">規模 M〜L が目安</span></div>
         </div>
         <figure class="cfig">
           <svg class="ill" viewBox="0 0 420 250" role="img" aria-labelledby="c1a"><title id="c1a">見積依頼メールの内容を一覧と返信の下書きに整理し、担当者が確認するイラスト</title>
@@ -1015,6 +1029,7 @@ try {
           <h3><span class="cno">活用例2<span class="vh">：</span></span>Excel集計・帳票作成の自動化</h3>
           <p class="cfor"><b>対象</b>小さな会社・経理・店舗の事務</p>
           <p class="cl">日報も、売上も、請求書も。毎回のコピペを減らす。</p>
+          <div class="cprice"><span class="cprice-k">開発・導入費用の目安（税込）</span><strong class="cprice-v">4〜16万円</strong><span class="cprice-tier">規模 S〜M が目安</span></div>
         </div>
         <figure class="cfig">
           <svg class="ill" viewBox="0 0 420 250" role="img" aria-labelledby="c2a"><title id="c2a">日報や売上データを集計し、作成された帳票を確認するスタッフのイラスト</title>
@@ -1052,6 +1067,7 @@ try {
           <h3><span class="cno">活用例3<span class="vh">：</span></span>予約・顧客管理＋LINE通知</h3>
           <p class="cfor"><b>対象</b>店舗・サロン・予約制サービス</p>
           <p class="cl">予約とお客様の情報を、ひとつの流れに。</p>
+          <div class="cprice"><span class="cprice-k">開発・導入費用の目安（税込）</span><strong class="cprice-v">16〜30万円</strong><span class="cprice-tier">規模 L が目安</span></div>
         </div>
         <figure class="cfig">
           <svg class="ill" viewBox="0 0 420 250" role="img" aria-labelledby="c3a"><title id="c3a">予約と顧客情報をまとめて管理し、確定後にLINEで案内するお店のイラスト</title>
@@ -1090,6 +1106,7 @@ try {
           <h3><span class="cno">活用例4<span class="vh">：</span></span>議事録・文書作成のAI化</h3>
           <p class="cfor"><b>対象</b>会議の多いチーム・営業・事務</p>
           <p class="cl">話した内容を、次の仕事につながる文書へ。</p>
+          <div class="cprice"><span class="cprice-k">開発・導入費用の目安（税込）</span><strong class="cprice-v">8〜16万円</strong><span class="cprice-tier">規模 M が目安</span></div>
         </div>
         <figure class="cfig">
           <svg class="ill" viewBox="0 0 420 250" role="img" aria-labelledby="c4a"><title id="c4a">会議メモから議事録の下書きをつくり、内容を確認するスタッフのイラスト</title>
@@ -1128,6 +1145,7 @@ try {
           <h3><span class="cno">活用例5<span class="vh">：</span></span>社内FAQ・マニュアル検索AI</h3>
           <p class="cfor"><b>対象</b>チーム・店舗・引き継ぎのある業務</p>
           <p class="cl">「あの人に聞かないと」を、少しずつ減らす。</p>
+          <div class="cprice"><span class="cprice-k">開発・導入費用の目安（税込）</span><strong class="cprice-v">16〜30万円</strong><span class="cprice-tier">規模 L が目安</span></div>
         </div>
         <figure class="cfig">
           <svg class="ill" viewBox="0 0 420 250" role="img" aria-labelledby="c5a"><title id="c5a">社内FAQやマニュアルを検索し、回答と元資料を確認するスタッフのイラスト</title>
@@ -1178,6 +1196,14 @@ try {
 .prc-v .en{font-size:1.14em}
 .prc-b{padding:clamp(18px,2.4vw,26px) clamp(18px,2.4vw,30px)}
 .prc-d{font-size:clamp(15px,1.3vw,17px);line-height:1.85;font-weight:700;color:var(--k)}
+.price-policy{margin-top:18px;padding:clamp(14px,2vw,24px);border:1px solid var(--b);background:var(--pl)}
+.price-policy h4{color:var(--b);font-size:clamp(17px,1.8vw,21px)}
+.price-policy-intro{font-size:15px;margin-top:7px}
+.price-reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0;list-style:none}
+.price-reasons li{display:grid;align-content:start;gap:5px;background:#fff;border:1px solid var(--g3);padding:12px;font-size:14px;line-height:1.65}
+.price-reasons b{font-size:15px;color:var(--b)}
+.price-policy-note{font-size:13px;color:var(--m);line-height:1.6;margin-top:12px}
+@media(max-width:760px){.price-reasons{grid-template-columns:minmax(0,1fr);gap:8px}.price-reasons li{padding:10px 12px}}
 .prt{width:100%;margin-top:18px;border-collapse:collapse;font-size:15px;line-height:1.65}
 .prt th,.prt td{border:1px solid var(--g4);padding:12px 14px;text-align:left;vertical-align:middle}
 .prt thead th{background:var(--pl);color:var(--b);font-size:14px;white-space:nowrap}
@@ -1254,7 +1280,7 @@ try {
   <div class="wrap">
     <div class="sh"><div><p class="tag">料金</p><h2 id="flow-h">相談と提案は無料。開発・導入は、4万円台から。</h2></div><svg class="mk" viewBox="0 0 5645 1629" aria-hidden="true" focusable="false"><use href="#logo"/></svg></div>
     <div class="rule" aria-hidden="true"></div>
-    <p class="prcmp">同じ内容を、他社相場の<b>半分以下から<span class="nw">10分の1ほど</span></b>で。<small>小さく、無理なく始められる料金にしています。</small></p>
+    <p class="prcmp"><b>他社相場の半額以下</b>で支援します。<small>同等規模の開発・導入費用を比較した目安です。必要な機能に絞り、無理なく始められる料金にしています。</small></p>
     <div class="prs" id="price">
       <article class="prc" aria-labelledby="pr1-h">
         <div class="prc-h"><p class="prc-s">STEP 01・02</p><h3 id="pr1-h">相談・提案</h3><p class="prc-v">無料</p></div>
@@ -1264,6 +1290,7 @@ try {
         <div class="prc-h"><p class="prc-s">STEP 03</p><h3 id="pr3-h">開発・導入</h3><p class="prc-v"><span class="en">4</span>万円〜</p></div>
         <div class="prc-b">
           <p class="prc-d">見積は、お引き受けする前にお出しします。</p>
+          <div class="price-policy"><h4>お安く支援できる理由</h4><p class="price-policy-intro">低価格でも、必要な設計・テスト・使い方の説明まで丁寧に対応します。</p><ul class="price-reasons"><li><b>代表が直接対応</b><span>相談から開発・導入まで一人で担当し、仲介や分業にかかる管理コストを抑えます。</span></li><li><b>今あるツールを活用</b><span>ExcelやGoogle Workspaceなど、使い慣れた仕組みを活かし、ゼロから作る範囲を減らします。</span></li><li><b>必要な機能に絞って開発</b><span>まずは改善効果の大きい部分から、小さく始められる構成をご提案します。</span></li></ul><p class="price-policy-note">他社相場の半額以下は、下の料金表を基にした同等規模の開発・導入費用の比較目安です。仕様・対応範囲によって実際の金額は異なります。</p></div>
           <table class="prt" role="table" aria-label="開発・導入の規模と料金の目安">
             <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">規模</th><th scope="col" role="columnheader">てまへらしの料金</th><th scope="col" role="columnheader" class="pc-only">他社料金目安</th><th scope="col" role="columnheader">例</th></tr></thead>
             <tbody role="rowgroup">
@@ -1396,7 +1423,7 @@ try {
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>既存のITツールの導入だけでも頼めますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>はい。Google Workspace、Microsoft 365、Notion、kintoneなどの導入や設定からご相談いただけます。今のツールを活かせる場合は、その方法から考えます。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>ひとつの作業の自動化だけでも依頼できますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>はい。Excelの集計、メールの整理、データの転記など、小さな作業からご相談ください。既存のツールで対応するか、個別の仕組みをつくるかも含めてご提案します。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>開発・導入の料金は、どう決まりますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>規模ごとの料金と例は、<a href="#flow">料金</a>に載せています。実際の金額は、ご相談の内容をうかがったうえで見積にしてお出しします。見積はお引き受けする前にお出しし、その金額は有効期間（30日）内なら変わりません。</p></div></details>
-      <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>他社と比べて、なぜ安いのですか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>代表の私が、ご相談から開発・運用まで1人で担当するため、営業や管理の分業にかかる費用がありません。また、今お使いのExcelやGoogleなどを活かし、足りない部分だけを作るので、作る量も小さく済みます。料金は、公開されている他社の相場の半分以下から10分の1ほどを目安にしています。</p></div></details>
+      <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>他社と比べて、なぜ安いのですか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>代表の私が、ご相談から開発・運用まで1人で担当するため、営業・仲介・分業に伴う管理コストを抑えています。また、今お使いのExcelやGoogleなどを活かし、足りない部分だけを作るので、作る量も小さく済みます。同等規模の開発・導入で、他社相場の半額以下を目安に支援します。詳細は<a href="#price">料金表</a>をご覧ください。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>無料相談や提案のあと、必ず依頼する必要がありますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>必要ありません。提案内容や進め方をご確認いただき、納得したうえでご依頼ください。相談をしただけで契約や費用が発生することはありません。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>今のツールを、すべて変える必要がありますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>まずは現在のツールや運用を確認し、使い慣れたものを活かす方法を考えます。必要な部分だけを改善したり、既存ツール同士を連携させたりする方法もあります。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>AIが勝手に見積もりを決めたり、メールを送ったりしますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>見積依頼・問い合わせメールの整理では、AIやシステムは情報の整理と返信の下書きまでを担当します。金額・納期の確定と送信は、人が行います。ほかの自動化でも、任せる範囲と人が確認する範囲を事前に決めます。</p></div></details>
