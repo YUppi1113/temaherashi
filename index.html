@@ -21,6 +21,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
+<script>
+/* オープニングの準備：動きを減らす設定の人・2回目以降の表示・ページ内リンクから来た人には出さない */
+(function(){var D=document.documentElement;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var q=new URLSearchParams(location.search),f=q.get('intro'),seen=false;try{seen=sessionStorage.getItem('tmh-intro')==='1'}catch(e){}var deep=/^#(?!top$|main$)./.test(location.hash);D.classList.add('op-ha');if(f==='1'||(f!=='0'&&!seen&&!deep&&!q.has('sent')))D.classList.add('op-on');window.__tmhFail=setTimeout(function(){D.classList.add('op-hi');D.classList.remove('op-on');var o=document.getElementById('intro');if(o)o.remove()},9000)}catch(e){D.classList.remove('op-ha','op-on')}})();
+</script>
 <style>
 /* Century Gothic stand-in: TeX Gyre Adventor (GUST Font License), Latin subset */
 @font-face{font-family:"TH Gothic";src:url(data:font/woff;base64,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) format("woff");font-weight:400;font-display:swap}
@@ -101,6 +105,25 @@ p,li,dd{text-wrap:pretty}
 <symbol id="ic-tel" viewBox="0 0 24 24"><path d="M6.6 2.8l3 3.1c.5.5.5 1.2.1 1.7L8.3 9.3a12 12 0 0 0 6.4 6.4l1.7-1.4c.5-.4 1.2-.4 1.7.1l3.1 3c.5.5.5 1.3 0 1.8l-1.6 1.6c-.9.9-2.2 1.2-3.4.8A17.6 17.6 0 0 1 2.4 9.9c-.4-1.2-.1-2.5.8-3.4l1.6-1.6c.5-.5 1.3-.5 1.8-.1z"/></symbol>
 </defs>
 </svg>
+
+
+<div id="intro">
+  <canvas aria-hidden="true"></canvas>
+  <div class="it-fill" aria-hidden="true"></div>
+  <div class="it-lg" aria-hidden="true"><svg viewBox="0 0 5645 1629" focusable="false"><use href="#logo"/></svg><i class="it-gl"></i></div>
+  <p class="it-sub" aria-hidden="true">仕事のてま、へらします。</p>
+  <div class="it-ui" aria-hidden="true">
+    <i class="it-c c1"></i><i class="it-c c2"></i><i class="it-c c3"></i><i class="it-c c4"></i>
+    <p class="it-tl en">TEMAHERASHI<span>KYOTO&#160;&#160;35.01°N&#160;135.77°E</span></p>
+    <p class="it-pc en">LOADING<b>000<small>%</small></b></p>
+    <span class="it-bar"><i></i></span>
+    <div class="it-cap">
+      <p class="it-meta en"><span><b class="it-no">01</b> / 03</span><span>TASKS <b class="it-tk">000</b></span></p>
+      <p class="it-lines"><span>散らばった、毎日の手間。</span><span>並べて、整理する。</span><span>仕組みにして、へらす。</span></p>
+    </div>
+  </div>
+  <button class="it-skip en" type="button" aria-label="オープニングを飛ばす">SKIP<i></i></button>
+</div>
 
 <a class="skip" href="#main">本文へ移動</a>
 
@@ -186,6 +209,90 @@ p,li,dd{text-wrap:pretty}
 @media(max-width:899px){.hero-in{grid-template-columns:minmax(0,1fr)}.fig::before{right:-24vw;top:-10%;width:78vw;border-width:13vw}.fig{max-width:620px;margin-inline:auto;width:100%}.q{position:relative;left:auto;bottom:auto;display:inline-block;margin-top:-14px;margin-left:8px}}
 @media(max-width:600px){.kpi{grid-template-columns:minmax(0,1fr);gap:8px}.kpi li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);align-items:center;text-align:left;border-bottom:1px dotted var(--g4)}.kh{padding:12px;height:100%;display:flex;align-items:center;font-size:15px}.kv{padding:8px 14px;font-size:clamp(20px,6vw,26px)}.kpi{border-bottom:0;padding-bottom:0}}
 </style>
+<style>
+/* ===== オープニング ===== */
+#intro{display:none}
+.op-on #intro{display:block;position:fixed;inset:0;z-index:1000;background:#fff;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none}
+#intro canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.it-fill{position:absolute;inset:0;background:var(--b);visibility:hidden}
+.it-lg{position:absolute;left:0;top:0;transform-origin:0 0;visibility:hidden;overflow:hidden;will-change:transform,clip-path}
+.it-lg svg{display:block;width:100%;height:100%}
+.it-gl{position:absolute;top:0;bottom:0;left:0;width:42%;background:linear-gradient(105deg,rgba(255,255,255,0) 18%,rgba(255,255,255,.42) 50%,rgba(255,255,255,0) 82%);transform:translateX(-130%)}
+.it-sub{position:absolute;left:50%;top:0;margin:0;transform:translateX(-50%);color:var(--b);font:700 clamp(15px,1.45vw,19px)/1.4 var(--jp);letter-spacing:.24em;white-space:nowrap;opacity:0}
+.it-ui{position:absolute;inset:0;pointer-events:none;font-family:var(--en);color:var(--b);opacity:0}
+.it-c{position:absolute;width:20px;height:20px;border:0 solid var(--b);animation:it-c .8s cubic-bezier(.16,1,.3,1) .05s both}
+.it-c.c1{left:24px;top:24px;border-width:2px 0 0 2px}
+.it-c.c2{right:24px;top:24px;border-width:2px 2px 0 0}
+.it-c.c3{left:24px;bottom:24px;border-width:0 0 2px 2px}
+.it-c.c4{right:24px;bottom:24px;border-width:0 2px 2px 0}
+@keyframes it-c{from{opacity:0;transform:scale(2.2)}}
+.it-tl{position:absolute;left:60px;top:30px;margin:0;font-size:13px;font-weight:700;letter-spacing:.3em;line-height:1.5}
+.it-tl span{display:block;margin-top:2px;font-weight:400;font-size:11px;letter-spacing:.18em;color:var(--g5)}
+.it-pc{position:absolute;right:60px;top:28px;margin:0;text-align:right;font-size:11px;letter-spacing:.24em;line-height:1.2;color:var(--g5)}
+.it-pc b{display:block;margin-top:6px;font-size:32px;letter-spacing:.02em;color:var(--b);font-variant-numeric:tabular-nums}
+.it-pc small{font-size:14px;margin-left:3px}
+.it-bar{position:absolute;right:60px;top:90px;width:140px;height:2px;background:var(--g2)}
+.it-bar i{display:block;height:100%;background:var(--b);transform-origin:0 50%;transform:scaleX(0)}
+.it-cap{position:absolute;left:60px;bottom:54px}
+.it-meta{display:flex;gap:22px;margin:0;font-size:11px;letter-spacing:.22em;color:var(--g5)}
+.it-meta b{color:var(--b);font-weight:700;font-variant-numeric:tabular-nums}
+.it-lines{position:relative;width:15em;height:1.5em;margin:8px 0 0;overflow:hidden;font:700 clamp(19px,1.9vw,26px)/1.5 var(--jp);color:var(--k)}
+.it-lines span{position:absolute;left:0;top:0;white-space:nowrap;transform:translateY(110%);transition:transform .65s cubic-bezier(.16,1,.3,1)}
+.it-lines span.on{transform:none}
+.it-lines span.off{transform:translateY(-110%)}
+.it-skip{position:absolute;right:52px;bottom:46px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;background:#fff;border:1.5px solid var(--b);color:var(--b);font:700 12px/1 var(--en);letter-spacing:.26em;cursor:pointer;opacity:0;transition:background .15s,color .15s}
+.it-skip i{width:0;height:0;border-left:7px solid currentColor;border-block:4.5px solid transparent}
+.it-skip:hover,.it-skip:focus-visible{background:var(--b);color:#fff}
+@media(max-width:600px){
+  .it-c{width:14px;height:14px}.it-c.c1,.it-c.c3{left:14px}.it-c.c2,.it-c.c4{right:14px}.it-c.c1,.it-c.c2{top:14px}.it-c.c3,.it-c.c4{bottom:14px}
+  .it-tl{left:36px;top:22px;font-size:11px;letter-spacing:.24em}.it-tl span{font-size:9.5px;letter-spacing:.12em}
+  .it-pc{right:36px;top:20px;font-size:9.5px}.it-pc b{font-size:24px;margin-top:4px}.it-pc small{font-size:11px}
+  .it-bar{right:36px;top:68px;width:86px}
+  .it-cap{left:28px;bottom:34px}.it-meta{gap:14px;font-size:10px}.it-lines{width:11.5em;font-size:17px}
+  .it-skip{right:22px;bottom:30px;padding:0 14px;font-size:11px}
+}
+
+/* ===== 最初の画面の入り方 ===== */
+.op-on .hd .logo{opacity:0}
+.op-ha .hd{transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.op-ha:not(.op-on):not(.op-hi) .hd{transform:translateY(-104%)}
+.op-ha :is(.gn li,.hd-in>.btn,.mbtn){transition:opacity .6s ease,transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,.2s)}
+.op-ha:not(.op-hi) :is(.gn li,.hd-in>.btn,.mbtn){opacity:0;transform:translateY(-10px)}
+.op-ha .gn li:nth-child(2){--d:.27s}.op-ha .gn li:nth-child(3){--d:.34s}.op-ha .gn li:nth-child(4){--d:.41s}.op-ha .hd-in>.btn{--d:.5s}
+.op-ha :is(.kicker,.l1,.l2,.cta,.kpi li,.kpin,.q){transition:opacity .8s ease,transform 1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+.op-ha:not(.op-hi) :is(.kicker,.l1,.l2,.cta,.kpi li,.kpin){opacity:0;transform:translateY(22px)}
+.op-ha:not(.op-hi) .q{opacity:0;transform:translateX(-30px)}
+.op-ha .kicker{--d:.05s}.op-ha .l1{--d:.55s}.op-ha .l2{--d:.65s}.op-ha .cta{--d:.75s}
+.op-ha .kpi li:nth-child(1){--d:.85s}.op-ha .kpi li:nth-child(2){--d:.95s}.op-ha .kpi li:nth-child(3){--d:1.05s}.op-ha .kpin{--d:1.15s}.op-ha .q{--d:1.25s}
+.op-ha #hero-h>span{overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.op-ha #hero-h .hch{transition:transform 1.05s cubic-bezier(.16,1,.3,1),opacity .5s ease;transition-delay:calc(.14s + var(--i,0) * .045s)}
+.op-ha:not(.op-hi) #hero-h .hch{transform:translateY(112%);opacity:0}
+.kv .hcnt{font-variant-numeric:tabular-nums}
+.op-ha .fig::before{transition:scale 1.6s cubic-bezier(.16,1,.3,1),opacity 1s ease,translate 1s cubic-bezier(.16,1,.3,1)}
+.op-ha:not(.op-hi) .fig::before{scale:.45;opacity:0}
+.op-ha .fig svg .ap{transform-box:fill-box;transform-origin:50% 50%;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity .6s ease,stroke-dashoffset 1.3s cubic-bezier(.65,0,.35,1);transition-delay:var(--d,0s)}
+.op-ha .fig svg .ap-pop{transition-timing-function:cubic-bezier(.34,1.56,.64,1),ease,ease}
+.op-ha .fig svg .ap-bar{transform-origin:50% 100%}
+.op-ha .fig svg .ap-ln{transform-origin:0 50%}
+.op-ha .fig svg .ap-draw{stroke-dasharray:1}
+.op-ha:not(.op-hi) .fig svg .ap{opacity:0}
+.op-ha:not(.op-hi) .fig svg .ap-up{transform:translateY(28px)}
+.op-ha:not(.op-hi) .fig svg .ap-pop{transform:scale(.3)}
+.op-ha:not(.op-hi) .fig svg .ap-win{transform:scale(.86) translateY(14px)}
+.op-ha:not(.op-hi) .fig svg .ap-bar{transform:scaleY(0)}
+.op-ha:not(.op-hi) .fig svg .ap-ln{transform:scaleX(0)}
+.op-ha:not(.op-hi) .fig svg .ap-r{transform:translateX(-22px)}
+.op-ha:not(.op-hi) .fig svg .ap-f{transform:translateX(40px)}
+.op-ha:not(.op-hi) .fig svg .ap-draw{opacity:1;stroke-dashoffset:1}
+.fig svg .ap-pulse{opacity:0;transform-box:fill-box;transform-origin:50% 50%}
+.op-hi .fig svg .ap-pulse{animation:ap-pulse 2.6s cubic-bezier(.2,.7,.3,1) 2.2s infinite}
+@keyframes ap-pulse{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(2.7)}}
+@media (hover:hover) and (pointer:fine){
+  .op-hi .fig svg{transition:translate .9s cubic-bezier(.16,1,.3,1);translate:calc(var(--mx,0) * 10px) calc(var(--my,0) * 8px)}
+  .op-hi .fig::before{translate:calc(var(--mx,0) * -24px) calc(var(--my,0) * -18px)}
+}
+@media print{#intro{display:none!important}.op-ha :is(.hd,.gn li,.hd-in>.btn,.kicker,.l1,.l2,.cta,.kpi li,.kpin,.q,#hero-h .hch,.fig svg .ap){opacity:1!important;transform:none!important}}
+</style>
 <section class="hero" id="top" aria-labelledby="hero-h">
   <div class="wrap hero-in">
     <div>
@@ -201,9 +308,9 @@ p,li,dd{text-wrap:pretty}
     <figure class="fig">
       <svg viewBox="0 0 600 480" role="img" aria-labelledby="hero-alt">
         <title id="hero-alt">京都のお店で仕事の仕組みを整え、家族と過ごす余白が生まれる様子のイラスト</title>
-        <path d="M402 440a102 102 0 0 1 196 0z" fill="#EDEDFA"/>
-        <rect x="0" y="438" width="600" height="3" fill="#A6A6A6"/>
-        <!-- machiya -->
+        <path class="ap ap-pop" style="--d:.55s" d="M402 440a102 102 0 0 1 196 0z" fill="#EDEDFA"/>
+        <rect class="ap ap-ln" style="--d:.1s" x="0" y="438" width="600" height="3" fill="#A6A6A6"/>
+        <!-- machiya --><g class="ap ap-up" style="--d:.2s">
         <path d="M44 158h312l14 20H30z" fill="#595959"/>
         <rect x="56" y="150" width="288" height="9" fill="#3A3A3A"/>
         <rect x="62" y="178" width="276" height="66" fill="#fff" stroke="#BFBFBF" stroke-width="2"/>
@@ -231,33 +338,33 @@ p,li,dd{text-wrap:pretty}
         <path d="M234 380h80l5 5h-90z" fill="#A6A6A6"/>
         <rect x="202" y="272" width="140" height="6" fill="#3A3A3A"/>
         <rect x="205" y="278" width="43" height="58" fill="#0000FF"/><rect x="250.5" y="278" width="43" height="58" fill="#0000FF"/><rect x="296" y="278" width="43" height="58" fill="#0000FF"/>
-        <circle cx="272" cy="302" r="11" fill="none" stroke="#fff" stroke-width="5"/>
+        <circle cx="272" cy="302" r="11" fill="none" stroke="#fff" stroke-width="5"/></g>
         <!-- tasks -->
-        <g transform="rotate(-7 72 72)"><rect x="40" y="40" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-mail" x="50" y="56" width="44" height="33" color="#7F7F7F"/></g>
-        <g transform="rotate(6 150 58)"><rect x="118" y="26" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-sheet" x="128" y="38" width="44" height="39" color="#7F7F7F"/></g>
-        <g transform="rotate(-4 228 84)"><rect x="196" y="52" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-cal" x="207" y="62" width="42" height="42" color="#7F7F7F"/></g>
-        <circle cx="104" cy="40" r="9" fill="#FF0000" stroke="#fff" stroke-width="2.5"/><circle cx="257" cy="54" r="9" fill="#FF0000" stroke="#fff" stroke-width="2.5"/>
-        <use href="#ar-r" x="276" y="68" width="58" height="38" fill="#0000FF"/>
-        <!-- dashboard -->
+        <g class="ap ap-pop" style="--d:0.5s"><g transform="rotate(-7 72 72)"><rect x="40" y="40" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-mail" x="50" y="56" width="44" height="33" color="#7F7F7F"/></g></g>
+        <g class="ap ap-pop" style="--d:0.58s"><g transform="rotate(6 150 58)"><rect x="118" y="26" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-sheet" x="128" y="38" width="44" height="39" color="#7F7F7F"/></g></g>
+        <g class="ap ap-pop" style="--d:0.66s"><g transform="rotate(-4 228 84)"><rect x="196" y="52" width="64" height="64" fill="#fff" stroke="#BFBFBF" stroke-width="2"/><use href="#ic-cal" x="207" y="62" width="42" height="42" color="#7F7F7F"/></g></g>
+        <circle class="ap-pulse" cx="104" cy="40" r="9" fill="none" stroke="#FF0000" stroke-width="2"/><circle class="ap ap-pop" style="--d:.9s" cx="104" cy="40" r="9" fill="#FF0000" stroke="#fff" stroke-width="2.5"/><circle class="ap-pulse" style="animation-delay:3.1s" cx="257" cy="54" r="9" fill="none" stroke="#FF0000" stroke-width="2"/><circle class="ap ap-pop" style="--d:.98s" cx="257" cy="54" r="9" fill="#FF0000" stroke="#fff" stroke-width="2.5"/>
+        <use class="ap ap-r" style="--d:.8s" href="#ar-r" x="276" y="68" width="58" height="38" fill="#0000FF"/>
+        <!-- dashboard --><g class="ap ap-win" style="--d:.62s">
         <rect x="356" y="28" width="226" height="152" fill="#BFBFBF" opacity=".55"/>
         <rect x="350" y="22" width="226" height="152" fill="#fff" stroke="#0000FF" stroke-width="2"/>
         <rect x="350" y="22" width="226" height="22" fill="#0000FF"/>
         <circle cx="362" cy="33" r="3" fill="#fff"/><circle cx="372" cy="33" r="3" fill="#fff"/><circle cx="382" cy="33" r="3" fill="#fff"/>
         <rect x="362" y="56" width="94" height="76" fill="#ECF4FC"/>
-        <g fill="#0000FF"><rect x="370" y="104" width="10" height="20"/><rect x="398" y="92" width="10" height="32"/><rect x="426" y="78" width="10" height="46"/></g>
-        <g fill="#A2C9EE"><rect x="384" y="98" width="10" height="26"/><rect x="412" y="86" width="10" height="38"/><rect x="440" y="68" width="10" height="56"/></g>
+        <g class="ap ap-bar" style="--d:1.02s" fill="#0000FF"><rect x="370" y="104" width="10" height="20"/><rect x="398" y="92" width="10" height="32"/><rect x="426" y="78" width="10" height="46"/></g>
+        <g class="ap ap-bar" style="--d:1.1s" fill="#A2C9EE"><rect x="384" y="98" width="10" height="26"/><rect x="412" y="86" width="10" height="38"/><rect x="440" y="68" width="10" height="56"/></g>
         <rect x="366" y="124" width="86" height="2" fill="#595959"/>
-        <use href="#ic-chk" x="468" y="56" width="15" height="15" color="#0000FF"/><rect x="489" y="60" width="74" height="6" fill="#BFBFBF"/>
-        <use href="#ic-chk" x="468" y="78" width="15" height="15" color="#0000FF"/><rect x="489" y="82" width="62" height="6" fill="#BFBFBF"/>
-        <use href="#ic-chk" x="468" y="100" width="15" height="15" color="#0000FF"/><rect x="489" y="104" width="70" height="6" fill="#BFBFBF"/>
-        <use href="#ic-chk" x="468" y="122" width="15" height="15" color="#0000FF"/><rect x="489" y="126" width="54" height="6" fill="#BFBFBF"/>
-        <rect x="362" y="142" width="202" height="20" fill="#F2F2F2"/><rect x="368" y="149" width="58" height="6" fill="#0000FF"/><rect x="434" y="149" width="40" height="6" fill="#A6A6A6"/>
-        <path d="M244 342L350 174M304 342L576 174" stroke="#595959" stroke-width="1.3"/>
-        <!-- family -->
+        <use class="ap ap-pop" style="--d:1.16s" href="#ic-chk" x="468" y="56" width="15" height="15" color="#0000FF"/><rect x="489" y="60" width="74" height="6" fill="#BFBFBF"/>
+        <use class="ap ap-pop" style="--d:1.24s" href="#ic-chk" x="468" y="78" width="15" height="15" color="#0000FF"/><rect x="489" y="82" width="62" height="6" fill="#BFBFBF"/>
+        <use class="ap ap-pop" style="--d:1.32s" href="#ic-chk" x="468" y="100" width="15" height="15" color="#0000FF"/><rect x="489" y="104" width="70" height="6" fill="#BFBFBF"/>
+        <use class="ap ap-pop" style="--d:1.4s" href="#ic-chk" x="468" y="122" width="15" height="15" color="#0000FF"/><rect x="489" y="126" width="54" height="6" fill="#BFBFBF"/>
+        <rect x="362" y="142" width="202" height="20" fill="#F2F2F2"/><rect x="368" y="149" width="58" height="6" fill="#0000FF"/><rect x="434" y="149" width="40" height="6" fill="#A6A6A6"/></g>
+        <path class="ap ap-draw" style="--d:.95s" pathLength="1" d="M244 342L350 174M304 342L576 174" fill="none" stroke="#595959" stroke-width="1.3"/>
+        <!-- family --><g class="ap ap-f" style="--d:.78s">
         <use href="#pg-f" x="424" y="318" width="48" height="120" fill="#1D4999"/>
         <use href="#pg-f" x="470" y="326" width="45" height="112" fill="#ED7D31"/>
         <use href="#pg-f" x="516" y="368" width="28" height="70" fill="#0000FF"/>
-        <use href="#pg-dog" x="542" y="402" width="54" height="36" fill="#262626"/>
+        <use href="#pg-dog" x="542" y="402" width="54" height="36" fill="#262626"/></g>
       </svg>
       <figcaption class="q">あいた時間で、あなたの大切なことを。</figcaption>
     </figure>
@@ -266,11 +373,303 @@ p,li,dd{text-wrap:pretty}
     <ul class="kpi">
       <li><span class="vh">相談・提案は無料</span><span aria-hidden="true" class="kh">相談・提案</span><span aria-hidden="true" class="kv">無料</span></li>
       <li><span class="vh">開発・導入も当面無料（先着3社まで）</span><span aria-hidden="true" class="kh">開発・導入</span><span aria-hidden="true" class="kv kem"><span>当面無料</span><small class="kf">先着3社まで</small></span></li>
-      <li><span class="vh">保守・点検は月30,000円〜（税込）</span><span aria-hidden="true" class="kh">保守・点検</span><span aria-hidden="true" class="kv">月30,000円〜<small class="kt">（税込）</small></span></li>
+      <li><span class="vh">保守・点検は月30,000円〜（税込）</span><span aria-hidden="true" class="kh">保守・点検</span><span aria-hidden="true" class="kv">月<span class="hcnt" data-to="30000">30,000</span>円〜<small class="kt">（税込）</small></span></li>
     </ul>
     <p class="kpin">実績づくりのため、当面の開発・導入は<b>先着3社まで</b>無料で対応します。</p>
   </div>
 </section>
+<script>
+/* ===== オープニングと最初の画面の動き =====
+   流れ：散らばった手間（カード）が現れる → 格子に整列 → 走査線が通って自動処理（チェック） →
+   一つの青い箱（ロゴ）にまとまる → 画面全体が青になり、幕が上がってロゴがヘッダーの位置に収まる。
+   ?intro=1 で毎回再生、?intro=0 で無効、?introt=1.5 でその時刻の静止画（確認用）。 */
+(() => {
+'use strict';
+const D = document.documentElement;
+clearTimeout(window.__tmhFail);
+const $ = (s, r = document) => r.querySelector(s);
+if (!D.classList.contains('op-ha')) { const o = $('#intro'); if (o) o.remove(); return; }
+
+/* 見出しを1文字ずつに分ける（読み上げ用に見出し全体のラベルを付ける） */
+const h1 = $('#hero-h');
+if (h1 && !h1.dataset.split) {
+  h1.dataset.split = '1';
+  h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ''));
+  let n = 0;
+  h1.querySelectorAll(':scope>span').forEach(ln => {
+    const cs = [...ln.textContent];
+    ln.textContent = '';
+    ln.setAttribute('aria-hidden', 'true');
+    cs.forEach(c => { const s = document.createElement('span'); s.className = 'hch'; s.style.setProperty('--i', n++); s.textContent = c; ln.append(s); });
+  });
+}
+
+/* 料金の数字を数え上げる */
+const cnt = $('.kpi .hcnt');
+const countUp = () => {
+  if (!cnt) return;
+  const to = +cnt.dataset.to || 0, fmt = v => v.toLocaleString('ja-JP'), t0 = performance.now() + 950, dur = 1300;
+  cnt.textContent = fmt(0);
+  const st = now => {
+    const p = Math.min(1, Math.max(0, (now - t0) / dur)), e = p >= 1 ? 1 : 1 - Math.pow(2, -10 * p);
+    cnt.textContent = fmt(Math.round(to * e));
+    if (p < 1) requestAnimationFrame(st);
+  };
+  requestAnimationFrame(st);
+};
+
+/* マウスの位置に合わせて、図と円がわずかに逆方向へ動く */
+const fig = $('.hero .fig'), topEl = $('#top');
+if (fig && topEl && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  let raf = 0, mx = 0, my = 0;
+  topEl.addEventListener('pointermove', e => {
+    mx = e.clientX / innerWidth * 2 - 1; my = e.clientY / innerHeight * 2 - 1;
+    if (!raf) raf = requestAnimationFrame(() => { raf = 0; fig.style.setProperty('--mx', mx.toFixed(3)); fig.style.setProperty('--my', my.toFixed(3)); });
+  });
+  topEl.addEventListener('pointerleave', () => { fig.style.setProperty('--mx', 0); fig.style.setProperty('--my', 0); });
+}
+
+let heroDone = false;
+const heroIn = () => { if (heroDone) return; heroDone = true; D.classList.add('op-hi'); countUp(); };
+
+const ov = $('#intro');
+if (!D.classList.contains('op-on') || !ov) {
+  D.classList.remove('op-on');
+  if (ov) ov.remove();
+  requestAnimationFrame(() => requestAnimationFrame(heroIn));
+  return;
+}
+try { sessionStorage.setItem('tmh-intro', '1'); } catch (_) {}
+
+const cv = $('canvas', ov), cx = cv.getContext('2d');
+const fill = $('.it-fill', ov), lg = $('.it-lg', ov), gl = $('.it-gl', ov), sub = $('.it-sub', ov), ui = $('.it-ui', ov), skipB = $('.it-skip', ov);
+const pcN = $('.it-pc b', ov).firstChild, barI = $('.it-bar i', ov), noN = $('.it-no', ov), tkN = $('.it-tk', ov), caps = [...ov.querySelectorAll('.it-lines span')];
+const qs = new URLSearchParams(location.search);
+const FZ = qs.has('introt') ? Math.max(0, parseFloat(qs.get('introt')) || 0) : null;
+
+/* 時刻表（秒） */
+const TL = { ap0: .12, ap1: .82, or0: .78, sc0: 1.3, sc1: 1.8, cv0: 1.84, cv1: 2.34, lg0: 2.3, lg1: 2.64, gl0: 2.6, gl1: 2.96, ex0: 2.94, ex1: 3.28, ou0: 3.24, ou1: 3.86, end: 3.9 };
+
+const cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, pr = (t, a, b) => cl((t - a) / (b - a)), lerp = (a, b, t) => a + (b - a) * t;
+const eOB = x => { const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const eIOC = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eIOQ = x => x < .5 ? 8 * x * x * x * x : 1 - Math.pow(-2 * x + 2, 4) / 2;
+const eIOE = x => x <= 0 ? 0 : x >= 1 ? 1 : x < .5 ? Math.pow(2, 20 * x - 10) / 2 : (2 - Math.pow(2, -20 * x + 10)) / 2;
+const eOC = x => 1 - Math.pow(1 - x, 3), eIOS = x => -(Math.cos(Math.PI * x) - 1) / 2, eOE = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const BLUE = [0, 0, 255], BORD = [212, 212, 220], ICO = [138, 138, 146];
+const mix = (a, b, t) => 'rgb(' + Math.round(lerp(a[0], b[0], t)) + ',' + Math.round(lerp(a[1], b[1], t)) + ',' + Math.round(lerp(a[2], b[2], t)) + ')';
+let seed = 0x5EED;
+const rnd = () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+const KINDS = ['mail', 'sheet', 'cal', 'doc', 'chat', 'phone'];
+let W = 0, H = 0, dpr = 1, T = 0, G = 0, cols = 0, rows = 0, gx = 0, gy = 0, gw = 0, gh = 0, mob = false, bx = { x: 0, y: 0, w: 1, h: 1 }, dots = null, tiles = [];
+
+function layout() {
+  W = innerWidth; H = innerHeight; dpr = Math.min(2, window.devicePixelRatio || 1); mob = W < 600;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  const c = mob ? 6 : W < 1000 ? 9 : 11, r = mob ? 7 : W < 1000 ? 6 : 5;
+  if (c !== cols || r !== rows) {
+    cols = c; rows = r; seed = 0x5EED; tiles = [];
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      tiles.push({ c: i, r: j, k: KINDS[Math.floor(rnd() * 6)], nx: .07 + rnd() * .86, ny: .15 + rnd() * .68, r0: (rnd() - .5) * .7,
+        p1: rnd() * 6.3, p2: rnd() * 6.3, p3: rnd() * 6.3, amp: 6 + rnd() * 12, red: rnd() < .34, ta: TL.ap0 + rnd() * (TL.ap1 - TL.ap0 - .28) });
+    }
+  }
+  T = mob ? Math.min(40, (W - 64) / (cols + (cols - 1) * .32)) : Math.max(32, Math.min(48, W / 26, H / 15));
+  G = T * .32; gw = cols * T + (cols - 1) * G; gh = rows * T + (rows - 1) * G;
+  gx = (W - gw) / 2; gy = (H - gh) / 2 - (mob ? 16 : 0);
+  const bw = mob ? Math.min(W * .66, 260) : Math.min(W * .34, 420), bh = bw * 1629 / 5645;
+  bx = { x: (W - bw) / 2, y: (H - bh) / 2 - (mob ? 16 : 0), w: bw, h: bh };
+  tiles.forEach(p => {
+    p.od = ((p.c / (cols - 1)) * .75 + (p.r / (rows - 1)) * .25) * .32;
+    p.cd = Math.min(1, Math.hypot((p.c - (cols - 1) / 2) / (cols / 2), (p.r - (rows - 1) / 2) / (rows / 2)) / 1.2) * .08;
+  });
+  lg.style.width = bw + 'px'; lg.style.height = bh + 'px';
+  sub.style.top = (bx.y + bh + (mob ? 16 : 24)) + 'px';
+  dots = document.createElement('canvas'); dots.width = cv.width; dots.height = cv.height;
+  const d = dots.getContext('2d'); d.scale(dpr, dpr); d.fillStyle = '#E2E2EC';
+  const step = mob ? 22 : 28;
+  for (let y = step / 2; y < H; y += step) for (let x = step / 2; x < W; x += step) d.fillRect(x - .8, y - .8, 1.6, 1.6);
+}
+
+const rr = (x, y, w, h, r) => {
+  r = Math.max(0, Math.min(r, w / 2, h / 2));
+  cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath();
+};
+
+/* アイコン（-0.5〜0.5 の座標で描く） */
+const ICON = {
+  mail(c) { c.beginPath(); c.rect(-.5, -.36, 1, .72); c.stroke(); c.beginPath(); c.moveTo(-.44, -.3); c.lineTo(0, .06); c.lineTo(.44, -.3); c.stroke(); },
+  sheet(c, col) { c.beginPath(); c.rect(-.5, -.4, 1, .8); c.stroke(); c.fillStyle = col; c.fillRect(-.5, -.4, 1, .22); c.beginPath(); c.moveTo(-.5, .02); c.lineTo(.5, .02); c.moveTo(-.5, .21); c.lineTo(.5, .21); c.moveTo(-.17, -.18); c.lineTo(-.17, .4); c.moveTo(.17, -.18); c.lineTo(.17, .4); c.stroke(); },
+  cal(c, col) { c.beginPath(); c.rect(-.5, -.34, 1, .8); c.stroke(); c.fillStyle = col; c.fillRect(-.5, -.34, 1, .2); c.beginPath(); c.moveTo(-.24, -.5); c.lineTo(-.24, -.26); c.moveTo(.24, -.5); c.lineTo(.24, -.26); c.stroke(); for (let r = 0; r < 2; r++) for (let k = 0; k < 3; k++) { if (r && k === 2) continue; c.fillRect(-.36 + k * .28, -.02 + r * .21, .14, .11); } },
+  doc(c) { c.beginPath(); c.moveTo(-.36, -.48); c.lineTo(.14, -.48); c.lineTo(.36, -.26); c.lineTo(.36, .48); c.lineTo(-.36, .48); c.closePath(); c.stroke(); c.beginPath(); c.moveTo(.14, -.48); c.lineTo(.14, -.26); c.lineTo(.36, -.26); c.stroke(); c.beginPath(); c.moveTo(-.2, -.02); c.lineTo(.2, -.02); c.moveTo(-.2, .15); c.lineTo(.2, .15); c.moveTo(-.2, .32); c.lineTo(.06, .32); c.stroke(); },
+  chat(c, col) { c.beginPath(); c.moveTo(-.42, -.38); c.lineTo(.42, -.38); c.quadraticCurveTo(.5, -.38, .5, -.3); c.lineTo(.5, .16); c.quadraticCurveTo(.5, .24, .42, .24); c.lineTo(-.02, .24); c.lineTo(-.26, .44); c.lineTo(-.22, .24); c.lineTo(-.42, .24); c.quadraticCurveTo(-.5, .24, -.5, .16); c.lineTo(-.5, -.3); c.quadraticCurveTo(-.5, -.38, -.42, -.38); c.closePath(); c.stroke(); c.fillStyle = col; for (const x of [-.24, 0, .24]) { c.beginPath(); c.arc(x, -.07, .07, 0, 6.3); c.fill(); } },
+  phone(c, col) { c.beginPath(); c.moveTo(-.18, -.5); c.lineTo(.18, -.5); c.quadraticCurveTo(.28, -.5, .28, -.4); c.lineTo(.28, .4); c.quadraticCurveTo(.28, .5, .18, .5); c.lineTo(-.18, .5); c.quadraticCurveTo(-.28, .5, -.28, .4); c.lineTo(-.28, -.4); c.quadraticCurveTo(-.28, -.5, -.18, -.5); c.closePath(); c.stroke(); c.fillStyle = col; c.fillRect(-.08, .34, .16, .05); }
+};
+
+/* チェック印（size の正方形の中心を原点に、進み具合 k まで描く） */
+const CK = [[-.21, .02], [-.05, .18], [.23, -.13]], L1 = Math.hypot(.16, .16), L2 = Math.hypot(.28, .31);
+const check = (size, k, alpha) => {
+  if (k <= 0 || alpha <= 0) return;
+  const L = (L1 + L2) * k;
+  cx.save(); cx.globalAlpha *= alpha;
+  cx.beginPath(); cx.moveTo(CK[0][0] * size, CK[0][1] * size);
+  if (L <= L1) { const f = L / L1; cx.lineTo(lerp(CK[0][0], CK[1][0], f) * size, lerp(CK[0][1], CK[1][1], f) * size); }
+  else { cx.lineTo(CK[1][0] * size, CK[1][1] * size); const f = (L - L1) / L2; cx.lineTo(lerp(CK[1][0], CK[2][0], f) * size, lerp(CK[1][1], CK[2][1], f) * size); }
+  cx.lineWidth = size * .09; cx.lineCap = 'round'; cx.lineJoin = 'round'; cx.strokeStyle = '#fff'; cx.stroke(); cx.restore();
+};
+
+/* 手間カード1枚 */
+function tile(p, x, y, s, rot, a, blue, chk, sh, t) {
+  if (a <= 0 || s <= 0) return;
+  const h = T / 2, r = T * .13;
+  cx.save(); cx.globalAlpha = a; cx.translate(x, y); cx.rotate(rot); cx.scale(s, s);
+  if (sh > 0) { cx.fillStyle = 'rgba(16,16,64,' + (.08 * sh).toFixed(3) + ')'; rr(-h + T * .07, -h + T * .09, T, T, r); cx.fill(); }
+  rr(-h, -h, T, T, r); cx.fillStyle = '#fff'; cx.fill();
+  if (chk > 0) { cx.save(); cx.clip(); cx.fillStyle = '#0000FF'; cx.beginPath(); cx.arc(0, 0, T * .76 * eOC(cl(chk / .7)), 0, 6.3); cx.fill(); cx.restore(); }
+  rr(-h, -h, T, T, r); cx.lineWidth = 1.25; cx.strokeStyle = mix(BORD, BLUE, Math.max(blue, cl(chk * 3))); cx.stroke();
+  const ia = 1 - pr(chk, 0, .45);
+  if (ia > 0) {
+    const S = T * .5, col = mix(ICO, BLUE, blue);
+    cx.save(); cx.globalAlpha = a * ia; cx.scale(S, S); cx.lineWidth = Math.max(1.3, T * .045) / S; cx.lineJoin = 'round'; cx.lineCap = 'round'; cx.strokeStyle = col;
+    ICON[p.k](cx, col); cx.restore();
+  }
+  check(T, pr(chk, .3, 1), 1);
+  if (p.red) {
+    const rs = (1 - pr(chk, 0, .3)) * (1 + (1 - blue) * .14 * Math.sin(t * 9 + p.p1));
+    if (rs > 0) { cx.beginPath(); cx.arc(h - T * .06, -h + T * .06, T * .14 * rs, 0, 6.3); cx.fillStyle = '#FF2B2B'; cx.fill(); cx.lineWidth = T * .045; cx.strokeStyle = '#fff'; cx.stroke(); }
+  }
+  cx.restore();
+}
+
+/* 走査線（自動処理） */
+function scan(sx, sp) {
+  const a = Math.min(pr(sp, 0, .06), 1 - pr(sp, .94, 1)); if (a <= 0) return;
+  const top = gy - T * .7, bot = gy + gh + T * .7, tw = T * 2.4;
+  cx.save(); cx.globalAlpha = a;
+  const g = cx.createLinearGradient(sx - tw, 0, sx, 0); g.addColorStop(0, 'rgba(0,0,255,0)'); g.addColorStop(1, 'rgba(0,0,255,.16)');
+  cx.fillStyle = g; cx.fillRect(sx - tw, top, tw, bot - top);
+  cx.fillStyle = '#0000FF'; cx.fillRect(sx - 1.5, top, 3, bot - top);
+  const fs = mob ? 9 : 10;
+  cx.font = '700 ' + fs + 'px "TH Gothic","Century Gothic",sans-serif';
+  const lbl = 'AUTOMATE', lw = cx.measureText(lbl).width + 14;
+  cx.fillRect(sx - 1.5, top - fs * 2, lw, fs * 2);
+  cx.fillStyle = '#fff'; cx.textBaseline = 'middle'; cx.fillText(lbl, sx + 5.5, top - fs);
+  cx.restore();
+}
+
+let lastTk = -1, lastPc = -1, lastPh = -1, outStarted = false, hdR = null;
+const getHd = () => { const el = $('.hd .logo svg'); const r = el ? el.getBoundingClientRect() : { left: 20, top: 14, width: 140 }; return { x: r.left, y: r.top, w: r.width }; };
+
+function render(t) {
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
+  if (t < TL.ou0) {
+    const dA = pr(t, 0, .5) * (1 - pr(t, TL.sc1, TL.cv1));
+    if (dA > 0) { cx.globalAlpha = dA; cx.drawImage(dots, 0, 0, W, H); cx.globalAlpha = 1; }
+  }
+  const sp = pr(t, TL.sc0, TL.sc1), sx = lerp(gx - T * .8, gx + gw + T * .8, eIOS(sp));
+  let shown = 0, left = 0;
+  if (t < TL.cv0) {
+    for (const p of tiles) {
+      const ap = pr(t, p.ta, p.ta + .42); if (ap <= 0) continue;
+      shown++;
+      const ox = p.nx * W + Math.sin(t * 1.25 + p.p1) * p.amp, oy = p.ny * H + Math.cos(t * 1.05 + p.p2) * p.amp, orot = p.r0 + Math.sin(t * .9 + p.p3) * .07;
+      const oe = eIOC(pr(t, TL.or0 + p.od, TL.or0 + p.od + .56));
+      const tx = gx + p.c * (T + G) + T / 2, ty = gy + p.r * (T + G) + T / 2;
+      const chk = sp > 0 ? cl((sx - tx) / (T * 1.6)) : 0;
+      if (chk < .5) left++;
+      tile(p, lerp(ox, tx, oe), lerp(oy, ty, oe), eOB(ap), lerp(orot, 0, oe), pr(t, p.ta, p.ta + .12), pr(oe, .45, 1), chk, 1 - oe, t);
+    }
+    if (sp > 0 && sp < 1) scan(sx, sp);
+  } else if (t < TL.cv1 + .05) {
+    const cw = bx.w / cols, chh = bx.h / rows;
+    for (const p of tiles) {
+      const ce = eIOQ(pr(t, TL.cv0 + p.cd, TL.cv0 + p.cd + .4));
+      const g = ce > .8 ? (ce - .8) / .2 * .6 : 0;
+      const x = lerp(gx + p.c * (T + G), bx.x + p.c * cw, ce) - g, y = lerp(gy + p.r * (T + G), bx.y + p.r * chh, ce) - g;
+      const w = lerp(T, cw, ce) + 2 * g, h = lerp(T, chh, ce) + 2 * g;
+      rr(x, y, w, h, lerp(T * .13, 0, pr(ce, 0, .6))); cx.fillStyle = '#0000FF'; cx.fill();
+      const ca = 1 - pr(ce, 0, .3);
+      if (ca > 0) { cx.save(); cx.translate(x + w / 2, y + h / 2); check(Math.min(w, h), 1, ca); cx.restore(); }
+    }
+  }
+
+  /* 数字・文字の表示 */
+  const pc = Math.round(100 * eIOS(pr(t, .04, 2.56)));
+  if (pc !== lastPc) { lastPc = pc; pcN.nodeValue = String(pc).padStart(3, '0'); barI.style.transform = 'scaleX(' + (pc / 100) + ')'; }
+  const tk = t < TL.sc0 ? shown : t < TL.cv0 ? left : 0;
+  if (tk !== lastTk) { lastTk = tk; tkN.textContent = String(tk).padStart(3, '0'); }
+  const ph = t < .92 ? 0 : t < 1.46 ? 1 : 2;
+  if (ph !== lastPh) { lastPh = ph; caps.forEach((c, i) => { c.className = i === ph ? 'on' : i < ph ? 'off' : ''; }); noN.textContent = '0' + (ph + 1); }
+  const ua = pr(t, 0, .3) * (1 - pr(t, TL.ex0 - .08, TL.ex0 + .16));
+  ui.style.opacity = ua.toFixed(3); skipB.style.opacity = ua.toFixed(3); skipB.style.visibility = ua > .01 ? 'visible' : 'hidden';
+
+  /* 青い面（広がる → 幕が上がる） */
+  if (t >= TL.cv1 - .02) {
+    let ins;
+    if (t < TL.ou0) { const k = 1 - eIOE(pr(t, TL.ex0, TL.ex1)); ins = [bx.y * k, (W - bx.x - bx.w) * k, (H - bx.y - bx.h) * k, bx.x * k]; }
+    else ins = [0, 0, H * eIOC(pr(t, TL.ou0 + .04, TL.ou1)), 0];
+    fill.style.visibility = 'visible';
+    const cp = 'inset(' + ins.map(v => v.toFixed(1) + 'px').join(' ') + ')';
+    fill.style.clipPath = cp; fill.style.webkitClipPath = cp;
+  } else fill.style.visibility = 'hidden';
+
+  /* ロゴ（左から現れる → ヘッダーの位置へ移動） */
+  if (t >= TL.lg0) {
+    const e = eIOC(pr(t, TL.lg0, TL.lg1));
+    lg.style.visibility = 'visible';
+    const lc = 'inset(0 ' + ((1 - e) * 100).toFixed(2) + '% 0 0)';
+    lg.style.clipPath = lc; lg.style.webkitClipPath = lc;
+    let x = bx.x, y = bx.y, s = 1;
+    if (t >= TL.ou0) { if (!hdR) hdR = getHd(); const f = eIOE(pr(t, TL.ou0, TL.ou1)); x = lerp(bx.x, hdR.x, f); y = lerp(bx.y, hdR.y, f); s = lerp(1, hdR.w / bx.w, f); }
+    lg.style.transform = 'translate(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px) scale(' + s.toFixed(4) + ')';
+  } else lg.style.visibility = 'hidden';
+  gl.style.transform = 'translateX(' + lerp(-130, 260, eIOC(pr(t, TL.gl0, TL.gl1))).toFixed(1) + '%)';
+  const se = eOE(pr(t, TL.lg0 + .14, TL.lg1 + .24));
+  sub.style.opacity = (se * (1 - pr(t, TL.ex0 - .12, TL.ex0 + .04))).toFixed(3);
+  sub.style.transform = 'translate(-50%,' + ((1 - se) * 14).toFixed(1) + 'px)';
+
+  if (t >= TL.ou0 && !outStarted) {
+    outStarted = true;
+    ov.style.background = 'transparent'; cv.style.visibility = 'hidden'; ov.style.pointerEvents = 'none';
+    heroIn();
+  }
+}
+
+/* 再生・スキップ */
+let vt = 0, last = 0, done = false, skipping = false, lastFrame = performance.now();
+const speed = () => skipping ? (vt < TL.ex0 ? 6.5 : 1.7) : 1;
+const skip = () => { if (!skipping && vt < TL.ex0) skipping = true; };
+const wopt = { passive: false };
+const onWheel = e => { if (!done) { e.preventDefault(); skip(); } };
+const onKey = e => { if (e.key === 'Tab') return; if ([' ', 'ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End'].includes(e.key)) e.preventDefault(); skip(); };
+const onResize = () => { layout(); hdR = null; };
+let wd = 0;
+function finish() {
+  if (done) return; done = true;
+  heroIn(); ov.remove(); D.classList.remove('op-on');
+  removeEventListener('wheel', onWheel, wopt); removeEventListener('touchmove', onWheel, wopt); removeEventListener('keydown', onKey); removeEventListener('resize', onResize);
+  clearInterval(wd);
+}
+function frame(now) {
+  if (done) return;
+  try {
+    const dt = last ? Math.min(.05, (now - last) / 1000) : 0; last = now; lastFrame = now;
+    vt = FZ == null ? vt + dt * speed() : FZ;
+    render(vt);
+    if (FZ == null && vt >= TL.end) { finish(); return; }
+    requestAnimationFrame(frame);
+  } catch (err) { finish(); }
+}
+try {
+  ov.addEventListener('click', skip);
+  addEventListener('wheel', onWheel, wopt); addEventListener('touchmove', onWheel, wopt); addEventListener('keydown', onKey); addEventListener('resize', onResize);
+  wd = setInterval(() => { if (done) { clearInterval(wd); return; } if (document.visibilityState === 'visible' && performance.now() - lastFrame > 3000) finish(); }, 1000);
+  layout(); render(FZ == null ? 0 : FZ);
+  requestAnimationFrame(frame);
+} catch (err) { finish(); }
+})();
+</script>
 
 
 <style>
