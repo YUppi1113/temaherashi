@@ -1223,7 +1223,6 @@ try {
 .prt thead th.prhl{background:var(--r);color:#fff}
 .prt .prz{width:4.4em;text-align:center;background:var(--pl);color:var(--b);font:700 clamp(22px,2.2vw,28px)/1 var(--en)}
 .prt .prnm{width:8.5em;background:var(--pl);color:var(--b);font-size:16px;white-space:nowrap}
-.prt .prh{white-space:nowrap}
 .prt .prsd{white-space:nowrap;color:var(--m)}
 .prt .prhf{white-space:nowrap;color:var(--r);font-weight:700;font-size:clamp(17px,1.5vw,20px)}
 .prt .prpc{white-space:nowrap;font-weight:700;color:var(--k);font-size:clamp(16px,1.4vw,18px)}
@@ -1238,7 +1237,7 @@ try {
 .prt thead{display:none}
 .prt tr{display:grid;grid-template-columns:62px minmax(0,1fr);margin-top:12px;border:1px solid var(--g4)}
 .prt th,.prt td{border:0;padding:7px 14px}
-.prt .prz{grid-row:1/span 4;display:grid;place-items:center;width:auto;border-right:1px solid var(--g4)}
+.prt .prz{grid-row:1/span 3;display:grid;place-items:center;width:auto;border-right:1px solid var(--g4)}
 .prt td[data-l]::before{content:attr(data-l);display:inline-block;min-width:7.4em;font-size:13px;font-weight:400;color:var(--m)}
 .prt td.prex{border-top:1px dotted var(--g4);padding-top:10px;padding-bottom:12px}
 .prt.prpl tr{grid-template-columns:minmax(0,1fr)}
@@ -1262,14 +1261,14 @@ try {
       <article class="prc prmn" aria-labelledby="pr3-h">
         <div class="prc-h"><p class="prc-s">STEP 03</p><h3 id="pr3-h">開発・導入</h3><p class="prc-v"><span class="en">2</span>万円〜</p></div>
         <div class="prc-b">
-          <p class="prc-d">作業時間で決まります。見積は、お引き受けする前にお出しします。</p>
+          <p class="prc-d">見積は、お引き受けする前にお出しします。</p>
           <table class="prt" role="table" aria-label="開発・導入の規模と料金の目安">
-            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">規模</th><th scope="col" role="columnheader">作業時間の目安</th><th scope="col" role="columnheader">標準料金</th><th scope="col" class="prhl" role="columnheader">当面の半額</th><th scope="col" role="columnheader">例</th></tr></thead>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">規模</th><th scope="col" role="columnheader">標準料金</th><th scope="col" class="prhl" role="columnheader">当面の半額</th><th scope="col" role="columnheader">例</th></tr></thead>
             <tbody role="rowgroup">
-              <tr role="row"><th scope="row" class="prz" role="rowheader">S</th><td class="prh" data-l="作業時間の目安" role="cell">10時間前後</td><td class="prsd" data-l="標準料金" role="cell"><span class="en">4</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">2</span>万円〜</td><td class="prex" role="cell"><ul><li>Workspaceの初期設定</li><li>1つの集計・転記・通知の自動化</li><li>入力フォーム＋一覧</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">M</th><td class="prh" data-l="作業時間の目安" role="cell">20時間前後</td><td class="prsd" data-l="標準料金" role="cell"><span class="en">8</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">4</span>万円〜</td><td class="prex" role="cell"><ul><li>共有ドライブの設計と研修</li><li>帳票・請求書の作成の自動化</li><li>LINE AIチャット、議事録AI</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">L</th><td class="prh" data-l="作業時間の目安" role="cell">40時間前後</td><td class="prsd" data-l="標準料金" role="cell"><span class="en">16</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">8</span>万円〜</td><td class="prex" role="cell"><ul><li>kintone 3〜5アプリ</li><li>メール→AI抽出→台帳の連携</li><li>顧客・予約管理、社内文書検索AI</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">XL</th><td class="prh" data-l="作業時間の目安" role="cell">60時間〜</td><td class="prsd" data-l="標準料金" role="cell"><span class="en">30</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">15</span>万円〜</td><td class="prex" role="cell"><ul><li>全社のツール移行</li><li>受注〜請求まで一気通貫の自動化</li><li>受発注・在庫管理（承認フロー付き）</li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">S</th><td class="prsd" data-l="標準料金" role="cell"><span class="en">4</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">2</span>万円〜</td><td class="prex" role="cell"><ul><li>Workspaceの初期設定</li><li>1つの集計・転記・通知の自動化</li><li>入力フォーム＋一覧</li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">M</th><td class="prsd" data-l="標準料金" role="cell"><span class="en">8</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">4</span>万円〜</td><td class="prex" role="cell"><ul><li>共有ドライブの設計と研修</li><li>帳票・請求書の作成の自動化</li><li>LINE AIチャット、議事録AI</li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">L</th><td class="prsd" data-l="標準料金" role="cell"><span class="en">16</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">8</span>万円〜</td><td class="prex" role="cell"><ul><li>kintone 3〜5アプリ</li><li>メール→AI抽出→台帳の連携</li><li>顧客・予約管理、社内文書検索AI</li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">XL</th><td class="prsd" data-l="標準料金" role="cell"><span class="en">30</span>万円〜</td><td class="prhf" data-l="当面の半額" role="cell"><span class="en">15</span>万円〜</td><td class="prex" role="cell"><ul><li>全社のツール移行</li><li>受注〜請求まで一気通貫の自動化</li><li>受発注・在庫管理（承認フロー付き）</li></ul></td></tr>
             </tbody>
           </table>
           <p class="prc-i">設計・テスト・使い方の説明・手順書を含みます。</p>
@@ -1280,11 +1279,11 @@ try {
         <div class="prc-b">
           <p class="prc-d">導入後1か月は無料で調整します。そのあと続けたい場合だけ、お選びください。</p>
           <table class="prt prpl" role="table" aria-label="保守・点検のプラン">
-            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">プラン</th><th scope="col" role="columnheader">料金</th><th scope="col" role="columnheader">枠</th><th scope="col" role="columnheader">内容</th></tr></thead>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">プラン</th><th scope="col" role="columnheader">料金</th><th scope="col" role="columnheader">内容</th></tr></thead>
             <tbody role="rowgroup">
-              <tr role="row"><th scope="row" class="prnm" role="rowheader">ライト</th><td class="prpc" data-l="料金" role="cell">月<span class="en">1</span>万円〜</td><td class="prh" data-l="枠" role="cell">月1時間</td><td class="prex" role="cell">不具合対応、使い方の質問</td></tr>
-              <tr role="row"><th scope="row" class="prnm" role="rowheader">スタンダード</th><td class="prpc" data-l="料金" role="cell">月<span class="en">3</span>万円〜</td><td class="prh" data-l="枠" role="cell">月3時間</td><td class="prex" role="cell">＋軽い変更、月1回の動作確認と報告、連携サービスの仕様変更対応</td></tr>
-              <tr role="row"><th scope="row" class="prnm" role="rowheader">プラス</th><td class="prpc" data-l="料金" role="cell">月<span class="en">6</span>万円〜</td><td class="prh" data-l="枠" role="cell">月8時間</td><td class="prex" role="cell">＋月1回の定例相談・改善提案、返信1営業日以内</td></tr>
+              <tr role="row"><th scope="row" class="prnm" role="rowheader">ライト</th><td class="prpc" data-l="料金" role="cell">月<span class="en">1</span>万円〜</td><td class="prex" role="cell">不具合対応、使い方の質問</td></tr>
+              <tr role="row"><th scope="row" class="prnm" role="rowheader">スタンダード</th><td class="prpc" data-l="料金" role="cell">月<span class="en">3</span>万円〜</td><td class="prex" role="cell">＋軽い変更、月1回の動作確認と報告、連携サービスの仕様変更対応</td></tr>
+              <tr role="row"><th scope="row" class="prnm" role="rowheader">プラス</th><td class="prpc" data-l="料金" role="cell">月<span class="en">6</span>万円〜</td><td class="prex" role="cell">＋月1回の定例相談・改善提案、返信1営業日以内</td></tr>
             </tbody>
           </table>
         </div>
@@ -1419,7 +1418,7 @@ try {
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>AIやITに詳しくなくても相談できますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>もちろんです。専門用語をできるだけ使わずに説明します。ツールの設定、使い方の説明、マニュアルづくりまでお手伝いします。すでにツールを使っている方の改善相談も歓迎です。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>既存のITツールの導入だけでも頼めますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>はい。Google Workspace、Microsoft 365、Notion、kintoneなどの導入や設定からご相談いただけます。今のツールを活かせる場合は、その方法から考えます。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>ひとつの作業の自動化だけでも依頼できますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>はい。Excelの集計、メールの整理、データの転記など、小さな作業からご相談ください。既存のツールで対応するか、個別の仕組みをつくるかも含めてご提案します。</p></div></details>
-      <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>開発・導入の料金は、どう決まりますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>作業時間で決まります。規模ごとの目安と料金は、<a href="#flow">料金</a>に載せています。見積はお引き受けする前にお出しし、その金額は有効期間（30日）内なら変わりません。</p></div></details>
+      <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>開発・導入の料金は、どう決まりますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>規模ごとの標準料金と例は、<a href="#flow">料金</a>に載せています。実際の金額は、ご相談の内容をうかがったうえで見積にしてお出しします。見積はお引き受けする前にお出しし、その金額は有効期間（30日）内なら変わりません。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>当面の半額は、いつまでですか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>終わる時期は決めていませんが、予告なく終了する場合があります。お出しした見積の金額は、有効期間（30日）内なら変わりません。なお、保守・点検は半額の対象外です。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>無料相談や提案のあと、必ず依頼する必要がありますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>必要ありません。提案内容や進め方をご確認いただき、納得したうえでご依頼ください。相談をしただけで契約や費用が発生することはありません。</p></div></details>
       <details class="qa"><summary><span class="qm" aria-hidden="true">Q</span><h3>今のツールを、すべて変える必要がありますか？</h3><i class="qi" aria-hidden="true"></i></summary><div class="ans"><span class="am" aria-hidden="true">A</span><p>まずは現在のツールや運用を確認し、使い慣れたものを活かす方法を考えます。必要な部分だけを改善したり、既存ツール同士を連携させたりする方法もあります。</p></div></details>
