@@ -1192,14 +1192,7 @@ try {
 .prc-v .en{font-size:1.14em}
 .prc-b{padding:clamp(18px,2.4vw,26px) clamp(18px,2.4vw,30px)}
 .prc-d{font-size:clamp(15px,1.3vw,17px);line-height:1.85;font-weight:700;color:var(--k)}
-.price-policy{margin-top:22px;padding:clamp(14px,2vw,24px);border:2px solid var(--b);background:var(--pl)}
-.price-policy h4{color:var(--b);font-size:clamp(17px,1.8vw,21px);line-height:1.5}
-.price-policy-intro{font-size:15px;margin-top:7px}
-.price-reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0;list-style:none}
-.price-reasons li{display:grid;align-content:start;gap:5px;background:#fff;border:1px solid var(--g3);padding:12px;font-size:14px;line-height:1.65}
-.price-reasons b{font-size:15px;color:var(--b)}
-.price-policy-note{font-size:13px;color:var(--m);line-height:1.6;margin-top:12px}
-@media(max-width:760px){.price-reasons{grid-template-columns:minmax(0,1fr);gap:8px}.price-reasons li{padding:10px 12px}}
+.price-policy{margin-top:30px;padding:clamp(22px,2.6vw,30px) 0 0;border-top:2px solid var(--b);background:none;counter-reset:pr}.price-policy-en{font:700 12px/1 var(--en);letter-spacing:.22em;color:var(--b);margin:0 0 10px}.price-policy h4{color:var(--k);font-size:clamp(20px,2.1vw,26px);line-height:1.45;font-weight:700;letter-spacing:.02em}.price-policy-intro{font-size:15px;line-height:1.8;color:var(--m);margin-top:8px}.price-reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:clamp(20px,2.4vw,28px) 0 0;list-style:none;border-top:1px solid var(--g3)}.price-reasons li{position:relative;display:grid;align-content:start;gap:8px;padding:22px clamp(14px,2vw,26px) 4px;font-size:14px;line-height:1.85;color:var(--t);counter-increment:pr}.price-reasons li:first-child{padding-left:0}.price-reasons li+li{border-left:1px solid var(--g3)}.price-reasons li::before{content:counter(pr,decimal-leading-zero);font:700 30px/1 var(--en);letter-spacing:.02em;color:var(--b);margin-bottom:6px}.price-reasons li::after{content:"";position:absolute;left:0;top:-1px;width:36px;height:3px;background:var(--b)}.price-reasons li+li::after{left:clamp(14px,2vw,26px)}.price-reasons b{font-size:16px;line-height:1.5;color:var(--k);font-weight:700}.price-reasons span{color:var(--m)}.price-policy-note{font-size:12.5px;color:var(--m);line-height:1.8;margin-top:20px;padding-left:1.1em;text-indent:-1.1em}.price-policy-note::before{content:"※";margin-right:.1em}@media(max-width:760px){.price-policy{margin-top:26px}.price-reasons{grid-template-columns:minmax(0,1fr);margin-top:18px}.price-reasons li{grid-template-columns:2.4em minmax(0,1fr);column-gap:12px;row-gap:4px;padding:16px 0;border-top:0}.price-reasons li+li{border-left:0;border-top:1px solid var(--g3)}.price-reasons li::before{grid-row:1 / span 2;font-size:24px;margin:2px 0 0}.price-reasons li::after{display:none}.price-reasons li:first-child{padding-left:0}.price-reasons b{font-size:15.5px}}
 .prt{width:100%;margin-top:18px;border-collapse:collapse;font-size:15px;line-height:1.65}
 .prt th,.prt td{border:1px solid var(--g4);padding:12px 14px;text-align:left;vertical-align:middle}
 .prt thead th{background:var(--pl);color:var(--b);font-size:14px;white-space:nowrap}
@@ -1296,7 +1289,7 @@ try {
             </tbody>
           </table>
           <p class="prc-i">設計・テスト・使い方の説明・手順書を含みます。</p>
-          <div class="price-policy"><h4>なぜお安く支援できるのか。</h4><p class="price-policy-intro">低価格でも、必要な設計・テスト・使い方の説明まで丁寧に対応します。</p><ul class="price-reasons"><li><b>代表が直接対応</b><span>相談から開発・導入まで一人で担当し、仲介や分業にかかる管理コストを抑えます。</span></li><li><b>AIを活用した効率的な開発</b><span>設計・コード作成・テストの補助にAIを活用し、代表が内容を確認・検証することで、開発にかかる工数を抑えます。</span></li><li><b>必要な機能に絞って開発</b><span>まずは改善効果の大きい部分から、小さく始められる構成をご提案します。</span></li></ul><p class="price-policy-note">他社相場の半額以下は、上の料金表を基にした同等規模の開発・導入費用の比較目安です。仕様・対応範囲によって実際の金額は異なります。</p></div>
+          <div class="price-policy"><p class="price-policy-en" aria-hidden="true">WHY AFFORDABLE</p><h4>なぜお安く支援できるのか。</h4><p class="price-policy-intro">低価格でも、必要な設計・テスト・使い方の説明まで丁寧に対応します。</p><ul class="price-reasons"><li><b>代表が直接対応</b><span>相談から開発・導入まで一人で担当し、仲介や分業にかかる管理コストを抑えます。</span></li><li><b>AIを活用した効率的な開発</b><span>設計・コード作成・テストの補助にAIを活用し、代表が内容を確認・検証することで、開発にかかる工数を抑えます。</span></li><li><b>必要な機能に絞って開発</b><span>まずは改善効果の大きい部分から、小さく始められる構成をご提案します。</span></li></ul><p class="price-policy-note">他社相場の半額以下は、上の料金表を基にした同等規模の開発・導入費用の比較目安です。仕様・対応範囲によって実際の金額は異なります。</p></div>
         </div>
       </article>
       <article class="prc" aria-labelledby="pr4-h">
