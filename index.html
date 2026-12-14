@@ -889,10 +889,6 @@ try {
 .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:clamp(28px,3vw,40px)}
 .tab{position:relative;display:flex;align-items:center;gap:10px;min-height:66px;padding:10px 12px;background:#fff;border:1px solid var(--g4);color:var(--k);font:700 15px/1.45 var(--jp);text-align:left;cursor:pointer}
 .tab .en{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--b);color:var(--b);font-size:14px;line-height:24px;text-align:center}
-.tab-main{display:grid;flex:1;gap:3px;min-width:0}
-.tab-main>span{overflow-wrap:anywhere}
-.tab-price{color:var(--b);font-size:13px;font-weight:700;line-height:1.35;white-space:nowrap}
-.tab[aria-selected=true] .tab-price,.tab[aria-expanded=true] .tab-price{color:#fff}
 .case-price-note{margin-top:14px;font-size:14px;line-height:1.75;color:var(--m)}
 .case-price-note a{margin-left:.4em;font-weight:700;white-space:nowrap}
 .case-price-note+.tabs{margin-top:clamp(16px,2vw,24px)}
@@ -900,7 +896,7 @@ try {
 .cprice-k{flex-basis:100%;font-size:13px;color:var(--m);font-weight:700}
 .cprice-v{color:var(--b);font-size:clamp(23px,2.3vw,31px);font-weight:700;white-space:nowrap}
 .cprice-tier{font-size:13px;color:var(--m);white-space:nowrap}
-@media(max-width:760px){.tabs.acc .tab{min-height:68px}.cprice{padding:10px 12px}.tab-price{font-size:13px}}
+@media(max-width:760px){.cprice{padding:10px 12px}}
 .tab:hover{border-color:var(--b);background:var(--pl)}
 .tab[aria-selected=true]{background:var(--b);border-color:var(--b);color:#fff}
 .tab[aria-selected=true] .en{background:#fff;border-color:#fff}
@@ -977,11 +973,11 @@ try {
 
     <p class="case-price-note">各例の開発・導入費用の目安（税込）を掲載しています。機能や連携範囲により変動し、ツール利用料は別途となります。<a href="#flow">料金表を見る</a></p>
     <div class="tabs" role="tablist" aria-label="業務改善の活用例">
-      <button class="tab" role="tab" type="button" id="t1" aria-controls="c1" aria-selected="true"><span class="en" aria-hidden="true">1</span><span class="tab-main"><span>見積・問い合わせメール</span><small class="tab-price">8〜16万円</small></span></button>
-      <button class="tab" role="tab" type="button" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">2</span><span class="tab-main"><span>Excel集計・帳票</span><small class="tab-price">4〜16万円</small></span></button>
-      <button class="tab" role="tab" type="button" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">3</span><span class="tab-main"><span>予約・顧客管理</span><small class="tab-price">16〜30万円</small></span></button>
-      <button class="tab" role="tab" type="button" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">4</span><span class="tab-main"><span>議事録・文書作成</span><small class="tab-price">8〜16万円</small></span></button>
-      <button class="tab" role="tab" type="button" id="t5" aria-controls="c5" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">5</span><span class="tab-main"><span>社内FAQ・マニュアル検索</span><small class="tab-price">16〜30万円</small></span></button>
+      <button class="tab" role="tab" type="button" id="t1" aria-controls="c1" aria-selected="true"><span class="en" aria-hidden="true">1</span>見積・問い合わせメール</button>
+      <button class="tab" role="tab" type="button" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">2</span>Excel集計・帳票</button>
+      <button class="tab" role="tab" type="button" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">3</span>予約・顧客管理</button>
+      <button class="tab" role="tab" type="button" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">4</span>議事録・文書作成</button>
+      <button class="tab" role="tab" type="button" id="t5" aria-controls="c5" aria-selected="false" tabindex="-1"><span class="en" aria-hidden="true">5</span>社内FAQ・マニュアル検索</button>
     </div>
 
     <!-- case 1 -->
@@ -1196,12 +1192,12 @@ try {
 .prc-v .en{font-size:1.14em}
 .prc-b{padding:clamp(18px,2.4vw,26px) clamp(18px,2.4vw,30px)}
 .prc-d{font-size:clamp(15px,1.3vw,17px);line-height:1.85;font-weight:700;color:var(--k)}
-.price-policy{margin-top:18px;padding:clamp(14px,2vw,24px);border:1px solid var(--b);background:var(--pl)}
-.price-policy h4{color:var(--b);font-size:clamp(17px,1.8vw,21px)}
+.price-policy{margin-top:22px;padding:clamp(14px,2vw,24px);border:2px solid var(--r);background:#FFF2F2}
+.price-policy h4{color:#C40000;font-size:clamp(17px,1.8vw,21px);line-height:1.5}
 .price-policy-intro{font-size:15px;margin-top:7px}
 .price-reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0;list-style:none}
-.price-reasons li{display:grid;align-content:start;gap:5px;background:#fff;border:1px solid var(--g3);padding:12px;font-size:14px;line-height:1.65}
-.price-reasons b{font-size:15px;color:var(--b)}
+.price-reasons li{display:grid;align-content:start;gap:5px;background:#fff;border:1px solid #E8B6B6;padding:12px;font-size:14px;line-height:1.65}
+.price-reasons b{font-size:15px;color:#C40000}
 .price-policy-note{font-size:13px;color:var(--m);line-height:1.6;margin-top:12px}
 @media(max-width:760px){.price-reasons{grid-template-columns:minmax(0,1fr);gap:8px}.price-reasons li{padding:10px 12px}}
 .prt{width:100%;margin-top:18px;border-collapse:collapse;font-size:15px;line-height:1.65}
@@ -1290,7 +1286,6 @@ try {
         <div class="prc-h"><p class="prc-s">STEP 03</p><h3 id="pr3-h">開発・導入</h3><p class="prc-v"><span class="en">4</span>万円〜</p></div>
         <div class="prc-b">
           <p class="prc-d">見積は、お引き受けする前にお出しします。</p>
-          <div class="price-policy"><h4>お安く支援できる理由</h4><p class="price-policy-intro">低価格でも、必要な設計・テスト・使い方の説明まで丁寧に対応します。</p><ul class="price-reasons"><li><b>代表が直接対応</b><span>相談から開発・導入まで一人で担当し、仲介や分業にかかる管理コストを抑えます。</span></li><li><b>今あるツールを活用</b><span>ExcelやGoogle Workspaceなど、使い慣れた仕組みを活かし、ゼロから作る範囲を減らします。</span></li><li><b>必要な機能に絞って開発</b><span>まずは改善効果の大きい部分から、小さく始められる構成をご提案します。</span></li></ul><p class="price-policy-note">他社相場の半額以下は、下の料金表を基にした同等規模の開発・導入費用の比較目安です。仕様・対応範囲によって実際の金額は異なります。</p></div>
           <table class="prt" role="table" aria-label="開発・導入の規模と料金の目安">
             <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">規模</th><th scope="col" role="columnheader">てまへらしの料金</th><th scope="col" role="columnheader" class="pc-only">他社料金目安</th><th scope="col" role="columnheader">例</th></tr></thead>
             <tbody role="rowgroup">
@@ -1301,6 +1296,7 @@ try {
             </tbody>
           </table>
           <p class="prc-i">設計・テスト・使い方の説明・手順書を含みます。</p>
+          <div class="price-policy"><h4>なぜ他社相場の半額以下で支援できるのか？</h4><p class="price-policy-intro">低価格でも、必要な設計・テスト・使い方の説明まで丁寧に対応します。</p><ul class="price-reasons"><li><b>代表が直接対応</b><span>相談から開発・導入まで一人で担当し、仲介や分業にかかる管理コストを抑えます。</span></li><li><b>今あるツールを活用</b><span>ExcelやGoogle Workspaceなど、使い慣れた仕組みを活かし、ゼロから作る範囲を減らします。</span></li><li><b>必要な機能に絞って開発</b><span>まずは改善効果の大きい部分から、小さく始められる構成をご提案します。</span></li></ul><p class="price-policy-note">他社相場の半額以下は、上の料金表を基にした同等規模の開発・導入費用の比較目安です。仕様・対応範囲によって実際の金額は異なります。</p></div>
         </div>
       </article>
       <article class="prc" aria-labelledby="pr4-h">
