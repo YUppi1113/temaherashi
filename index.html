@@ -1443,10 +1443,27 @@ try {
 .slot select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M0 0h12L6 8z' fill='%230000FF'/%3E%3C/svg%3E") right 14px center/12px 8px no-repeat;padding-right:40px;cursor:pointer}
 .later{display:flex;align-items:center;gap:10px;margin-top:16px;min-height:44px;font-weight:700;color:var(--k);cursor:pointer}
 .later input,.agr input{width:22px;height:22px;margin:0;accent-color:var(--b);flex:none}
-.sel{margin-top:16px;padding:10px 14px;border-left:4px solid var(--b);background:var(--pl);font-weight:700;color:var(--k)}
+.sel{margin-top:16px;padding:10px 14px;border-left:4px solid var(--b);background:var(--pl);font-weight:700;color:var(--k);white-space:pre-line}
 .sel:empty{display:none}
 .dtw .note{margin-top:14px}
-.dis .cal,.dis .slot{opacity:.45}
+.dis .cal,.dis .slot,.dis .ctab{opacity:.45}
+.ctabs{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.ctab{padding:8px 12px;background:#fff;border:2px solid var(--g4);color:var(--k);font:700 16px/1.4 var(--jp);cursor:pointer;text-align:left}
+.ctab small{display:block;margin-top:2px;font-size:13px;font-weight:400;line-height:1.5;color:var(--m);overflow-wrap:anywhere}
+.ctab .req,.ctab .opt{margin-left:8px}
+.ctab .opt{border:1px solid var(--m)}
+.ctab[aria-pressed=true]{border-color:var(--b);background:var(--pl);color:var(--b)}
+.ctab:disabled{cursor:default}
+.dy.oth{outline:2px dashed var(--b);outline-offset:-5px}
+.slot{border:0;padding:0;margin:0;min-width:0}
+.slot legend{font-weight:700;color:var(--k);margin-bottom:8px;padding:0}
+.slots{display:grid;gap:8px}
+.slots label{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border:2px solid var(--g4);background:#fff;cursor:pointer;font-weight:700;color:var(--k);margin:0}
+.slots input{width:20px;height:20px;margin:0;accent-color:var(--b);flex:none}
+.slots label:has(input:checked){border-color:var(--b);background:var(--pl);color:var(--b)}
+.slots label:has(input:focus-visible){outline:3px solid var(--b);outline-offset:2px}
+.slots label:has(input:disabled){cursor:default}
+.cclear{margin-top:12px}
 @media(max-width:820px){.dtw{grid-template-columns:minmax(0,1fr)}}
 .agr{margin-top:clamp(28px,3.4vw,40px);padding:16px 18px;border:2px solid var(--b);background:#fff}
 .agr-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-weight:700;color:var(--k)}
@@ -1528,15 +1545,29 @@ try {
         </div>
         <div class="hp" aria-hidden="true"><label for="f-web">入力しないでください</label><input id="f-web" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
 
-        <div class="dt-h"><h3 class="subh" id="dt-lab">ご相談の希望日時</h3><span class="opt">任意</span></div>
-        <p class="dtg">候補日をひとつお選びください。日時はメールで調整後に確定します。</p>
+        <div class="dt-h"><h3 class="subh" id="dt-lab">ご相談の希望日時</h3><span class="req">候補1必須</span></div>
+        <p class="dtg">候補1は必須、候補2・3は任意です。各候補で時間帯を複数選べます。日時はメールで調整後に確定します。</p>
         <div class="dtw" id="dtw">
+          <div class="ctabs" role="group" aria-label="希望日時候補の切り替え">
+            <button class="ctab" type="button" id="ctab-0" aria-pressed="true">候補1<span class="req">必須</span><small id="ctab-s-0">未選択</small></button>
+            <button class="ctab" type="button" id="ctab-1" aria-pressed="false">候補2<span class="opt">任意</span><small id="ctab-s-1">未選択</small></button>
+            <button class="ctab" type="button" id="ctab-2" aria-pressed="false">候補3<span class="opt">任意</span><small id="ctab-s-2">未選択</small></button>
+          </div>
           <div class="cal" role="group" aria-labelledby="dt-lab">
             <div class="calh"><button class="cnv" type="button" id="c-prev">◀ 前の月</button><p class="calm" id="c-m" aria-live="polite">読み込み中</p><button class="cnv" type="button" id="c-next">次の月 ▶</button></div>
             <table class="calt"><thead><tr><th scope="col">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th></tr></thead><tbody id="c-body"><tr><td colspan="7" class="calload">読み込み中</td></tr></tbody></table>
           </div>
           <div>
-            <div class="slot"><label for="f-slot">希望する時間帯（日本時間）</label><select id="f-slot" name="希望する時間帯" aria-describedby="e-date"><option value="">時間帯を選ぶ</option><option value="10:00〜12:00">10:00〜12:00</option><option value="13:00〜15:00">13:00〜15:00</option><option value="15:00〜17:00">15:00〜17:00</option><option value="17:00〜19:00">17:00〜19:00</option></select></div>
+            <fieldset class="slot" aria-describedby="e-date">
+              <legend id="slot-lab">候補1の時間帯（日本時間・複数選択可）</legend>
+              <div class="slots" id="slots">
+                <label><input type="checkbox" name="希望する時間帯" value="10:00〜12:00">10:00〜12:00</label>
+                <label><input type="checkbox" name="希望する時間帯" value="13:00〜15:00">13:00〜15:00</label>
+                <label><input type="checkbox" name="希望する時間帯" value="15:00〜17:00">15:00〜17:00</label>
+                <label><input type="checkbox" name="希望する時間帯" value="17:00〜19:00">17:00〜19:00</label>
+              </div>
+            </fieldset>
+            <button class="cnv cclear" type="button" id="c-clear" disabled>候補1をクリア</button>
             <label class="later"><input type="checkbox" id="f-later" name="日程" value="あとで相談する">日程はあとで相談する</label>
             <p class="sel" id="c-sel" aria-live="polite"></p>
             <p class="err" id="e-date"></p>
@@ -1758,7 +1789,7 @@ const ctaObs = new IntersectionObserver(es => { es.forEach(en => en.isIntersecti
 
 /* ===== form ===== */
 const f = $('#cform');
-const F = { name: $('#f-name'), company: $('#f-company'), email: $('#f-email'), msg: $('#f-msg'), slot: $('#f-slot'), later: $('#f-later'), agree: $('#f-agree'), hp: $('#f-web') };
+const F = { name: $('#f-name'), company: $('#f-company'), email: $('#f-email'), msg: $('#f-msg'), later: $('#f-later'), agree: $('#f-agree'), hp: $('#f-web') };
 const E = { name: $('#e-name'), company: $('#e-company'), email: $('#e-email'), msg: $('#e-msg'), date: $('#e-date'), agree: $('#e-agree') };
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const set = (k, msg, el) => { E[k].textContent = msg || ''; const t = el || F[k]; if (t) msg ? t.setAttribute('aria-invalid', 'true') : t.removeAttribute('aria-invalid'); return !msg; };
@@ -1769,12 +1800,11 @@ const V = {
   email: () => { const v = F.email.value.trim(); return set('email', !v ? 'メールアドレスを入力してください。' : len(v) > 254 ? over('メールアドレス', 254) : !EMAIL.test(v) ? 'メールアドレスの形式を確認してください。' : ''); },
   msg: () => { const n = len(F.msg.value.trim()); return set('msg', n < 10 ? 'ご相談内容を10文字以上で入力してください。' : n > 3000 ? over('ご相談内容', 3000) : ''); },
   date: () => {
-    if (F.later.checked) return set('date', '', F.slot);
-    const d = cal.sel, s = F.slot.value;
-    if (d && !s) return set('date', '希望する時間帯もお選びください。日程はあとで相談することもできます。', F.slot);
-    if (!d && s) return set('date', '希望日もお選びください。', F.slot);
-    if (d && !inRange(d)) return set('date', '希望日時は、明日から60日以内の日時をお選びください。', F.slot);
-    return set('date', '', F.slot);
+    const p = candProblem();
+    ctabEls.forEach((b, i) => { if (p && p.index === i) b.setAttribute('aria-invalid', 'true'); else b.removeAttribute('aria-invalid'); });
+    if (p && p.index !== active) { active = p.index; syncCandUI(); }
+    E.date.textContent = p ? p.message : '';
+    return !p;
   },
   agree: () => set('agree', F.agree.checked ? '' : '個人情報の取り扱いをご確認のうえ、同意にチェックしてください。')
 };
@@ -1793,8 +1823,55 @@ const minD = new Date(today); minD.setDate(minD.getDate() + 1);
 const maxD = new Date(today); maxD.setDate(maxD.getDate() + 60);
 const inRange = d => d >= minD && d <= maxD;
 const ymd = d => `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())}`;
-const cal = { sel: null, view: new Date(minD.getFullYear(), minD.getMonth(), 1) };
+const cal = { view: new Date(minD.getFullYear(), minD.getMonth(), 1) };
+/* cand-logic:start（DOMに依存しない候補の整形・検証。単体確認用に切り出し可能） */
+const SLOTS = ['10:00〜12:00', '13:00〜15:00', '15:00〜17:00', '17:00〜19:00'];
+const WD = '日月火水木金土';
+const sortedSlots = c => SLOTS.filter(s => c.slots.has(s));
+const fmtCand = (c, i) => `候補${i + 1}: ${ymd(c.date)}（${WD[c.date.getDay()]}）${sortedSlots(c).join('、')}`;
+const candProblemIn = (list, later, inRangeFn) => {
+  if (later) return null;
+  for (let i = 0; i < list.length; i++) {
+    const c = list[i], n = `候補${i + 1}`;
+    if (!c.date && !c.slots.size) {
+      if (i === 0) return { index: 0, message: '候補1の希望日と時間帯をお選びください。日程はあとで相談することもできます。' };
+      continue;
+    }
+    if (!c.date) return { index: i, message: `${n}の希望日もお選びください。不要な場合は「${n}をクリア」で消してください。` };
+    if (!c.slots.size) return { index: i, message: i === 0
+      ? '候補1の時間帯もお選びください（複数選択できます）。日程はあとで相談することもできます。'
+      : `${n}の時間帯もお選びください（複数選択できます）。不要な場合は「${n}をクリア」で消してください。` };
+    if (!inRangeFn(c.date)) return { index: i, message: `${n}の希望日時は、明日から60日以内の日時をお選びください。` };
+  }
+  for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+    const a = list[i], b = list[j];
+    if (!a.date || !b.date || +a.date !== +b.date) continue;
+    const overlap = sortedSlots(b).filter(s => a.slots.has(s));
+    if (!overlap.length) continue;
+    const same = a.slots.size === b.slots.size && overlap.length === a.slots.size;
+    return { index: j, message: same
+      ? `候補${j + 1}が候補${i + 1}と同じ日時です。別の日時をお選びいただくか、「候補${j + 1}をクリア」で消してください。`
+      : `候補${j + 1}の時間帯（${overlap.join('、')}）が候補${i + 1}と重なっています。重ならないよう選び直してください。` };
+  }
+  return null;
+};
+const whenTextOf = (list, later) => later ? '日程はあとで相談'
+  : list.map((c, i) => (c.date && c.slots.size) ? fmtCand(c, i) : null).filter(Boolean).join('\n');
+/* cand-logic:end */
+const cands = [0, 1, 2].map(() => ({ date: null, slots: new Set() }));
+let active = 0;
+const candProblem = () => candProblemIn(cands, F.later.checked, inRange);
+const whenText = () => whenTextOf(cands, F.later.checked);
 const cPrev = $('#c-prev'), cNext = $('#c-next'), cBody = $('#c-body');
+const ctabEls = [0, 1, 2].map(i => $(`#ctab-${i}`));
+const slotInputs = $$('#slots input');
+const clearBtn = $('#c-clear');
+const candSummary = c => {
+  if (!c.date && !c.slots.size) return '未選択';
+  const d = c.date ? `${ymd(c.date)}（${WD[c.date.getDay()]}）` : '希望日未選択';
+  const s = c.slots.size ? sortedSlots(c).join('、') : '時間帯未選択';
+  return `${d} ${s}`;
+};
 const drawCal = () => {
   const y = cal.view.getFullYear(), m = cal.view.getMonth();
   $('#c-m').textContent = `${y}年 ${m + 1}月`;
@@ -1804,8 +1881,11 @@ const drawCal = () => {
     h += '<tr>';
     for (let c = 0; c < 7; c++) {
       if ((r === 0 && c < first) || d > days) { h += '<td></td>'; continue; }
-      const dt = new Date(y, m, d), ok = inRange(dt) && !F.later.checked, on = !!cal.sel && +cal.sel === +dt;
-      h += `<td><button type="button" class="dy" data-d="${d}" aria-label="${m + 1}月${d}日を希望する" aria-pressed="${on}"${ok ? '' : ' disabled'}>${d}</button></td>`;
+      const dt = new Date(y, m, d), ok = inRange(dt) && !F.later.checked;
+      const on = !!cands[active].date && +cands[active].date === +dt;
+      const oth = cands.some((x, i) => i !== active && x.date && +x.date === +dt);
+      const lab = `候補${active + 1}の希望日として${y}年${m + 1}月${d}日（${WD[dt.getDay()]}）を選ぶ` + (oth ? '（他の候補でも選択中）' : '');
+      h += `<td><button type="button" class="dy${oth ? ' oth' : ''}" data-d="${d}" aria-label="${lab}" aria-pressed="${on}"${ok ? '' : ' disabled'}>${d}</button></td>`;
       d++;
     }
     h += '</tr>';
@@ -1817,28 +1897,53 @@ const drawCal = () => {
 const showSel = () => {
   let t = '';
   if (F.later.checked) t = '日程はあとで相談する';
-  else if (cal.sel) t = '希望日：' + ymd(cal.sel) + (F.slot.value ? '　' + F.slot.value : '');
+  else t = cands.map((c, i) => (c.date || c.slots.size) ? `候補${i + 1}：${candSummary(c)}` : null).filter(Boolean).join('\n');
   $('#c-sel').textContent = t;
 };
+const syncCandUI = () => {
+  const later = F.later.checked, c = cands[active];
+  ctabEls.forEach((b, i) => {
+    b.setAttribute('aria-pressed', String(i === active));
+    b.disabled = later;
+    $(`#ctab-s-${i}`).textContent = candSummary(cands[i]);
+  });
+  $('#slot-lab').textContent = `候補${active + 1}の時間帯（日本時間・複数選択可）`;
+  slotInputs.forEach(inp => { inp.checked = c.slots.has(inp.value); inp.disabled = later; });
+  clearBtn.textContent = `候補${active + 1}をクリア`;
+  clearBtn.disabled = later || (!c.date && !c.slots.size);
+  $('#dtw').classList.toggle('dis', later);
+  drawCal(); showSel();
+};
+ctabEls.forEach((b, i) => b.addEventListener('click', () => {
+  active = i;
+  if (cands[i].date) cal.view = new Date(cands[i].date.getFullYear(), cands[i].date.getMonth(), 1);
+  syncCandUI();
+}));
 cBody.addEventListener('click', e => {
   const b = e.target.closest('.dy'); if (!b || b.disabled) return;
   const dt = new Date(cal.view.getFullYear(), cal.view.getMonth(), +b.dataset.d);
-  cal.sel = cal.sel && +cal.sel === +dt ? null : dt;
-  drawCal(); showSel();
+  const c = cands[active];
+  c.date = c.date && +c.date === +dt ? null : dt;
+  syncCandUI();
   const nb = $(`.dy[data-d="${b.dataset.d}"]`, cBody); if (nb) nb.focus();
   if (E.date.textContent) V.date();
 });
 const move = (delta, btn, other) => { cal.view = new Date(cal.view.getFullYear(), cal.view.getMonth() + delta, 1); drawCal(); if (btn.disabled) other.focus(); };
 cPrev.addEventListener('click', () => move(-1, cPrev, cNext));
 cNext.addEventListener('click', () => move(1, cNext, cPrev));
-F.slot.addEventListener('change', () => { showSel(); if (E.date.textContent) V.date(); });
-F.later.addEventListener('change', () => {
-  const on = F.later.checked;
-  if (on) { cal.sel = null; F.slot.value = ''; }
-  F.slot.disabled = on; $('#dtw').classList.toggle('dis', on);
-  drawCal(); showSel(); V.date();
+slotInputs.forEach(inp => inp.addEventListener('change', () => {
+  if (inp.checked) cands[active].slots.add(inp.value); else cands[active].slots.delete(inp.value);
+  syncCandUI();
+  if (E.date.textContent) V.date();
+}));
+clearBtn.addEventListener('click', () => {
+  cands[active] = { date: null, slots: new Set() };
+  syncCandUI();
+  if (E.date.textContent) V.date();
+  ctabEls[active].focus();
 });
-drawCal();
+F.later.addEventListener('change', () => { syncCandUI(); V.date(); });
+syncCandUI();
 
 /* submit: 入力 → 確認 → 送信 */
 const sub = $('#sub'), ferr = $('#ferr'), done = $('#done'), cf = $('#cf'), cft = $('#cf-t'), send = $('#send'), ferr2 = $('#ferr2'), sendf = $('#sendf');
@@ -1880,8 +1985,9 @@ const toConfirm = () => {
   draft = {
     name: F.name.value.trim(), company: F.company.value.trim(), email: F.email.value.trim(), message: F.msg.value.trim(),
     method: $('input[name="相談方法"]:checked', f).value,
-    when: F.later.checked || !cal.sel ? '日程はあとで相談' : `${ymd(cal.sel)} ${F.slot.value}`,
-    date: cal.sel ? ymd(cal.sel) : null, slot: F.slot.value || null, later: F.later.checked || !cal.sel
+    when: whenText(),
+    candidates: F.later.checked ? [] : cands.map((c, i) => (c.date && c.slots.size) ? { n: i + 1, date: ymd(c.date), slots: sortedSlots(c) } : null).filter(Boolean),
+    later: F.later.checked
   };
   cft.textContent = '';
   [['お名前', draft.name], ['会社名・屋号', draft.company || '未入力'], ['メールアドレス', draft.email], ['ご相談内容', draft.message], ['ご希望の相談方法', draft.method], ['ご相談の希望日時（日本時間）', draft.when]]
@@ -1960,9 +2066,9 @@ if (sentId && /^TMH-\d{6}-[A-Z0-9]{4}$/.test(sentId)) {
   try { history.replaceState(null, '', location.pathname + '#contact'); } catch (_) {}
 }
 $('#again').addEventListener('click', () => {
-  f.reset(); cal.sel = null; draft = null; F.slot.disabled = false; $('#dtw').classList.remove('dis');
+  f.reset(); cands.forEach((c, i) => { cands[i] = { date: null, slots: new Set() }; }); active = 0; draft = null;
   Object.keys(E).forEach(k => { E[k].textContent = ''; }); $$('[aria-invalid]', f).forEach(x => x.removeAttribute('aria-invalid'));
-  drawCal(); showSel(); count(); ferr.textContent = ''; ferr2.textContent = '';
+  syncCandUI(); count(); ferr.textContent = ''; ferr2.textContent = '';
   done.hidden = true; cf.hidden = true; f.hidden = false; F.name.focus();
 });
 }
