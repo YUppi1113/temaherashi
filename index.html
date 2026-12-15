@@ -288,29 +288,15 @@ h2>.now{margin-left:.18em}
 .op-ha #hero-h .hch{transition:transform 1.05s cubic-bezier(.16,1,.3,1),opacity .5s ease;transition-delay:calc(.14s + var(--i,0) * .045s)}
 .op-ha:not(.op-hi) #hero-h .hch{transform:translateY(112%);opacity:0}
 .kv .hcnt{font-variant-numeric:tabular-nums}
-.op-ha .fig::before{transition:scale 1.6s cubic-bezier(.16,1,.3,1),opacity 1s ease,translate 1s cubic-bezier(.16,1,.3,1)}
+.op-ha .fig::before{transition:scale 1.6s cubic-bezier(.16,1,.3,1),opacity 1s ease}
 .op-ha:not(.op-hi) .fig::before{scale:.45;opacity:0}
-/* ヒーローイラスト: オープニングの幕が上がるのに合わせて舞台が開き、3人が順に入場する */
-.op-ha .stage{transition:opacity .9s ease .2s,transform 1.2s cubic-bezier(.16,1,.3,1) .2s,clip-path 1.2s cubic-bezier(.16,1,.3,1) .2s;will-change:transform,opacity,clip-path}
-.op-ha:not(.op-hi) .stage{opacity:0;transform:translateY(30px) scale(.97);clip-path:inset(0 0 10% 0)}
-.op-hi .stage{clip-path:inset(0);animation:stage-float 7s ease-in-out 2.4s infinite alternate}
-@keyframes stage-float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-.op-ha .pw{transition:opacity .8s ease var(--ed,0s),transform 1.05s cubic-bezier(.16,1,.3,1) var(--ed,0s);will-change:transform,opacity}
-.op-ha:not(.op-hi) .pw{opacity:0;transform:translateY(26px)}
+/* ヒーローイラスト: オープニングの幕が上がるのに合わせてフェードインし、3人が順にフェードインする（移動・回転・揺れなし） */
+.op-ha .stage{transition:opacity .9s ease .2s}
+.op-ha:not(.op-hi) .stage{opacity:0}
+.op-ha .pw{transition:opacity .8s ease var(--ed,0s)}
+.op-ha:not(.op-hi) .pw{opacity:0}
 .pw-l{--ed:.5s}.pw-c{--ed:.65s}.pw-w{--ed:.8s}
-/* 入場後は3人がそれぞれの呼吸で動く（左: 考え込むようにゆっくり / 中央: タイピングの小刻み / 右: 指差す方向へ） */
-.op-hi .pw-l img{transform-origin:50% 96%;animation:p-think 5.4s ease-in-out 2.1s infinite alternate}
-.op-hi .pw-c img{transform-origin:50% 97%;animation:p-type 2.6s ease-in-out 2.3s infinite}
-.op-hi .pw-w img{transform-origin:55% 96%;animation:p-point 4.8s ease-in-out 2.5s infinite alternate}
-@keyframes p-think{from{transform:translateY(0) rotate(0)}to{transform:translateY(-10px) rotate(-1.1deg)}}
-@keyframes p-type{0%,100%{transform:translateY(0) rotate(0)}22%{transform:translateY(-6.5px) rotate(.45deg)}45%{transform:translateY(-1.5px) rotate(0)}68%{transform:translateY(-5.5px) rotate(-.3deg)}}
-@keyframes p-point{from{transform:translate(0,0) rotate(0)}to{transform:translate(-10px,-5px) rotate(1deg)}}
-@media (prefers-reduced-motion:reduce){.stage,.pw{opacity:1!important;transform:none!important;clip-path:none!important;animation:none!important}}
-@media print{.stage,.pw img{animation:none!important}}
-@media (hover:hover) and (pointer:fine){
-  .op-hi .fig{transition:translate .9s cubic-bezier(.16,1,.3,1);translate:calc(var(--mx,0) * 10px) calc(var(--my,0) * 8px)}
-  .op-hi .fig::before{translate:calc(var(--mx,0) * -24px) calc(var(--my,0) * -18px)}
-}
+@media (prefers-reduced-motion:reduce){.stage,.pw{opacity:1!important}}
 @media print{#intro{display:none!important}.op-ha :is(.hd,.gn li,.hd-in>.btn,.kicker,.l1,.l2,.cta,.kpi li,.kpin,.q,#hero-h .hch,.stage,.pw){opacity:1!important;transform:none!important;clip-path:none!important}}
 </style>
 <section class="hero" id="top" aria-labelledby="hero-h">
@@ -383,17 +369,6 @@ const countUp = () => {
   };
   requestAnimationFrame(st);
 };
-
-/* マウスの位置に合わせて、図と円がわずかに逆方向へ動く */
-const fig = $('.hero .fig'), topEl = $('#top');
-if (fig && topEl && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  let raf = 0, mx = 0, my = 0;
-  topEl.addEventListener('pointermove', e => {
-    mx = e.clientX / innerWidth * 2 - 1; my = e.clientY / innerHeight * 2 - 1;
-    if (!raf) raf = requestAnimationFrame(() => { raf = 0; fig.style.setProperty('--mx', mx.toFixed(3)); fig.style.setProperty('--my', my.toFixed(3)); });
-  });
-  topEl.addEventListener('pointerleave', () => { fig.style.setProperty('--mx', 0); fig.style.setProperty('--my', 0); });
-}
 
 let heroDone = false;
 const heroIn = () => { if (heroDone) return; heroDone = true; D.classList.add('op-hi'); countUp(); };
