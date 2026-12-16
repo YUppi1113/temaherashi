@@ -1308,6 +1308,9 @@ try {
 .sp-only{display:none}
 .prt li{padding-left:1em;text-indent:-1em}
 .prt li::before{content:"・"}
+.prt .ex4 li{display:grid;grid-template-columns:5.3em minmax(0,1fr);column-gap:6px;align-items:baseline;padding-left:0;text-indent:0}
+.prt .ex4 li::before{content:none}
+.prt .ex4 b{color:var(--b);font-size:.82em;white-space:nowrap}
 .prcmp{margin-top:clamp(26px,3vw,38px);font-size:clamp(19px,2.1vw,26px);line-height:1.6;font-weight:700;color:var(--k)}
 .prcmp b{color:var(--b);background:linear-gradient(transparent 62%,var(--pl2) 62%);padding:0 .1em}
 .prcmp .nw{white-space:nowrap}
@@ -1329,6 +1332,8 @@ try {
 .prt .prpr .hf{font-size:16px;line-height:1.3}
 .prt .prot{width:17%;white-space:normal;font-size:10.5px;text-align:center;line-height:1.4;padding-left:2px;padding-right:2px}
 .prt .prex{font-size:12px;line-height:1.5;padding-left:7px;padding-right:4px}
+.prt thead th:first-child{width:9%}
+.prt thead th:nth-child(2){width:33%}
 .prt li{padding-left:.9em;text-indent:-.9em}
 .prm{font-size:12.5px;width:calc(100% + 36px);margin-left:-18px}
 .prm th,.prm td{padding:9px 3px}
@@ -1345,7 +1350,7 @@ try {
 .prt.prpl tr{grid-template-columns:minmax(0,1fr)}
 .prt.prpl .prnm{width:auto;padding:10px 14px}
 }
-@media(max-width:360px){.prt{font-size:11.5px}.prt .prex{overflow-wrap:anywhere;font-size:11px;padding-left:4px;padding-right:3px}.prt li{padding-left:.8em;text-indent:-.8em}.prt .prpr .hf{font-size:14.5px}.prt .prot-in{font-size:9.5px}.prt thead th{font-size:10px}.prm{font-size:11.5px}.prm thead th{font-size:11.5px;letter-spacing:-.02em}.prm tbody th{font-size:11.5px;padding-left:6px}.prm .pmp{font-size:12px}.prm .pmp.oth{font-size:11px}.prm .o{width:19px;height:19px;border-width:3.5px}}
+@media(max-width:360px){.prt .ex4 li{display:block;margin-top:3px}.prt .ex4 b{display:block}.prt{font-size:11.5px}.prt .prex{overflow-wrap:anywhere;font-size:11px;padding-left:4px;padding-right:3px}.prt li{padding-left:.8em;text-indent:-.8em}.prt .prpr .hf{font-size:14.5px}.prt .prot-in{font-size:9.5px}.prt thead th{font-size:10px}.prm{font-size:11.5px}.prm thead th{font-size:11.5px;letter-spacing:-.02em}.prm tbody th{font-size:11.5px;padding-left:6px}.prm .pmp{font-size:12px}.prm .pmp.oth{font-size:11px}.prm .o{width:19px;height:19px;border-width:3.5px}}
 @media(max-width:480px){.prm thead th{font-size:11px;letter-spacing:-.03em;padding-left:1px;padding-right:1px}}
 .fnote{margin-top:clamp(22px,2.6vw,32px)}
 .pns{list-style:none;font-size:14px;line-height:1.85;color:var(--m)}
@@ -1370,10 +1375,10 @@ try {
           <table class="prt" role="table" aria-label="開発・導入の規模と料金の目安">
             <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">規模</th><th scope="col" role="columnheader">てまへらしの料金</th><th scope="col" role="columnheader" class="pc-only">他社料金目安</th><th scope="col" role="columnheader">例</th></tr></thead>
             <tbody role="rowgroup">
-              <tr role="row"><th scope="row" class="prz" role="rowheader">S</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">4</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>10万〜50万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">10万〜50万円</td><td class="prex" role="cell"><ul class="pc-only"><li>Workspaceの初期設定</li><li>1つの集計・転記・通知の自動化</li><li>入力フォーム＋一覧</li></ul><ul class="sp-only"><li>Workspace初期設定</li><li>自動化1つ</li><li>入力フォーム＋一覧</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">M</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">8</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>30万〜100万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">30万〜100万円</td><td class="prex" role="cell"><ul class="pc-only"><li>共有ドライブの設計と研修</li><li>帳票・請求書の作成の自動化</li><li>LINE AIチャット、議事録AI</li></ul><ul class="sp-only"><li>共有ドライブ設計</li><li>帳票の自動作成</li><li>LINE AI・議事録AI</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">L</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">16</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>50万〜200万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">50万〜200万円</td><td class="prex" role="cell"><ul class="pc-only"><li>kintone 3〜5アプリ</li><li>メール→AI抽出→台帳の連携</li><li>顧客・予約管理、社内文書検索AI</li></ul><ul class="sp-only"><li>kintone 3〜5アプリ</li><li>メール→台帳の連携</li><li>顧客・予約管理</li></ul></td></tr>
-              <tr role="row"><th scope="row" class="prz" role="rowheader">XL</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">30</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>100万〜300万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">100万〜300万円</td><td class="prex" role="cell"><ul class="pc-only"><li>全社のツール移行</li><li>受注〜請求まで一気通貫の自動化</li><li>受発注・在庫管理（承認フロー付き）</li></ul><ul class="sp-only"><li>全社のツール移行</li><li>受注〜請求の自動化</li><li>受発注・在庫管理</li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">S</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">4</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>10万〜50万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">10万〜50万円</td><td class="prex" role="cell"><ul class="ex4"><li><b>知ってもらう</b><span>小さなホームページ</span></li><li><b>受け付ける</b><span>問い合わせフォーム</span></li><li><b>手間をへらす</b><span>集計・転記の自動化</span></li><li><b>新しく始める</b><span>画面だけの試作</span></li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">M</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">8</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>30万〜100万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">30万〜100万円</td><td class="prex" role="cell"><ul class="ex4"><li><b>知ってもらう</b><span>ホームページ・SNS</span></li><li><b>受け付ける</b><span>LINE・AIチャット</span></li><li><b>手間をへらす</b><span>帳票の自動作成</span></li><li><b>新しく始める</b><span>データの見える化</span></li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">L</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">16</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>50万〜200万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">50万〜200万円</td><td class="prex" role="cell"><ul class="ex4"><li><b>知ってもらう</b><span>ネットショップ構築</span></li><li><b>受け付ける</b><span>予約・顧客管理</span></li><li><b>手間をへらす</b><span>メール→台帳の連携</span></li><li><b>新しく始める</b><span>Webサービスの試作</span></li></ul></td></tr>
+              <tr role="row"><th scope="row" class="prz" role="rowheader">XL</th><td class="prpr" data-l="料金" role="cell"><b class="hf"><span class="strike"><span class="en">30</span>万円〜</span><span class="now0">0円（当面無料）</span></b><span class="sp-only prot-in">他社目安<br>100万〜300万円</span></td><td class="prot pc-only" data-l="他社料金目安" role="cell">100万〜300万円</td><td class="prex" role="cell"><ul class="ex4"><li><b>知ってもらう</b><span>在庫とつながるEC</span></li><li><b>受け付ける</b><span>受付の一元管理</span></li><li><b>手間をへらす</b><span>受注〜請求の自動化</span></li><li><b>新しく始める</b><span>Webサービス開発</span></li></ul></td></tr>
             </tbody>
           </table>
           <p class="prc-i">設計・テスト・使い方の説明・手順書を含みます。</p>
