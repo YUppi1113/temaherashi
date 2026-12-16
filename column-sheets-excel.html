@@ -1,19 +1,22 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GoogleスプレッドシートとExcelの使い分け｜移行すべきか判断する基準｜てまへらし</title>
-<meta name="description" content="Excelのままでよいのか、Googleスプレッドシートへ移すべきか。複数人での編集、共有、自動化の観点から使い分けと移行の判断基準を解説します。相談・提案は無料、開発・導入は先着3社限定で当面無料です。">
+<title>スプレッドシートとExcelの使い分け｜共有と集計で失敗しない選び方｜てまへらし</title>
+<meta name="description" content="GoogleスプレッドシートとExcelは、共有のしやすさ、関数の互換性、同時編集、外部連携で向き不向きが分かれます。業務内容ごとにどちらを選ぶべきか、移行時の注意点と併用の進め方を具体例で解説します。選び方を誤ると二重管理や手戻りが増えるため、基準を持って決めることが大切です。">
 <link rel="canonical" href="https://temaherashi.com/column-sheets-excel.html">
 <meta property="og:type" content="article"><meta property="og:site_name" content="てまへらし">
 <meta property="og:locale" content="ja_JP"><meta property="og:url" content="https://temaherashi.com/column-sheets-excel.html">
-<meta property="og:title" content="GoogleスプレッドシートとExcelの使い分け｜移行すべきか判断する基準｜てまへらし">
-<meta property="og:description" content="Excelのままでよいのか、Googleスプレッドシートへ移すべきか。複数人での編集、共有、自動化の観点から使い分けと移行の判断基準を解説します。相談・提案は無料、開発・導入は先着3社限定で当面無料です。">
+<meta property="og:title" content="スプレッドシートとExcelの使い分け｜共有と集計で失敗しない選び方｜てまへらし">
+<meta property="og:description" content="GoogleスプレッドシートとExcelは、共有のしやすさ、関数の互換性、同時編集、外部連携で向き不向きが分かれます。業務内容ごとにどちらを選ぶべきか、移行時の注意点と併用の進め方を具体例で解説します。選び方を誤ると二重管理や手戻りが増えるため、基準を持って決めることが大切です。">
 <meta property="og:image" content="https://temaherashi.com/og.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0000FF">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "GoogleスプレッドシートとExcelの使い分け｜移行すべきか判断する基準", "description": "Excelのままでよいのか、Googleスプレッドシートへ移すべきか。複数人での編集、共有、自動化の観点から使い分けと移行の判断基準を解説します。相談・提案は無料、開発・導入は先着3社限定で当面無料です。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "スプレッドシートとExcelの使い分け｜共有と集計で失敗しない選び方", "description": "GoogleスプレッドシートとExcelは、共有のしやすさ、関数の互換性、同時編集、外部連携で向き不向きが分かれます。業務内容ごとにどちらを選ぶべきか、移行時の注意点と併用の進め方を具体例で解説します。選び方を誤ると二重管理や手戻りが増えるため、基準を持って決めることが大切です。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Excelのファイルをそのままスプレッドシートに移せますか？", "acceptedAnswer": {"@type": "Answer", "text": "基本的な表や関数は移行できますが、VBAマクロや一部の書式・関数はそのままでは動きません。複製で試し、合計値や表示が一致するか確認してから切り替えるのが安全です。マクロが重要な業務では、代替の自動化方法を先に検討してください。"}}, {"@type": "Question", "name": "費用はどちらが安いですか？", "acceptedAnswer": {"@type": "Answer", "text": "スプレッドシートはGoogleアカウントがあれば無料で使え、ExcelはMicrosoft 365などの契約が必要です。ただし既に契約がある場合は追加費用がかからないこともあります。費用だけでなく、同時編集や連携の必要性と合わせて判断するのがおすすめです。"}}, {"@type": "Question", "name": "社内で両方使うのは問題ありませんか？", "acceptedAnswer": {"@type": "Answer", "text": "問題ありませんが、同じデータを両方で更新すると食い違いが生じます。入力は一方、提出用はもう一方というように役割を分け、正本を一つに決めて周知してください。書き出しの担当とタイミングも決めておくと混乱を防げます。"}}]}
 </script>
 <style>*{box-sizing:border-box}body{font-family:"BIZ UDPGothic",sans-serif;margin:0;color:#000;line-height:1.9}
 header{border-bottom:1px solid #0000FF}header .wrap,main,footer .wrap{max-width:860px;margin:0 auto;padding:0 24px}
@@ -31,25 +34,49 @@ p{margin:0 0 16px}.fig{margin:28px 0}.fig svg{width:100%;height:auto}
 .card{border:1px solid #0000FF;padding:20px;text-decoration:none;color:#000}
 .card b{color:#0000FF;display:block;margin-bottom:6px}.card span{font-size:14px;line-height:1.7;display:block}
 footer{border-top:1px solid #0000FF;padding:28px 0;font-size:13px}footer a{color:#0000FF}
-@media(max-width:640px){h1{font-size:26px}nav a{margin-left:12px}.cards{grid-template-columns:1fr}}</style></head><body>
+@media(max-width:640px){h1{font-size:26px}nav a{margin-left:12px}.cards{grid-template-columns:1fr}}</style><style>
+.lead{font-size:17px;line-height:1.9;border-left:4px solid #0000FF;padding:4px 0 4px 16px;margin:24px 0}
+.toc{border:1px solid #000;padding:16px 20px;margin:24px 0;background:#fff}
+.toc b{display:block;margin-bottom:8px}
+.toc ol{margin:0;padding-left:22px;line-height:1.9}
+.fig{margin:28px 0}
+.fig figcaption{font-size:13px;color:#555;margin-top:6px}
+table.cmp{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+table.cmp th{background:#0000FF;color:#fff;padding:10px;text-align:left}
+table.cmp td{border:1px solid #ccc;padding:10px;vertical-align:top}
+table.cmp tr:nth-child(even) td{background:#f4f6ff}
+.steps{display:grid;gap:0;margin:24px 0}
+.step{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #ddd}
+.step .num{flex:0 0 44px;height:44px;border:2px solid #0000FF;color:#0000FF;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
+.step b{display:block;margin-bottom:4px}
+.faq{border-top:2px solid #000;margin:24px 0}
+.faq .q{padding:16px 0;border-bottom:1px solid #ddd}
+.faq .q b{color:#0000FF}
+.author{border:1px solid #000;padding:16px 20px;margin:28px 0;background:#f4f6ff}
+</style></head><body>
 <header><div class="wrap"><a class="logo" href="/">てまへらし</a><nav><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/#contact">無料相談</a></nav></div></header>
-<main><p class="kicker">コラム</p><h1>GoogleスプレッドシートとExcelの使い分け｜移行すべきか判断する基準</h1>
-<h2>違いは「共有」と「更新の速さ」</h2>
-<p>Excelは手元のファイルで作業する道具、スプレッドシートはクラウドで共有する道具です。複数人が同じ表を同時に編集する、離れた場所から確認する、といった用途ではスプレッドシートが向いています。一方、複雑なマクロや大量データの処理、オフライン作業が多い場合はExcelが安定します。どちらが優れているかではなく、使い方との相性で決まります。現場でよく聞くのは「慣れているから大丈夫」という声ですが、件数が増えたときや担当者が休んだときに負担が一気に表れます。現状を数字で押さえることが、改善の優先順位を決める材料になります。</p>
-<figure class="fig"><svg viewBox="0 0 800 220" role="img" aria-label="手作業の時間のイメージ">
-<text x="10" y="30" font-size="19" font-weight="700">手作業にかかる時間のイメージ</text>
-<text x="10" y="82" font-size="18">いまのやり方</text><rect x="180" y="58" width="520" height="34" fill="#000"/>
-<text x="10" y="142" font-size="18">仕組み化した後</text><rect x="180" y="118" width="170" height="34" fill="#0000FF"/>
-<text x="10" y="196" font-size="15" fill="#555">※効果は業務内容により異なります。まずは現状の時間を一緒に確認します。</text></svg></figure>
-<h2>移行を考えるサイン</h2>
-<p>判断基準は3つです。第一に、ファイルの最新版がどれか分からなくなることがあるか。第二に、担当者以外が表を更新できないか。第三に、フォーム回答や通知と表をつなぎたいか。2つ以上当てはまれば移行の検討価値があります。逆に、1人で完結する集計や、年数回しか触らない表は、Excelのまま整理するほうが早いこともあります。線引きを曖昧にしたまま仕組みを作ると、例外処理で結局人が全部確認することになり、効果が半減します。最初に「ここまでは自動、ここからは人」と決めておくことが、長く使える仕組みの条件です。</p>
-<h2>移行でつまずきやすい点</h2>
-<p>移行時は、関数や書式の互換性、編集権限の設定、入力ルールの周知でつまずきがちです。いきなり全ファイルを移さず、共有の必要性が高い表から1つ選んで試すのが安全です。入力する場所と集計する場所を分ける、変更履歴を活用する、といった運用ルールもあわせて決めると、移行の効果が出やすくなります。進める際は、効果を測る指標を先に決めてください。作業時間、ミスの件数、対応までの日数など、比べられる数字があると、広げるかどうかの判断がぶれません。</p>
+<main><p class="kicker">コラム</p><h1>スプレッドシートとExcelの使い分け｜共有と集計で失敗しない選び方</h1>
+<p class="lead">見積書の管理はExcel、シフト表はスプレッドシート、というように社内で両方が使われている会社は少なくありません。どちらが優れているかではなく、誰が・何人で・どこから触るかで選ぶと、ファイルの二重管理や関数エラーを防げます。本記事では判断基準と移行手順を整理します。本記事で紹介する基準と手順を、自社の業務に当てはめて確認してみてください。</p>
+<div class="toc"><b>目次</b><ol><li>まず見るのは「何人で同時に触るか」</li><li>関数とマクロの互換性を確認する</li><li>共有範囲と権限の設定が事故を防ぐ</li><li>外部連携と自動化の広がりで選ぶ</li><li>併用するなら「正本は一つ」のルールを決める</li><li>てまへらしの支援</li><li>進め方</li><li>よくある質問</li></ol></div>
+<h2>まず見るのは「何人で同時に触るか」</h2>
+<p>判断の出発点は同時編集の頻度です。複数人が毎日同じ表を更新する受注台帳やシフト表は、ブラウザで開けば常に最新版が見えるスプレッドシートが向いています。一方、担当者一人が月末に集計する売上分析や、取引先へファイルとして送る見積書はExcelの方が扱いやすい場面が多いです。失敗例として、Excelファイルを共有フォルダに置いて複数人で開き、「最終版_修正2.xlsx」のようなコピーが増えてどれが正か分からなくなったケースはよくあります。まずは自社の表を一覧化し、同時編集があるかどうかで仕分けることが第一歩です。判断に迷う場合は、実際の利用者に聞き取りを行い、困っている点を具体的に挙げてもらうと優先順位が付けやすくなります。</p>
+<h2>関数とマクロの互換性を確認する</h2>
+<p>移行でつまずくのは関数とマクロの違いです。SUMやVLOOKUPなど基本関数は両方で使えますが、ExcelのVBAマクロはスプレッドシートでは動きません。逆にスプレッドシート独自のIMPORTRANGEやQUERY関数はExcelにありません。移行前に、使っている関数の一覧とマクロの有無を確認し、置き換えが必要な箇所を洗い出してください。特に日付の表示形式や、文字列として入力された数字の扱いが変わって集計がずれることがあります。元のファイルを残したまま複製で試し、合計値が一致するか検算してから切り替えるのが安全な進め方です。小さな範囲で試して結果を確かめる進め方なら、問題が見つかっても影響を最小限に抑えられます。</p>
+<figure class="fig"><svg viewBox="0 0 800 294" role="img" aria-label="用途別に見る向き不向きの目安（5段階評価）"><text x="10" y="30" font-size="19" font-weight="700">用途別に見る向き不向きの目安（5段階評価）</text><text x="10" y="78" font-size="16">同時編集（スプレッドシート）</text><rect x="240" y="56" width="430" height="30" fill="#0000FF"/><text x="680" y="78" font-size="16" font-weight="700">5点</text><text x="10" y="134" font-size="16">同時編集（Excel）</text><rect x="240" y="112" width="172" height="30" fill="#000"/><text x="422" y="134" font-size="16" font-weight="700">2点</text><text x="10" y="190" font-size="16">複雑な集計（スプレッドシート）</text><rect x="240" y="168" width="258" height="30" fill="#0000FF"/><text x="508" y="190" font-size="16" font-weight="700">3点</text><text x="10" y="246" font-size="16">複雑な集計（Excel）</text><rect x="240" y="224" width="430" height="30" fill="#000"/><text x="680" y="246" font-size="16" font-weight="700">5点</text></svg></figure>
+<h2>共有範囲と権限の設定が事故を防ぐ</h2>
+<p>スプレッドシートはリンクを知っている全員に公開する設定ができてしまうため、顧客名簿や単価表を誤って外部公開する事故が起きやすい点に注意が必要です。共有は原則として特定の相手を指定し、閲覧のみ・編集可を分けて付与してください。Excelをメールで送る運用では、送った先で古い版が残り続ける問題があります。どちらを使う場合も、「正本はどこにあるか」を決めて社内に周知することが大切です。退職者のアカウントに共有が残っていないか、四半期に一度棚卸しする習慣をつけると、情報管理の面でも安心です。ルールは決めるだけでなく、誰でも見られる場所に置き、新しく入った人にも説明できる形にしておくことが大切です。</p>
+<h2>外部連携と自動化の広がりで選ぶ</h2>
+<p>フォームの回答を自動で表に蓄積したり、メール通知やカレンダーと連動させたりしたい場合は、GoogleフォームやApps Scriptと組み合わせやすいスプレッドシートが便利です。たとえば問い合わせフォームの回答を自動転記し、担当者へ通知する仕組みは追加費用なしで作れます。一方、会計ソフトや販売管理システムがExcel形式の取り込みを前提としている場合は、無理に移行せずExcelを正本にした方が安定します。連携先のシステムがどちらの形式を受け付けるかを確認してから選ぶと、後戻りの手間を減らせます。現場の負担が増えすぎないよう、入力や確認の手間と得られる効果のバランスを常に意識してください。</p>
+<table class="cmp"><tr><th>比較項目</th><th>スプレッドシート</th><th>Excel</th></tr><tr><td>同時編集</td><td>複数人で同時編集しやすい</td><td>基本は一人ずつの編集向き</td></tr><tr><td>マクロ・自動化</td><td>Apps Scriptで連携しやすい</td><td>VBAマクロの資産を活かせる</td></tr><tr><td>外部への受け渡し</td><td>リンク共有が中心</td><td>ファイル送付の慣習に合う</td></tr><tr><td>向いている用途</td><td>台帳・シフト・フォーム集計</td><td>月次集計・提出用帳票・分析</td></tr></table>
+<h2>併用するなら「正本は一つ」のルールを決める</h2>
+<p>両方を使い分けること自体は問題ありません。大切なのは、同じデータを両方で更新しないことです。たとえば日々の入力はスプレッドシート、月末の提出用帳票はExcelへ書き出して整える、というように役割を分け、正本を一つに決めてください。書き出しのタイミングと担当者も決めておくと、「Excel側を直したのに反映されていない」という食い違いを防げます。ファイル名に日付を入れる、更新履歴を残すなど、基本的な運用ルールを文書化しておくと、担当者が交代しても混乱が起きにくくなります。一度決めた運用も、業務の変化に合わせて見直す前提で始めると、無理なく続けられます。</p>
 <h2>てまへらしの支援</h2>
-<p>てまへらしでは、30分の無料相談で使っている表と共有の実態を確認し、移行すべき表と残すべき表の切り分けをご提案します。開発・導入は実績づくりのため先着3社限定で当面無料です。まずは困っている表をお聞かせください。相談の場では、今のやり方を否定することなく、続けやすい形を一緒に考えます。AIや大きなシステムありきではなく、状況に合った方法を選ぶのがてまへらしの進め方です。お気軽にご相談ください。まずは現状をお聞かせいただくところから始めましょう。</p>
-<h2>関連サービス</h2>
-<ul><li><a href="/excel.html">Excel・スプレッドシート業務の改善｜属人化と転記作業の解消</a></li><li><a href="/column.html">コラム一覧</a></li></ul>
-<p>執筆：益田勇斗（てまへらし代表／京都大学大学院在籍）</p>
+<p>てまへらしでは、個人事業主・中小企業の表計算まわりの棚卸しから、移行の試行、共有権限の設定、フォーム連携などの自動化までを支援しています。相談・提案は無料で、開発・導入は通常税込4万円から、全国オンラインで対応します。「Excelのマクロが属人化している」「共有の仕方を整理したい」といった段階でも構いません。まずは現状のファイル構成を一緒に確認し、無理のない使い分けを提案します。お気軽にお問い合わせください。現状を伺ったうえで、必要な支援の範囲と費用の目安を分かりやすくご説明します。無理な勧誘はいたしませんので、まずは情報収集の段階でもご相談いただけます。</p>
+<h2>進め方</h2><figure class="fig"><svg viewBox="0 0 800 110" role="img" aria-label="進め方の流れ"><rect x="10" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="80" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="80" y="74" text-anchor="middle" font-size="13" fill="#000">表の棚卸し</text><path d="M152 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="168" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="238" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">2</text><text x="238" y="74" text-anchor="middle" font-size="13" fill="#000">向き不向きの判定</text><path d="M310 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="326" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="396" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">3</text><text x="396" y="74" text-anchor="middle" font-size="13" fill="#000">複製で試行</text><path d="M468 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="484" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="554" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">4</text><text x="554" y="74" text-anchor="middle" font-size="13" fill="#000">権限と正本の決定</text><path d="M626 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="642" y="20" width="140" height="70" fill="#0000FF" stroke="#0000FF" stroke-width="2"/><text x="712" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text><text x="712" y="74" text-anchor="middle" font-size="13" fill="#fff">運用と棚卸し</text></svg></figure>
+<div class="steps"><div class="step"><div class="num">1</div><div><b>表の棚卸し</b>社内の表を一覧化し、利用者数・更新頻度・同時編集の有無を書き出して現状を把握します。担当者と期限を決めて進めると、作業が止まらずに済みます。</div></div><div class="step"><div class="num">2</div><div><b>向き不向きの判定</b>同時編集が多い表はスプレッドシート、単独集計や提出用はExcelと、基準に沿って仕分けます。担当者と期限を決めて進めると、作業が止まらずに済みます。</div></div><div class="step"><div class="num">3</div><div><b>複製で試行</b>元のファイルを残し複製で移行を試し、関数や合計値が一致するか検算してから判断します。担当者と期限を決めて進めると、作業が止まらずに済みます。</div></div><div class="step"><div class="num">4</div><div><b>権限と正本の決定</b>共有相手と編集権限を設定し、正本の場所と更新ルールを決めて社内に周知します。担当者と期限を決めて進めると、作業が止まらずに済みます。</div></div><div class="step"><div class="num">5</div><div><b>運用と棚卸し</b>切り替え後は月1回程度、共有先や古いコピーが残っていないか確認し、ルールを定着させます。担当者と期限を決めて進めると、作業が止まらずに済みます。</div></div></div>
+<h2>よくある質問</h2><div class="faq"><div class="q"><b>Q. Excelのファイルをそのままスプレッドシートに移せますか？</b><p>基本的な表や関数は移行できますが、VBAマクロや一部の書式・関数はそのままでは動きません。複製で試し、合計値や表示が一致するか確認してから切り替えるのが安全です。マクロが重要な業務では、代替の自動化方法を先に検討してください。</p></div><div class="q"><b>Q. 費用はどちらが安いですか？</b><p>スプレッドシートはGoogleアカウントがあれば無料で使え、ExcelはMicrosoft 365などの契約が必要です。ただし既に契約がある場合は追加費用がかからないこともあります。費用だけでなく、同時編集や連携の必要性と合わせて判断するのがおすすめです。</p></div><div class="q"><b>Q. 社内で両方使うのは問題ありませんか？</b><p>問題ありませんが、同じデータを両方で更新すると食い違いが生じます。入力は一方、提出用はもう一方というように役割を分け、正本を一つに決めて周知してください。書き出しの担当とタイミングも決めておくと混乱を防げます。</p></div></div>
+<h2>関連ページ</h2><ul><li><a href="/column-kintone.html">kintone導入準備｜アプリを作る前に決める業務とデータの整理法</a></li><li><a href="/column-ai-first.html">AI活用の最初の一歩｜中小企業が小さく始めて失敗しない進め方</a></li><li><a href="/service.html">サービス一覧</a></li><li><a href="/column.html">コラム一覧</a></li></ul>
+<div class="author"><b>執筆：益田勇斗</b><br>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ホームページ制作から業務自動化・AI導入・システム開発まで直接支援しています。<a href="/about.html">プロフィールを見る</a></div>
 <div class="cta"><p><b>先着3社限定・開発導入は当面無料</b>（実績づくりのため。通常は税込4万円〜、他社相場の半額以下）。相談・提案は無料です。全国オンライン対応。</p>
 <a class="btn" href="/#contact">無料相談を申し込む</a></div></main>
 <footer><div class="wrap"><p><a href="/">てまへらし トップページ</a>｜<a href="/service.html">サービス一覧</a>｜<a href="/column.html">コラム一覧</a></p><p>© 2026 てまへらし</p></div></footer>
