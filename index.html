@@ -1936,6 +1936,7 @@ try {
 .ft-l{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;list-style:none;margin-top:22px}
 .ft-l a,.ft-l button{display:inline-flex;align-items:center;min-height:44px;color:var(--b);font:700 15px/1.4 var(--jp);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .copy{margin-top:18px;padding-bottom:28px;color:var(--m);font:14px/1.6 var(--en)}
+.ft-nav{margin-top:30px}.ft-nav-h{font:700 12px/1.4 var(--jp);letter-spacing:.18em;color:var(--b);margin:20px 0 2px}.ft-l-sub{margin-top:0;gap:0 24px}.ft-l-sub a{font-size:14px;min-height:36px}
 .ft::after{content:"";display:block;height:10px;background:var(--b)}
 .fcta{display:none}
 @media(max-width:899px){
@@ -1959,7 +1960,13 @@ dialog.pp::backdrop{background:rgba(0,0,0,.55)}
   <div class="wrap">
     <p class="ft-logo"><svg viewBox="0 0 5645 1629" role="img" aria-label="てまへらし。"><use href="#logo"/></svg></p>
     <p class="ft-tag">手間は、へらす。打ち手は、ふやす。</p>
-    <ul class="ft-l"><li><a href="automation.html">業務自動化</a></li><li><a href="excel.html">Excel業務の改善</a></li><li><a href="ai.html">AI導入支援</a></li><li><a href="ec.html">EC運営支援</a></li><li><a href="column-transcription.html">コラム：受注転記の自動化</a></li><li><a href="column-excel.html">コラム：Excelの属人化</a></li><li><a href="#contact">無料相談</a></li><li><button type="button" data-pp>個人情報の取り扱い</button></li></ul>
+    <nav class="ft-nav" aria-label="フッター">
+      <p class="ft-nav-h">サービス</p>
+      <ul class="ft-l ft-l-sub"><li><a href="automation.html">業務自動化</a></li><li><a href="excel.html">Excel業務の改善</a></li><li><a href="ai.html">AI導入支援</a></li><li><a href="ec.html">EC運営支援</a></li></ul>
+      <p class="ft-nav-h">コラム</p>
+      <ul class="ft-l ft-l-sub"><li><a href="column-transcription.html">受注転記の自動化</a></li><li><a href="column-excel.html">Excelの属人化</a></li></ul>
+      <ul class="ft-l"><li><a href="#contact">無料相談</a></li><li><button type="button" data-pp>個人情報の取り扱い</button></li></ul>
+    </nav>
     <p class="copy"><small>© <span id="yr">2026</span> てまへらし</small></p>
   </div>
 </footer>
