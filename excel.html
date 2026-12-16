@@ -1,82 +1,111 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Excel業務の改善｜てまへらし</title>
-<meta name="description" content="属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料、改善は通常税込4万円から、全国オンラインで代表が直接対応します。">
-<link rel="canonical" href="https://temaherashi.com/excel.html">
-<meta property="og:type" content="article"><meta property="og:site_name" content="てまへらし">
-<meta property="og:locale" content="ja_JP"><meta property="og:url" content="https://temaherashi.com/excel.html">
-<meta property="og:title" content="Excel業務の改善｜てまへらし">
-<meta property="og:description" content="属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料、改善は通常税込4万円から、全国オンラインで代表が直接対応します。">
-<meta property="og:image" content="https://temaherashi.com/og.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0000FF">
+<title>Excel業務の改善｜作った人にしか分からない表を、引き継げる形に｜てまへらし</title>
+<meta content="属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料です。改善は先着3社限定で当面無料（通常は税込4万円〜）。全国オンラインで代表が直接対応します。" name="description">
+<link href="https://temaherashi.com/excel.html" rel="canonical">
+<meta content="article" property="og:type">
+<meta content="てまへらし" property="og:site_name">
+<meta content="ja_JP" property="og:locale">
+<meta content="https://temaherashi.com/excel.html" property="og:url">
+<meta content="Excel業務の改善｜作った人にしか分からない表を、引き継げる形に｜てまへらし" property="og:title">
+<meta content="属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料です。改善は先着3社限定で当面無料（通常は税込4万円〜）。全国オンラインで代表が直接対応します。" property="og:description">
+<meta content="https://temaherashi.com/og.png" property="og:image">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="#0000FF" name="theme-color">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="sub.css?v=20261216">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Service", "name": "Excel業務の改善", "description": "属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料、改善は通常税込4万円から、全国オンラインで代表が直接対応します。", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "areaServed": "JP"}
+{"@context": "https://schema.org", "@type": "Service", "name": "Excel業務の改善", "description": "属人化したExcelファイルの整理、関数やマクロの見直し、入力ミスを防ぐ仕組みづくりを支援します。今のファイルを活かしながら、誰でも使える形へ整えます。相談・提案は無料です。改善は先着3社限定で当面無料（通常は税込4万円〜）。全国オンラインで代表が直接対応します。", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "areaServed": "JP"}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "作った人が退職して、ファイルの中身が分かりません。", "acceptedAnswer": {"@type": "Answer", "text": "数式やマクロを読み解き、どこで何を計算しているかを整理するところから対応できます。無理に作り直さず、必要な部分を理解できる形に直し、説明メモを残すことも可能です。まずはファイルを見せていただくところからで大丈夫です。"}}, {"@type": "Question", "name": "Googleスプレッドシートでも対応できますか。", "acceptedAnswer": {"@type": "Answer", "text": "対応できます。関数の見直しやApps Scriptによる自動化など、スプレッドシートに合った方法をご提案します。Excelからの移行を検討している場合も、互換性の注意点を含めてご相談ください。移行の要否も含めて判断をお手伝いします。"}}, {"@type": "Question", "name": "大事なデータが壊れてしまわないか心配です。", "acceptedAnswer": {"@type": "Answer", "text": "元のファイルは必ず保管し、改善版は別ファイルで作成します。集計結果が元と一致するかを確認してから切り替えるため、万一の場合も元の状態に戻せます。作業前後の比較結果もご確認いただけます。ご安心ください。"}}]}
 </script>
-<style>*{box-sizing:border-box}body{font-family:"BIZ UDPGothic",sans-serif;margin:0;color:#000;line-height:1.9}
-header{border-bottom:1px solid #0000FF}header .wrap,main,footer .wrap{max-width:860px;margin:0 auto;padding:0 24px}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
-.logo{color:#0000FF;font-weight:700;font-size:22px;text-decoration:none}
-nav a{color:#000;text-decoration:none;margin-left:20px;font-size:14px}
-main{padding-top:56px;padding-bottom:72px}
-.kicker{color:#0000FF;font-weight:700;font-size:14px;letter-spacing:.1em}
-h1{font-size:34px;line-height:1.4;border-top:4px solid #0000FF;padding-top:24px;margin:8px 0 32px}
-h2{font-size:21px;border-left:4px solid #0000FF;padding-left:12px;margin:44px 0 12px}
-p{margin:0 0 16px}.fig{margin:28px 0}.fig svg{width:100%;height:auto}
-.cta{border:1px solid #0000FF;padding:28px;margin-top:56px}.cta b{color:#D40000}
-.btn{display:inline-block;background:#0000FF;color:#fff;text-decoration:none;padding:12px 28px;font-weight:700;margin-top:8px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
-.card{border:1px solid #0000FF;padding:20px;text-decoration:none;color:#000}
-.card b{color:#0000FF;display:block;margin-bottom:6px}.card span{font-size:14px;line-height:1.7;display:block}
-footer{border-top:1px solid #0000FF;padding:28px 0;font-size:13px}footer a{color:#0000FF}
-@media(max-width:640px){h1{font-size:26px}nav a{margin-left:12px}.cards{grid-template-columns:1fr}}</style><style>
-.lead{font-size:17px;line-height:1.9;border-left:4px solid #0000FF;padding:4px 0 4px 16px;margin:24px 0}
-.toc{border:1px solid #000;padding:16px 20px;margin:24px 0;background:#fff}
-.toc b{display:block;margin-bottom:8px}
-.toc ol{margin:0;padding-left:22px;line-height:1.9}
-.fig{margin:28px 0}
-.fig figcaption{font-size:13px;color:#555;margin-top:6px}
-table.cmp{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
-table.cmp th{background:#0000FF;color:#fff;padding:10px;text-align:left}
-table.cmp td{border:1px solid #ccc;padding:10px;vertical-align:top}
-table.cmp tr:nth-child(even) td{background:#f4f6ff}
-.steps{display:grid;gap:0;margin:24px 0}
-.step{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #ddd}
-.step .num{flex:0 0 44px;height:44px;border:2px solid #0000FF;color:#0000FF;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
-.step b{display:block;margin-bottom:4px}
-.faq{border-top:2px solid #000;margin:24px 0}
-.faq .q{padding:16px 0;border-bottom:1px solid #ddd}
-.faq .q b{color:#0000FF}
-.author{border:1px solid #000;padding:16px 20px;margin:28px 0;background:#f4f6ff}
-</style></head><body>
-<header><div class="wrap"><a class="logo" href="/">てまへらし</a><nav><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/#contact">無料相談</a></nav></div></header>
-<main><p class="kicker">サービス</p><h1>Excel業務の改善</h1>
-<p class="lead">長年使ってきたExcelファイルが、作った人にしか分からない状態になっていませんか。数式が壊れるのが怖くて触れない、集計に毎月何時間もかかる、といった悩みは珍しくありません。てまへらしでは、今のファイルを活かしながら、入力しやすく、集計しやすく、引き継ぎやすい形へ整えるお手伝いをします。ファイルをお預かりする前に、困っている場面を伺って改善の優先順位を決めます。</p>
-<div class="toc"><b>目次</b><ol><li>まずファイルの役割と使われ方を棚卸しする</li><li>入力ミスを防ぐ仕組みを入れる</li><li>関数と集計の見直しで月次作業を軽くする</li><li>マクロ（VBA）は必要な場面に絞って使う</li><li>共有とバージョン管理のルールを決める</li><li>費用の考え方と進め方</li><li>進め方</li><li>よくある質問</li></ol></div>
-<h2>まずファイルの役割と使われ方を棚卸しする</h2>
-<p>改善の第一歩は、そのファイルが何のためにあり、誰がいつ入力し、誰が結果を見るのかを確認することです。売上台帳、請求管理、在庫表など、役割が混ざったファイルは壊れやすく、集計も複雑になります。シートごとに「入力する場所」「計算する場所」「出力する場所」を分けるだけでも、見通しが大きく変わります。使われていないシートや古いデータは、削除せずに保管用へ移すなど、後から追える形で整理します。棚卸しの結果をもとに、直す順番と残す部分を決めてから作業に入ります。棚卸しの結果は、改善の順番と費用の見通しを決める材料として共有します。</p>
-<h2>入力ミスを防ぐ仕組みを入れる</h2>
-<p>Excelのトラブルの多くは、入力のばらつきから起きます。全角と半角、日付の書き方、商品名の表記ゆれが集計を狂わせます。対策として、プルダウンで選ぶ入力規則、商品マスタからの自動表示、日付や金額の形式チェックなどを組み込みます。入力するセルに色を付け、計算セルは保護しておくと、数式を誤って消す事故も減ります。ただし保護を強くしすぎると現場が使いにくくなるため、誰がどこまで編集するかを伺いながら調整します。入力の手間そのものを減らす工夫も、ミス防止に直結します。入力例や注意書きをシート内に置くと、新しい担当者でも迷わず使えます。</p>
-<figure class="fig"><svg viewBox="0 0 800 238" role="img" aria-label="月次集計にかかる時間の変化イメージ"><text x="10" y="30" font-size="19" font-weight="700">月次集計にかかる時間の変化イメージ</text><text x="10" y="78" font-size="16">改善前：手作業の集計</text><rect x="240" y="56" width="430" height="30" fill="#0000FF"/><text x="680" y="78" font-size="16" font-weight="700">6時間</text><text x="10" y="134" font-size="16">改善後：更新と確認</text><rect x="240" y="112" width="107" height="30" fill="#000"/><text x="357" y="134" font-size="16" font-weight="700">1.5時間</text><text x="10" y="190" font-size="16">浮いた時間</text><rect x="240" y="168" width="322" height="30" fill="#0000FF"/><text x="572" y="190" font-size="16" font-weight="700">4.5時間</text></svg><figcaption>データ量や集計の複雑さで効果は変わります。まずは現状の作業時間を伺います。</figcaption></figure>
-<h2>関数と集計の見直しで月次作業を軽くする</h2>
-<p>集計に時間がかかる原因は、コピーと貼り付けの繰り返しや、複雑すぎる数式であることが多いです。テーブル機能やSUMIFS、XLOOKUPなどの関数を使うと、行が増えても集計範囲が自動で広がり、月ごとの手直しが減ります。複数ファイルからデータを集める場合は、Power Queryを使うと取り込み手順を記録でき、毎月の作業が更新ボタン中心になります。数式は短く読みやすく保ち、途中の計算を分けておくと、後から直すときにも安心です。既存の集計結果と一致するかを確認しながら置き換えていきます。集計の途中経過が見える形にすると、数字の根拠を説明しやすくなります。</p>
-<h2>マクロ（VBA）は必要な場面に絞って使う</h2>
-<p>請求書の一括作成や、決まった形式への変換など、繰り返し操作はマクロで大きく楽になります。一方で、マクロは作った人がいなくなると直せなくなる、セキュリティ設定で動かない、といった課題もあります。そのため、関数や標準機能で済むことはそちらを優先し、マクロは効果がはっきりした場面に絞ります。導入する場合は、処理内容をコメントや簡単な説明書に残し、エラー時に止まる場所が分かるようにします。既存マクロの改修や、動かなくなったマクロの原因調査もご相談いただけます。マクロを使う場合は、実行前の確認表示など誤操作を防ぐ工夫も入れます。</p>
-<table class="cmp"><tr><th>改善の方法</th><th>向いている悩み</th><th>目安となる場面</th></tr><tr><td>入力規則・プルダウン</td><td>表記ゆれや入力ミスが多い</td><td>商品名、区分、担当者の入力</td></tr><tr><td>関数・テーブルの見直し</td><td>集計の手直しが毎月発生する</td><td>月次売上、請求金額の集計</td></tr><tr><td>Power Query</td><td>複数ファイルの取りまとめが大変</td><td>支店別データ、CSVの取り込み</td></tr><tr><td>マクロ（VBA）</td><td>同じ操作を何度も繰り返す</td><td>請求書作成、形式変換、印刷</td></tr></table>
-<h2>共有とバージョン管理のルールを決める</h2>
-<p>複数人で使うファイルでは、「最新版はどれか」「誰が上書きしたか」が問題になりがちです。保存場所を1か所に決め、ファイル名に日付を付けるルールや、編集してよい人を決めるだけでも混乱は減ります。Microsoft 365やGoogleドライブの共同編集が使える環境なら、同時編集や履歴の確認も可能です。ただし、大きなファイルやマクロ入りのファイルは共同編集と相性が悪い場合もあるため、使い方に合わせて選びます。バックアップの取り方も含め、日常の運用ルールとして無理のない形をご提案します。誰がいつ更新したか分かる運用にすると、トラブル時の原因も追いやすくなります。</p>
-<h2>費用の考え方と進め方</h2>
-<p>費用は、ファイルの数と複雑さ、マクロの有無、データ量で変わります。てまへらしの開発・導入は通常税込4万円からで、相談と提案は無料です。まずは困っているファイル1つから始め、入力と集計の改善効果を確認してから他のファイルへ広げる方法が現実的です。作業時は元のファイルを保管し、改善版と集計結果を比べられるようにします。代表が直接対応しますので、現場の使い方を伺いながら、難しすぎない仕組みに仕上げます。全国オンラインで対応しています。使い方に不安がある場合は、画面共有で一緒に確認しながら進めることもできます。</p>
-<h2>進め方</h2><figure class="fig"><svg viewBox="0 0 800 110" role="img" aria-label="進め方の流れ"><rect x="10" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="80" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">1</text><text x="80" y="74" text-anchor="middle" font-size="13" fill="#000">現状の確認</text><path d="M152 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="168" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="238" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">2</text><text x="238" y="74" text-anchor="middle" font-size="13" fill="#000">改善方針の提案</text><path d="M310 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="326" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="396" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">3</text><text x="396" y="74" text-anchor="middle" font-size="13" fill="#000">改善版の作成</text><path d="M468 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="484" y="20" width="140" height="70" fill="#fff" stroke="#0000FF" stroke-width="2"/><text x="554" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#000">4</text><text x="554" y="74" text-anchor="middle" font-size="13" fill="#000">試用と調整</text><path d="M626 55 h12 m-5 -5 l5 5 l-5 5" stroke="#0000FF" stroke-width="2" fill="none"/><rect x="642" y="20" width="140" height="70" fill="#0000FF" stroke="#0000FF" stroke-width="2"/><text x="712" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text><text x="712" y="74" text-anchor="middle" font-size="13" fill="#fff">引き継ぎと運用</text></svg></figure>
-<div class="steps"><div class="step"><div class="num">1</div><div><b>現状の確認</b>対象ファイルと使い方を伺い、入力・集計・出力のどこに負担があるかを一緒に確認します。作った経緯や引き継ぎ状況も伺います。</div></div><div class="step"><div class="num">2</div><div><b>改善方針の提案</b>直す範囲と方法、費用の見通しをご提案します。元のファイルは保管して作業します。優先順位についてもご相談いただけます。</div></div><div class="step"><div class="num">3</div><div><b>改善版の作成</b>入力規則や関数の見直し、マクロの整理などを行い、集計結果が一致するか確かめます。元の結果との照合を丁寧に行います。</div></div><div class="step"><div class="num">4</div><div><b>試用と調整</b>実際に使っていただき、入力しにくい点や表示の希望を反映して仕上げます。現場の声を反映して調整します。</div></div><div class="step"><div class="num">5</div><div><b>引き継ぎと運用</b>使い方の簡単なメモを残し、共有やバックアップのルールも含めて運用を開始します。困ったときの相談先も明確にします。</div></div></div>
-<h2>よくある質問</h2><div class="faq"><div class="q"><b>Q. 作った人が退職して、ファイルの中身が分かりません。</b><p>数式やマクロを読み解き、どこで何を計算しているかを整理するところから対応できます。無理に作り直さず、必要な部分を理解できる形に直し、説明メモを残すことも可能です。まずはファイルを見せていただくところからで大丈夫です。</p></div><div class="q"><b>Q. Googleスプレッドシートでも対応できますか。</b><p>対応できます。関数の見直しやApps Scriptによる自動化など、スプレッドシートに合った方法をご提案します。Excelからの移行を検討している場合も、互換性の注意点を含めてご相談ください。移行の要否も含めて判断をお手伝いします。</p></div><div class="q"><b>Q. 大事なデータが壊れてしまわないか心配です。</b><p>元のファイルは必ず保管し、改善版は別ファイルで作成します。集計結果が元と一致するかを確認してから切り替えるため、万一の場合も元の状態に戻せます。作業前後の比較結果もご確認いただけます。ご安心ください。</p></div></div>
-<h2>関連ページ</h2><ul><li><a href="/ai.html">AI導入支援</a></li><li><a href="/it-tools.html">ITツール導入</a></li><li><a href="/service.html">サービス一覧</a></li><li><a href="/column.html">コラム一覧</a></li></ul>
-<div class="cta"><p><b>先着3社限定・開発導入は当面無料</b>（実績づくりのため。通常は税込4万円〜、他社相場の半額以下）。相談・提案は無料です。全国オンライン対応。</p>
-<a class="btn" href="/#contact">無料相談を申し込む</a></div></main>
-<footer><div class="wrap"><p><a href="/">てまへらし トップページ</a>｜<a href="/service.html">サービス一覧</a>｜<a href="/column.html">コラム一覧</a></p><p>© 2026 てまへらし</p></div></footer>
+</head><body>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html" aria-current="page">サービス<span class="w">一覧</span></a><a href="/column.html">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<main class="wrap">
+<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/service.html">サービス一覧</a><span>›</span>Excelの改善</p>
+<div class="ph"><p class="tags"><span class="tag">サービス</span><span class="cat">手間をへらす</span></p>
+<h1>Excel業務の改善<span class="sub">作った人にしか分からない表を、引き継げる形に</span></h1></div>
+<div class="lead">
+<p>長年使ってきたExcelファイルが、作った人にしか分からない状態になっていませんか。数式が壊れるのが怖くて触れない、集計に毎月何時間もかかる、といった悩みは珍しくありません。てまへらしでは、今のファイルを活かしながら、入力しやすく、集計しやすく、引き継ぎやすい形へ整えるお手伝いをします。ファイルをお預かりする前に、困っている場面を伺って改善の優先順位を決めます。</p>
+</div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">まずファイルの役割と使われ方を棚卸しする</a></li><li><a href="#s2">入力ミスを防ぐ仕組みを入れる</a></li><li><a href="#s3">関数と集計の見直しで月次作業を軽くする</a></li><li><a href="#s4">マクロ（VBA）は必要な場面に絞って使う</a></li><li><a href="#s5">共有とバージョン管理のルールを決める</a></li><li><a href="#s6">費用の目安</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
+<h2 id="s1">まずファイルの役割と使われ方を棚卸しする</h2>
+<p>改善の第一歩は、そのファイルが何のためにあり、誰がいつ入力し、誰が結果を見るのかを確認することです。売上台帳、請求管理、在庫表など、役割が混ざったファイルは壊れやすく、集計も複雑になります。シートごとに「入力する場所」「計算する場所」「出力する場所」を分けるだけでも、見通しが大きく変わります。</p>
+<p>使われていないシートや古いデータは、削除せずに保管用へ移すなど、後から追える形で整理します。棚卸しの結果をもとに、直す順番と残す部分を決めてから作業に入ります。棚卸しの結果は、改善の順番と費用の見通しを決める材料として共有します。</p>
+<h2 id="s2">入力ミスを防ぐ仕組みを入れる</h2>
+<p>Excelのトラブルの多くは、入力のばらつきから起きます。全角と半角、日付の書き方、商品名の表記ゆれが集計を狂わせます。対策として、プルダウンで選ぶ入力規則、商品マスタからの自動表示、日付や金額の形式チェックなどを組み込みます。入力するセルに色を付け、計算セルは保護しておくと、数式を誤って消す事故も減ります。</p>
+<p>ただし保護を強くしすぎると現場が使いにくくなるため、誰がどこまで編集するかを伺いながら調整します。入力の手間そのものを減らす工夫も、ミス防止に直結します。入力例や注意書きをシート内に置くと、新しい担当者でも迷わず使えます。</p>
+<figure class="chart"><figcaption>月次集計にかかる時間の変化<span>想定例</span></figcaption>
+<ul>
+<li class="base"><span>改善前：手作業の集計</span><span class="bar"><i style="width:100.0%"></i></span><b>6時間</b></li>
+<li><span>改善後：更新と確認</span><span class="bar"><i style="width:25.0%"></i></span><b>1.5時間</b></li>
+<li class="gain"><span>浮いた時間</span><span class="bar"><i style="width:75.0%"></i></span><b>4.5時間</b></li>
+</ul>
+<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。データ量や集計の複雑さで効果は変わります。まずは現状の作業時間を伺います。</p></figure>
+<h2 id="s3">関数と集計の見直しで月次作業を軽くする</h2>
+<p>集計に時間がかかる原因は、コピーと貼り付けの繰り返しや、複雑すぎる数式であることが多いです。テーブル機能やSUMIFS、XLOOKUPなどの関数を使うと、行が増えても集計範囲が自動で広がり、月ごとの手直しが減ります。</p>
+<p>複数ファイルからデータを集める場合は、Power Queryを使うと取り込み手順を記録でき、毎月の作業が更新ボタン中心になります。数式は短く読みやすく保ち、途中の計算を分けておくと、後から直すときにも安心です。既存の集計結果と一致するかを確認しながら置き換えていきます。集計の途中経過が見える形にすると、数字の根拠を説明しやすくなります。</p>
+<h2 id="s4">マクロ（VBA）は必要な場面に絞って使う</h2>
+<p>請求書の一括作成や、決まった形式への変換など、繰り返し操作はマクロで大きく楽になります。一方で、マクロは作った人がいなくなると直せなくなる、セキュリティ設定で動かない、といった課題もあります。</p>
+<p>そのため、関数や標準機能で済むことはそちらを優先し、マクロは効果がはっきりした場面に絞ります。導入する場合は、処理内容をコメントや簡単な説明書に残し、エラー時に止まる場所が分かるようにします。既存マクロの改修や、動かなくなったマクロの原因調査もご相談いただけます。マクロを使う場合は、実行前の確認表示など誤操作を防ぐ工夫も入れます。</p>
+<div class="tbl"><table class="cmp"><thead><tr><th>改善の方法</th><th>向いている悩み</th><th>目安となる場面</th></tr></thead>
+<tbody>
+<tr><td data-label="改善の方法">入力規則・プルダウン</td><td data-label="向いている悩み">表記ゆれや入力ミスが多い</td><td data-label="目安となる場面">商品名、区分、担当者の入力</td></tr>
+<tr><td data-label="改善の方法">関数・テーブルの見直し</td><td data-label="向いている悩み">集計の手直しが毎月発生する</td><td data-label="目安となる場面">月次売上、請求金額の集計</td></tr>
+<tr><td data-label="改善の方法">Power Query</td><td data-label="向いている悩み">複数ファイルの取りまとめが大変</td><td data-label="目安となる場面">支店別データ、CSVの取り込み</td></tr>
+<tr><td data-label="改善の方法">マクロ（VBA）</td><td data-label="向いている悩み">同じ操作を何度も繰り返す</td><td data-label="目安となる場面">請求書作成、形式変換、印刷</td></tr>
+</tbody></table>
+</div>
+<h2 id="s5">共有とバージョン管理のルールを決める</h2>
+<p>複数人で使うファイルでは、「最新版はどれか」「誰が上書きしたか」が問題になりがちです。保存場所を1か所に決め、ファイル名に日付を付けるルールや、編集してよい人を決めるだけでも混乱は減ります。Microsoft 365やGoogleドライブの共同編集が使える環境なら、同時編集や履歴の確認も可能です。</p>
+<p>ただし、大きなファイルやマクロ入りのファイルは共同編集と相性が悪い場合もあるため、使い方に合わせて選びます。バックアップの取り方も含め、日常の運用ルールとして無理のない形をご提案します。誰がいつ更新したか分かる運用にすると、トラブル時の原因も追いやすくなります。</p>
+<h2 id="s6">費用の目安</h2>
+<p>費用は、ファイルの数と複雑さ、マクロの有無、データ量で変わります。相談・提案は無料です。開発・導入（通常は税込4万円〜）は、先着3社限定で当面無料です。まずは困っているファイル1つから始め、入力と集計の改善効果を確認してから他のファイルへ広げる方法が現実的です。</p>
+<p>作業時は元のファイルを保管し、改善版と集計結果を比べられるようにします。代表が直接対応しますので、現場の使い方を伺いながら、難しすぎない仕組みに仕上げます。全国オンラインで対応しています。使い方に不安がある場合は、画面共有で一緒に確認しながら進めることもできます。</p>
+<h2 id="s7">進め方</h2>
+<ol class="steps">
+<li><b>現状の確認</b><p>対象ファイルと使い方を伺い、入力・集計・出力のどこに負担があるかを一緒に確認します。作った経緯や引き継ぎ状況も伺います。</p></li>
+<li><b>改善方針の提案</b><p>直す範囲と方法、費用の見通しをご提案します。元のファイルは保管して作業します。優先順位についてもご相談いただけます。</p></li>
+<li><b>改善版の作成</b><p>入力規則や関数の見直し、マクロの整理などを行い、集計結果が一致するか確かめます。元の結果との照合を丁寧に行います。</p></li>
+<li><b>試用と調整</b><p>実際に使っていただき、入力しにくい点や表示の希望を反映して仕上げます。現場の声を反映して調整します。</p></li>
+<li><b>引き継ぎと運用</b><p>使い方の簡単なメモを残し、共有やバックアップのルールも含めて運用を開始します。困ったときの相談先も明確にします。</p></li>
+</ol>
+<h2 id="s8">よくある質問</h2>
+<div class="faq">
+<div class="qa"><p class="q">作った人が退職して、ファイルの中身が分かりません。</p><div class="a"><p>数式やマクロを読み解き、どこで何を計算しているかを整理するところから対応できます。無理に作り直さず、必要な部分を理解できる形に直し、説明メモを残すことも可能です。まずはファイルを見せていただくところからで大丈夫です。</p>
+</div></div>
+<div class="qa"><p class="q">Googleスプレッドシートでも対応できますか。</p><div class="a"><p>対応できます。関数の見直しやApps Scriptによる自動化など、スプレッドシートに合った方法をご提案します。Excelからの移行を検討している場合も、互換性の注意点を含めてご相談ください。移行の要否も含めて判断をお手伝いします。</p>
+</div></div>
+<div class="qa"><p class="q">大事なデータが壊れてしまわないか心配です。</p><div class="a"><p>元のファイルは必ず保管し、改善版は別ファイルで作成します。集計結果が元と一致するかを確認してから切り替えるため、万一の場合も元の状態に戻せます。作業前後の比較結果もご確認いただけます。ご安心ください。</p>
+</div></div>
+</div>
+<h2>あわせて読みたい</h2>
+<ul class="rel">
+<li><a href="/column-excel.html"><small>コラム</small>Excelの属人化を解消する</a></li>
+<li><a href="/column-sheets-excel.html"><small>コラム</small>スプレッドシートとExcelの使い分け</a></li>
+<li><a href="/column-estimate-check.html"><small>コラム</small>見積書の作成ミスを減らす</a></li>
+</ul>
+<h2>ほかのサービス</h2>
+<div class="map">
+<div class="grp"><p class="gh">お客様に向けた仕組み</p><div class="cells">
+<div class="cell"><p class="ch">知ってもらう</p><ul><li><a href="/homepage.html">ホームページ制作</a></li><li><a href="/sns.html">SNSマーケティング</a></li><li><a href="/ec-site.html">ECサイト販売</a></li></ul></div>
+<div class="cell recv"><p class="ch">受け付ける</p><ul><li><a href="/reservation.html">予約フォーム</a></li><li><a href="/inquiry-form.html">問い合わせフォーム</a></li><li><a href="/line-ai-chat.html">LINE・AIチャット</a></li></ul></div>
+</div></div>
+<div class="grp"><p class="gh">社内・事業の仕組み</p><div class="cells">
+<div class="cell"><p class="ch">手間をへらす</p><ul><li><a href="/automation.html">作業の自動化</a></li><li><a href="/excel.html" aria-current="page">Excelの改善</a></li><li><a href="/ai.html">AI導入</a></li><li><a href="/it-tools.html">ITツールの導入</a></li><li><a href="/ec.html">ネット販売の運営改善</a></li></ul></div>
+<div class="cell"><p class="ch">新しく始める</p><ul><li><a href="/web-service.html">Webサービス・システム開発</a></li><li><a href="/data-visualization.html">データの見える化</a></li></ul></div>
+</div></div>
+</div>
+<aside class="cta">
+<p class="cta-h">まずは、無料で話してみる。</p>
+<p>開発・導入は、実績づくりのため<br><strong>先着3社限定で当面無料</strong></p>
+<p class="small">通常は税込4万円〜（他社相場の半額以下）。<br>相談・提案は無料です。全国オンラインで対応します。</p>
+<a class="btn" href="/#contact">無料相談を申し込む</a>
+</aside>
+</main>
+<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
 </body></html>
