@@ -1,113 +1,101 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Webサービス・システム開発｜必要な機能に絞って、小さく作って育てる｜てまへらし</title>
-<meta content="予約、申込、顧客管理など、業務に合わせた小さなWebサービスの開発支援です。既存ツールで足りる場合はその提案も含め、必要な機能だけを無理のない規模で作ることを大切にしています。まずは無料相談で、実現したいことと現在の業務の流れをお聞かせください。" name="description">
+<title>業務アプリ開発｜必要な情報に、迷わずたどり着ける画面を｜てまへらし</title>
+<meta content="顧客や予約の管理、日報・売上の入力など、仕事に合わせた業務アプリの開発を支援します。既存のツールで足りる場合は、その方法をご提案します。相談・提案は無料。開発・導入は先着3社限定で当面無料（通常は税込4万円〜）。" name="description">
 <link href="https://temaherashi.com/web-service.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/web-service.html" property="og:url">
-<meta content="Webサービス・システム開発｜必要な機能に絞って、小さく作って育てる｜てまへらし" property="og:title">
-<meta content="予約、申込、顧客管理など、業務に合わせた小さなWebサービスの開発支援です。既存ツールで足りる場合はその提案も含め、必要な機能だけを無理のない規模で作ることを大切にしています。まずは無料相談で、実現したいことと現在の業務の流れをお聞かせください。" property="og:description">
+<meta content="業務アプリ開発｜必要な情報に、迷わずたどり着ける画面を｜てまへらし" property="og:title">
+<meta content="顧客や予約の管理、日報・売上の入力など、仕事に合わせた業務アプリの開発を支援します。既存のツールで足りる場合は、その方法をご提案します。相談・提案は無料。開発・導入は先着3社限定で当面無料（通常は税込4万円〜）。" property="og:description">
 <meta content="https://temaherashi.com/og.png" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261216">
+<link rel="stylesheet" href="sub.css?v=20261217">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Service", "name": "Webサービス・システム開発", "description": "予約、申込、顧客管理など、業務に合わせた小さなWebサービスの開発支援です。既存ツールで足りる場合はその提案も含め、必要な機能だけを無理のない規模で作ることを大切にしています。まずは無料相談で、実現したいことと現在の業務の流れをお聞かせください。", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "areaServed": "JP"}
+{"@context": "https://schema.org", "@type": "Service", "name": "業務アプリ開発", "description": "顧客や予約の管理、日報・売上の入力など、仕事に合わせた業務アプリの開発を支援します。既存のツールで足りる場合は、その方法をご提案します。相談・提案は無料。開発・導入は先着3社限定で当面無料（通常は税込4万円〜）。", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "areaServed": "JP"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "作りたいものが漠然としていても相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。むしろ早い段階のご相談がおすすめです。現在の業務の流れと困りごとを伺い、既存ツールで足りるか、開発が向いているかを一緒に整理します。相談と提案は無料ですので、お気軽にどうぞ。"}}, {"@type": "Question", "name": "開発期間はどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "規模によりますが、小さな仕組みであれば数週間程度が目安です。画面数や連携の数で変わりますので、要件整理の段階で期間の見通しをお伝えします。急ぎの場合は、機能を絞る調整も可能です。"}}, {"@type": "Question", "name": "公開後の修正や追加もお願いできますか？", "acceptedAnswer": {"@type": "Answer", "text": "可能です。実際に使ってみて気づいた改善点や機能追加は、継続支援として対応できます。費用は内容により変わりますので、優先順位を付けながら無理のない範囲で進めていきましょう。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "作りたいものがはっきりしていなくても相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。早い段階のご相談がおすすめです。今の仕事の流れと困りごとを伺い、既存のツールで足りるか、開発が向いているかを一緒に整理します。"}}, {"@type": "Question", "name": "開発期間はどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "規模によりますが、小さな仕組みであれば数週間が目安です。画面や連携の数で変わるため、要件を整理する段階で見通しをお伝えします。"}}, {"@type": "Question", "name": "使い始めた後の修正や追加もお願いできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。不具合への対応や小さな仕様変更は、保守・点検（ご希望の方のみ、月額制）の内容に応じて承ります。大きな機能の追加は、内容を伺って見積もります。"}}]}
 </script>
 </head><body>
 <header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html" aria-current="page">サービス<span class="w">一覧</span></a><a href="/column.html">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
-<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/service.html">サービス一覧</a><span>›</span>Webサービス・システム開発</p>
-<div class="ph"><p class="tags"><span class="tag">サービス</span><span class="cat">新しく始める</span></p>
-<h1>Webサービス・システム開発<span class="sub">必要な機能に絞って、小さく作って育てる</span></h1></div>
+<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/service.html">サービス一覧</a><span>›</span>業務アプリ開発</p>
+<div class="ph"><p class="tags"><span class="tag">サービス</span><span class="cat">業務アプリ・AIアシスタント</span></p>
+<h1>業務アプリ開発<span class="sub">必要な情報に、迷わずたどり着ける画面を</span></h1></div>
 <div class="lead">
-<p>「市販のツールでは微妙に合わない」「Excelとメールでのやり取りが限界になってきた」。そんなときに検討したいのが、自社の業務に合わせた小さなWebサービスです。</p>
-<p>ただし、作ればすべて解決するわけではなく、運用と保守の負担も含めて考える必要があります。てまへらしでは、作るべきかどうかから一緒に判断し、必要な範囲で開発します。</p>
+<p>「市販のツールでは少し合わない」「Excelとメールでのやり取りが限界になってきた」。そんなときは、顧客や予約、日報や売上を扱う小さな業務アプリが役立つことがあります。てまへらしでは、作る必要があるかどうかから一緒に判断し、実際に使う方の仕事に合わせて、見やすく操作しやすい画面をつくります。</p>
 </div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">作る前に「既存ツールで足りないか」を確認</a></li><li><a href="#s2">要件は「誰が何をするか」から整理する</a></li><li><a href="#s3">小さく作って、使いながら育てる</a></li><li><a href="#s4">データの持ち方と外部連携</a></li><li><a href="#s5">公開後の運用と保守をどうするか</a></li><li><a href="#s6">費用と期間の考え方</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">作る前に「既存ツールで足りないか」を確認</a></li><li><a href="#s2">要件は「誰が何をするか」から整理する</a></li><li><a href="#s3">小さく作って、使いながら育てる</a></li><li><a href="#s4">データの持ち方と外部連携</a></li><li><a href="#s5">使い始めた後の運用と保守</a></li><li><a href="#s6">費用と期間の考え方</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
 <h2 id="s1">作る前に「既存ツールで足りないか」を確認</h2>
-<p>Webサービス開発は自由度が高い分、費用も運用の手間もかかります。そのため最初に、既存のITツールやフォームサービス、スプレッドシートの工夫で解決できないかを確認します。</p>
+<p>業務アプリの開発は自由度が高い分、費用も運用の手間もかかります。そのため最初に、既存のITツールやフォームサービス、スプレッドシートの工夫で解決できないかを確認します。</p>
 <p>例えば申込受付だけならフォームツールで十分なことも多く、無理に開発する必要はありません。逆に、独自の料金計算や承認フロー、顧客ごとの表示分けなど、既存ツールでは再現しにくい部分がある場合は開発の価値が出てきます。作らない提案も含めて正直にお伝えします。</p>
 <p>既存ツールで足りる部分と、開発しないと実現できない部分を切り分けることが、費用を抑える一番のポイントです。</p>
 <h2 id="s2">要件は「誰が何をするか」から整理する</h2>
 <p>開発で大切なのは、機能の一覧よりも利用場面の整理です。誰が、いつ、何を入力し、誰が確認し、結果として何が起きるのかを具体的に書き出します。画面のイメージもこの段階で簡単な図にしておくと、認識のずれを防げます。あれもこれもと機能を増やすと費用と期間が膨らむため、最初に必須のものと後回しでよいものを分けます。</p>
 <p>小さく作って実際に使い、必要な機能を足していく進め方が、結果として無駄が少なくなります。利用する人の立場で画面の流れを追ってみると、入力項目の多さや分かりにくさに早めに気づくことができます。</p>
-<figure class="chart"><figcaption>開発の進め方における工程別時間の割合<span>想定例</span></figcaption>
-<ul>
-<li><span>要件整理</span><span class="bar"><i style="width:55.6%"></i></span><b>25%</b></li>
-<li><span>開発</span><span class="bar"><i style="width:100.0%"></i></span><b>45%</b></li>
-<li><span>試用・調整</span><span class="bar"><i style="width:44.4%"></i></span><b>20%</b></li>
-<li><span>公開・運用準備</span><span class="bar"><i style="width:22.2%"></i></span><b>10%</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。小規模開発の一例です。要件の複雑さにより割合は変わります。</p></figure>
 <h2 id="s3">小さく作って、使いながら育てる</h2>
 <p>てまへらしでは、まず核となる機能だけを実装し、実際の業務で試してもらう進め方を基本としています。使ってみると、想定と違う使い方や追加したい項目が見えてきます。最初から完璧を目指すより、早めに触れる形にして調整する方が、現場に合ったものになります。</p>
 <p>開発中も進捗を共有し、画面を確認しながら進めるので、完成してから「思っていたものと違う」という事態を避けられます。全国オンライン対応で、画面共有での確認も可能です。試用段階で出た要望は、優先順位を付けて取り込むことで、開発の方向がぶれることを防げます。</p>
 <h2 id="s4">データの持ち方と外部連携</h2>
 <p>顧客情報や申込データなど、扱う情報の種類によって設計の注意点は変わります。個人情報を扱う場合は、アクセスできる人を限定し、パスワード管理やバックアップの方法も決めておく必要があります。既存のExcelや会計ソフト、メール通知との連携が必要な場合は、その方法も含めて設計します。</p>
 <p>データを後から取り出せる形にしておくことも重要で、将来ツールを乗り換える際の自由度を確保します。運用開始後のデータの扱いまで含めてご説明します。誰がどのデータを見られるかを最初に決めておくと、後から権限まわりで困ることが少なくなります。</p>
+<h2 id="s5">使い始めた後の運用と保守</h2>
+<p>業務アプリは、使い始めて終わりではありません。サーバーや外部サービスの費用、セキュリティの更新、不具合への対応といった運用が続きます。てまへらしでは、運用にかかる費用と手間を事前にお伝えします。</p>
+<p>不具合への対応は保守・点検（ご希望の方のみ、月3万円〜）で承ります。小さな仕様変更まで含める場合は、月6万円〜です。担当者が変わっても引き継げるよう、設定や手順はメモに残します。</p>
+<h2 id="s6">費用と期間の考え方</h2>
 <div class="tbl"><table class="cmp"><thead><tr><th>開発の規模</th><th>内容の例</th><th>費用の目安</th></tr></thead>
 <tbody>
-<tr><td data-label="開発の規模">小さな仕組み</td><td data-label="内容の例">申込フォーム＋管理画面、メール通知</td><td data-label="費用の目安">税込4万円〜</td></tr>
-<tr><td data-label="開発の規模">業務向けサービス</td><td data-label="内容の例">ログイン、顧客・案件管理、検索・集計</td><td data-label="費用の目安">税込16万円〜</td></tr>
-<tr><td data-label="開発の規模">連携あり</td><td data-label="内容の例">外部ツール連携、複数権限、料金計算など</td><td data-label="費用の目安">要件により見積もり</td></tr>
-<tr><td data-label="開発の規模">運用・保守</td><td data-label="内容の例">更新対応、障害相談、機能追加</td><td data-label="費用の目安">月額制で別途相談</td></tr>
+<tr><td data-label="開発の規模">小さな仕組み</td><td data-label="内容の例">入力フォームと一覧、メール通知</td><td data-label="費用の目安">税込4万円〜</td></tr>
+<tr><td data-label="開発の規模">業務アプリ</td><td data-label="内容の例">顧客・予約の管理、社内文書の検索</td><td data-label="費用の目安">税込16万円〜</td></tr>
+<tr><td data-label="開発の規模">大きめの仕組み</td><td data-label="内容の例">受発注・在庫管理（承認の流れつき）</td><td data-label="費用の目安">税込30万円〜</td></tr>
+<tr><td data-label="開発の規模">保守・点検</td><td data-label="内容の例">日常のご相談、不具合のご対応</td><td data-label="費用の目安">月3万円〜</td></tr>
 </tbody></table>
-<p class="tnote">表の金額は通常料金（税込）の目安です。開発・導入は、先着3社限定で当面無料です。</p>
+<p class="tnote">表の金額は通常料金（税込）の目安です。開発・導入は、先着3社限定で当面無料です。保守・点検はご希望の方のみで、有料です。ツール利用料は別途お客様のご負担です。</p>
 </div>
-<h2 id="s5">公開後の運用と保守をどうするか</h2>
-<p>Webサービスは公開して終わりではなく、サーバー費用、ドメイン、セキュリティ更新、障害時の対応といった運用が続きます。てまへらしでは、運用にかかる費用と手間を事前にお伝えし、継続支援の要否も含めてご相談いただけます。利用者が少ない小規模なサービスであれば、運用費を抑えた構成も選べます。</p>
-<p>担当者が変わっても引き継げるよう、設定や手順はメモに残します。作ることと同じくらい、続けられることが大切だと考えています。運用の担当者を決めておくことも大切で、困ったときの連絡先が明確だと安心して使い続けられます。</p>
-<h2 id="s6">費用と期間の考え方</h2>
-<p>相談・提案は無料です。開発・導入（通常は税込4万円〜）は、先着3社限定で当面無料です。ただしWebサービス開発は、画面数、ログインの有無、外部連携の数によって費用と期間が大きく変わります。小さな申込管理のようなものから、複数権限を持つ業務システムまで幅があるため、要件整理のうえで見積もりをご提示します。</p>
+<p>相談・提案は無料です。開発・導入（通常は税込4万円〜）は、先着3社限定で当面無料です。ただし業務アプリは、画面の数、ログインの有無、外部との連携の数によって費用と期間が大きく変わります。小さな入力フォームから、複数の人が権限を分けて使う仕組みまで幅があるため、要件を整理したうえで見積もりをご提示します。</p>
 <p>予算に合わせて機能を絞る調整も可能です。サーバーや外部サービスの利用料は別途かかる場合がありますので、全体像を含めてご説明します。見積もりの内訳を確認し、含まれる範囲と含まれない範囲を把握しておくと、後からの追加費用に驚かずに済みます。</p>
 <h2 id="s7">進め方</h2>
 <ol class="steps">
-<li><b>無料相談・課題整理</b><p>現状の業務と困りごとを伺い、開発が必要かどうかから一緒に判断します。</p></li>
-<li><b>要件整理・見積もり</b><p>利用場面と必須機能を整理し、画面イメージと費用・期間をご提示します。</p></li>
-<li><b>小さく開発</b><p>核となる機能から実装し、進捗と画面を共有しながら進めます。</p></li>
-<li><b>試用と調整</b><p>実際の業務で試してもらい、使いにくい部分や不足を調整します。</p></li>
-<li><b>公開・運用支援</b><p>公開後の運用方法を共有し、必要に応じて保守や機能追加を支援します。</p></li>
+<li><b>無料相談・課題整理</b><p>今の仕事の流れと困りごとを伺い、開発が必要かどうかから一緒に判断します。</p></li>
+<li><b>要件整理・見積もり</b><p>使う場面と必要な機能を整理し、画面のイメージと費用・期間をご提示します。</p></li>
+<li><b>小さく開発</b><p>中心になる機能から作り、進み具合と画面を共有しながら進めます。</p></li>
+<li><b>試用と調整</b><p>実際の仕事で試していただき、使いにくい所や足りない所を直します。</p></li>
+<li><b>利用開始と運用</b><p>使い方を説明し、必要に応じて保守や機能の追加を支援します。</p></li>
 </ol>
 <h2 id="s8">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">作りたいものが漠然としていても相談できますか？</p><div class="a"><p>はい。むしろ早い段階のご相談がおすすめです。現在の業務の流れと困りごとを伺い、既存ツールで足りるか、開発が向いているかを一緒に整理します。相談と提案は無料ですので、お気軽にどうぞ。</p>
-</div></div>
-<div class="qa"><p class="q">開発期間はどのくらいかかりますか？</p><div class="a"><p>規模によりますが、小さな仕組みであれば数週間程度が目安です。画面数や連携の数で変わりますので、要件整理の段階で期間の見通しをお伝えします。急ぎの場合は、機能を絞る調整も可能です。</p>
-</div></div>
-<div class="qa"><p class="q">公開後の修正や追加もお願いできますか？</p><div class="a"><p>可能です。実際に使ってみて気づいた改善点や機能追加は、継続支援として対応できます。費用は内容により変わりますので、優先順位を付けながら無理のない範囲で進めていきましょう。</p>
-</div></div>
+<div class="qa"><p class="q">作りたいものがはっきりしていなくても相談できますか？</p><div class="a"><p>はい。早い段階のご相談がおすすめです。今の仕事の流れと困りごとを伺い、既存のツールで足りるか、開発が向いているかを一緒に整理します。</p></div></div>
+<div class="qa"><p class="q">開発期間はどのくらいかかりますか？</p><div class="a"><p>規模によりますが、小さな仕組みであれば数週間が目安です。画面や連携の数で変わるため、要件を整理する段階で見通しをお伝えします。</p></div></div>
+<div class="qa"><p class="q">使い始めた後の修正や追加もお願いできますか？</p><div class="a"><p>できます。不具合への対応や小さな仕様変更は、保守・点検（ご希望の方のみ、月額制）の内容に応じて承ります。大きな機能の追加は、内容を伺って見積もります。</p></div></div>
 </div>
 <h2>あわせて読みたい</h2>
 <ul class="rel">
 <li><a href="/column-business-app.html"><small>コラム</small>業務アプリを作る前に決めること</a></li>
-<li><a href="/column-dx-vs-improvement.html"><small>コラム</small>DXと業務改善の違い</a></li>
+<li><a href="/column-customer-management.html"><small>コラム</small>顧客管理をExcelから移すタイミング</a></li>
 </ul>
 <h2>ほかのサービス</h2>
 <div class="map">
-<div class="grp"><p class="gh">お客様に向けた仕組み</p><div class="cells">
-<div class="cell"><p class="ch">知ってもらう</p><ul><li><a href="/homepage.html">ホームページ制作</a></li><li><a href="/sns.html">SNSマーケティング</a></li><li><a href="/ec-site.html">ECサイト販売</a></li></ul></div>
-<div class="cell recv"><p class="ch">受け付ける</p><ul><li><a href="/reservation.html">予約フォーム</a></li><li><a href="/inquiry-form.html">問い合わせフォーム</a></li><li><a href="/line-ai-chat.html">LINE・AIチャット</a></li></ul></div>
+<div class="grp one"><p class="gh">今ある道具を活かす</p><div class="cells">
+<div class="cell"><p class="ch">ITツールの導入</p><ul><li><a href="/it-tools.html">ITツール導入</a></li><li><a href="/excel.html">Excel業務の改善</a></li></ul></div>
 </div></div>
-<div class="grp"><p class="gh">社内・事業の仕組み</p><div class="cells">
-<div class="cell"><p class="ch">手間をへらす</p><ul><li><a href="/automation.html">作業の自動化</a></li><li><a href="/excel.html">Excelの改善</a></li><li><a href="/ai.html">AI導入</a></li><li><a href="/it-tools.html">ITツールの導入</a></li><li><a href="/ec.html">ネット販売の運営改善</a></li></ul></div>
-<div class="cell"><p class="ch">新しく始める</p><ul><li><a href="/web-service.html" aria-current="page">Webサービス・システム開発</a></li><li><a href="/data-visualization.html">データの見える化</a></li></ul></div>
+<div class="grp"><p class="gh">個別システムの開発</p><div class="cells">
+<div class="cell"><p class="ch">自動化・システム連携</p><ul><li><a href="/automation.html">自動化・システム連携</a></li><li><a href="/inquiry-form.html">問い合わせ対応</a></li><li><a href="/data-visualization.html">集計・見える化</a></li><li><a href="/ec.html">EC運営の手作業削減</a></li></ul></div>
+<div class="cell"><p class="ch">業務アプリ・AIアシスタント</p><ul><li><a href="/web-service.html" aria-current="page">業務アプリ開発</a></li><li><a href="/reservation.html">予約・顧客管理</a></li><li><a href="/ai.html">AIアシスタント</a></li><li><a href="/line-ai-chat.html">LINE・AIチャット</a></li></ul></div>
 </div></div>
 </div>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
-<p class="cta-h">まずは、無料で話してみる。</p>
+<p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>開発・導入は、実績づくりのため<br><strong>先着3社限定で当面無料</strong></p>
-<p class="small">通常は税込4万円〜（他社相場の半額以下）。<br>相談・提案は無料です。全国オンラインで対応します。</p>
-<a class="btn" href="/#contact">無料相談を申し込む</a>
+<p class="small">通常は税込4万円〜（他社相場の半額以下）。<br>相談・提案は無料です。オンラインでも、訪問でもご相談いただけます。</p>
+<a class="btn" href="/#contact">先着3社限定・無料で相談する</a>
 </aside>
 </main>
 <footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>

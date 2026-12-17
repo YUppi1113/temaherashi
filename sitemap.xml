@@ -3,9 +3,6 @@
   <url><loc>https://temaherashi.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://temaherashi.com/service.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/homepage.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/sns.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/ec-site.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/reservation.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/inquiry-form.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/line-ai-chat.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -20,8 +17,6 @@
   <url><loc>https://temaherashi.com/column-inventory.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-inquiry-ai.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-reservation.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-homepage.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-sns.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-sheets-excel.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-kintone.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-ai-first.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -30,7 +25,6 @@
   <url><loc>https://temaherashi.com/column-excel.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://temaherashi.com/column-estimate-check.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://temaherashi.com/column-line-reservation.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-shop-homepage.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://temaherashi.com/column-email-organize.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://temaherashi.com/column-customer-management.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://temaherashi.com/column-chatbot-fail.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
