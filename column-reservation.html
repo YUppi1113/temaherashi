@@ -1,99 +1,96 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>予約管理を整える方法｜ダブルブッキングを防ぐ仕組み｜てまへらし</title>
-<meta content="電話・LINE・フォームに分かれた予約を一元管理し、ダブルブッキングや確認漏れを防ぐ方法を解説します。受付窓口の整理、空き枠のルール、リマインド送信、キャンセル対応まで、現場の負担を増やさずに改善する手順を実務的に紹介します。ぜひ参考にしてください。" name="description">
+<title>予約管理を整える方法｜電話・LINE・メールに分かれた予約を、一つの台帳に｜てまへらし</title>
+<meta content="予約が電話・LINE・メール・フォームに分かれて混乱しているときの整理の手順。台帳の項目、受付のルール、リマインドの考え方と、自動化できる範囲を説明します。" name="description">
 <link href="https://temaherashi.com/column-reservation.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/column-reservation.html" property="og:url">
-<meta content="予約管理を整える方法｜ダブルブッキングを防ぐ仕組み｜てまへらし" property="og:title">
-<meta content="電話・LINE・フォームに分かれた予約を一元管理し、ダブルブッキングや確認漏れを防ぐ方法を解説します。受付窓口の整理、空き枠のルール、リマインド送信、キャンセル対応まで、現場の負担を増やさずに改善する手順を実務的に紹介します。ぜひ参考にしてください。" property="og:description">
+<meta content="予約管理を整える方法｜電話・LINE・メールに分かれた予約を、一つの台帳に｜てまへらし" property="og:title">
+<meta content="予約が電話・LINE・メール・フォームに分かれて混乱しているときの整理の手順。台帳の項目、受付のルール、リマインドの考え方と、自動化できる範囲を説明します。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "予約管理を整える方法｜ダブルブッキングを防ぐ仕組み", "description": "電話・LINE・フォームに分かれた予約を一元管理し、ダブルブッキングや確認漏れを防ぐ方法を解説します。受付窓口の整理、空き枠のルール、リマインド送信、キャンセル対応まで、現場の負担を増やさずに改善する手順を実務的に紹介します。ぜひ参考にしてください。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "予約管理を整える方法｜電話・LINE・メールに分かれた受付を、一つの台帳にまとめる", "description": "予約が電話・LINE・メール・フォームに分かれて混乱しているときの整理の手順。台帳の項目、受付のルール、リマインドの考え方と、自動化できる範囲を説明します。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-reservation.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "電話予約が多い場合でもオンライン予約は必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしも必要ではありません。電話が中心なら、まず台帳を一つにし、確定前に空きを確認する手順を徹底する方が効果的です。営業時間外の希望や取りこぼしが多い場合に、オンライン受付の追加を検討してください。"}}, {"@type": "Question", "name": "ダブルブッキングを防ぐ一番のポイントは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "どの窓口で受けても、確定連絡の前に一つの台帳へ登録して空きを確認することです。窓口ごとに別の台帳を持つ状態が最も危険なので、登録項目と確認手順を全員で統一してください。"}}, {"@type": "Question", "name": "無断キャンセルを減らす方法はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "前日のリマインドで日時とキャンセル方法を伝え、連絡しやすくすることが基本です。あわせてキャンセル期限を予約前に明記し、無断キャンセルの記録を残して対応基準を決めておくと、繰り返しを防ぎやすくなります。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "予約システムを入れた方がいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "予約の数、決済の有無、メニューの複雑さで変わります。予約が少なければ、スプレッドシートの台帳とリマインドで足りることもあります。状況を伺って、お伝えします。"}}, {"@type": "Question", "name": "電話の予約が多く、減らせません。", "acceptedAnswer": {"@type": "Answer", "text": "電話は、受けた人が台帳に入力する運用にして、その後の連絡は、他の予約と同じ仕組みで送る方法があります。LINEやフォームへの案内を、少しずつ強める方法も併せてご提案します。"}}, {"@type": "Question", "name": "ダブルブッキングを防ぎたいです。", "acceptedAnswer": {"@type": "Answer", "text": "台帳を一つにして、予約の登録時に空きを確認する仕組みで、減らせます。仕組みを通らない予約があると、ずれが生じるため、すべて台帳に入れる運用が前提です。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "予約管理を整える方法", "item": "https://temaherashi.com/column-reservation.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス<span class="w">一覧</span></a><a href="/column.html" aria-current="page">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>予約管理を整える方法</p>
-<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">問い合わせ・予約の対応</span></p>
-<h1>予約管理を整える方法<span class="sub">ダブルブッキングを防ぐ仕組み</span></h1></div>
-<div class="lead">
-<p>予約の受付窓口が電話、LINE、メール、フォームに分かれていると、同じ時間に二重に受けてしまったり、確認メールを送り忘れたりしやすくなります。予約管理は高額なシステムより先に、窓口と空き枠のルールを決めることが重要です。この記事では、小規模事業でも無理なく続けられる予約管理の整え方を手順に沿って説明します。スタッフの人数が少なくても運用できるよう、負担の小さい方法を中心にまとめています。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">受付窓口を洗い出して一元化する</a></li><li><a href="#s2">空き枠と受付ルールを決める</a></li><li><a href="#s3">確定連絡とリマインドを自動化する</a></li><li><a href="#s4">変更・キャンセル・空き待ちの扱いを決める</a></li><li><a href="#s5">小さく始めて数字で見直す</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">受付窓口を洗い出して一元化する</h2>
-<p>まず、予約が入る窓口をすべて書き出してください。電話、LINE、InstagramのDM、問い合わせフォーム、来店時の口頭予約など、意外と窓口は多いものです。窓口ごとに台帳が分かれていると、空き状況の確認が遅れてダブルブッキングの原因になります。</p>
-<p>対策は、最終的な予約台帳を一つに決めることです。どの窓口で受けても、確定前にその台帳へ登録し、空きを確認してからお客様へ確定連絡をします。登録する項目は、日時、氏名、連絡先、メニュー、人数、備考に統一してください。項目が人によって違うと、後から探す時間も増えてしまいます。</p>
-<h2 id="s2">空き枠と受付ルールを決める</h2>
-<p>次に、予約を受け付ける条件を文章にします。営業日、開始時刻の間隔、1枠あたりの定員、準備や移動に必要な前後の時間、当日予約の可否、受付締切などを決めてください。</p>
-<p>例えば施術60分でも片付けに15分必要なら、枠は75分で考える必要があります。ここを曖昧にしたままオンライン予約を開けると、物理的に対応できない予約が入ります。スタッフが複数いる場合は、担当者ごとの対応可能メニューと休みの反映方法も決めます。</p>
-<p>ルールが決まれば、電話でもオンラインでも同じ基準で案内でき、担当者による判断のばらつきが減ります。</p>
-<figure class="chart"><figcaption>予約1件あたりの確認作業時間<span>想定例</span></figcaption>
-<ul>
-<li class="base"><span>窓口ごとに手作業で確認</span><span class="bar"><i style="width:100.0%"></i></span><b>8分/件</b></li>
-<li><span>台帳を一元化</span><span class="bar"><i style="width:62.5%"></i></span><b>5分/件</b></li>
-<li><span>確定連絡・リマインドを自動化</span><span class="bar"><i style="width:37.5%"></i></span><b>3分/件</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。</p></figure>
-<h2 id="s3">確定連絡とリマインドを自動化する</h2>
-<p>予約確定時の連絡と、前日や当日のリマインドは自動化しやすい部分です。確定メールやメッセージには、日時、場所、持ち物、キャンセル方法、連絡先を入れます。リマインドは前日の夕方など、変更連絡を受けやすい時間に送るのが目安です。</p>
-<p>ただし、自動送信の仕組みを入れても、送信先の連絡先が間違っていれば届きません。受付時にメールアドレスや電話番号の入力ミスを防ぐ確認画面を用意し、届かなかった場合の扱いも決めてください。無断キャンセルが多い場合は、リマインドの文面にキャンセル連絡のお願いを具体的に書くことも効果的です。</p>
-<h2 id="s4">変更・キャンセル・空き待ちの扱いを決める</h2>
-<p>予約管理でトラブルになりやすいのが、変更とキャンセルの扱いです。何日前まで無料か、当日キャンセルの連絡方法、遅刻した場合に時間を短縮するのかなどを、予約前に分かる形で提示してください。空き待ちを受け付ける場合は、連絡する順番と返信期限を決めないと、空いた枠を巡って混乱します。</p>
-<p class="miss">よくある失敗は、キャンセル料のルールを口頭だけで伝えて、後から「聞いていない」となることです。</p>
-<p>ホームページや予約画面、確定連絡の文面に同じ内容を載せておくと、説明の手間と認識のずれを減らせます。記録も台帳に残し、常習的な無断キャンセルへの対応基準を決めておくと安心です。</p>
-<div class="tbl"><table class="cmp"><thead><tr><th>管理方法</th><th>向いている規模</th><th>注意点</th></tr></thead>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">顧客対応</span></p>
+<h1>予約管理を整える方法<span class="sub">電話・LINE・メールに分かれた受付を、一つの台帳にまとめる</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>予約が、電話、LINE、メール、ホームページのフォームなど、複数の窓口に分かれていると、台帳への転記、空き状況の確認、ダブルブッキングの防止に、手間と神経を使います。</p><p>このコラムでは、予約管理を整える手順を説明します。最初に取り組むのは、システムの導入ではなく、台帳と受付のルールを整えることです。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">最初に、台帳を一つにする</a></li><li><a href="#s2">受付のルールを、決める</a></li><li><a href="#s3">リマインドで、無断キャンセルを減らす</a></li><li><a href="#s4">自動化できる範囲</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">最初に、台帳を一つにする</h2>
+<p>窓口が分かれていても、予約の台帳は、一つにまとめます。台帳が複数あると、どれが最新か分からなくなり、ダブルブッキングの原因になります。</p>
+<div class="tbl"><table class="cmp"><thead><tr><th>台帳の項目</th><th>書く内容</th></tr></thead>
 <tbody>
-<tr><td data-label="管理方法">紙の予約帳</td><td data-label="向いている規模">月30件未満・窓口が一つ</td><td data-label="注意点">共有と検索がしにくい</td></tr>
-<tr><td data-label="管理方法">カレンダー＋表計算</td><td data-label="向いている規模">月30〜150件程度</td><td data-label="注意点">登録ルールの徹底が必要</td></tr>
-<tr><td data-label="管理方法">予約システム</td><td data-label="向いている規模">月150件以上・オンライン受付</td><td data-label="注意点">月額費用と初期設定が必要</td></tr>
-<tr><td data-label="管理方法">独自の仕組み</td><td data-label="向いている規模">条件が複雑な場合</td><td data-label="注意点">運用ルールの設計が前提</td></tr>
+<tr><td data-label="台帳の項目">日時・所要時間</td><td data-label="書く内容">開始と終了（空きの確認に使う）</td></tr>
+<tr><td data-label="台帳の項目">お客様の名前・連絡先</td><td data-label="書く内容">連絡の手段が分かるようにする</td></tr>
+<tr><td data-label="台帳の項目">メニュー・人数</td><td data-label="書く内容">準備や、料金の確認に使う</td></tr>
+<tr><td data-label="台帳の項目">担当者</td><td data-label="書く内容">複数名で受ける場合</td></tr>
+<tr><td data-label="台帳の項目">受付の窓口</td><td data-label="書く内容">電話・LINE・フォームなど（あとで見直すため）</td></tr>
+<tr><td data-label="台帳の項目">状態</td><td data-label="書く内容">予約済み・変更・キャンセル・来店済み</td></tr>
 </tbody></table>
 </div>
-<h2 id="s5">小さく始めて数字で見直す</h2>
-<p>導入時は、いきなり全メニューをオンライン予約に切り替えるより、一部メニューや一部の曜日から始める方が安全です。2〜4週間運用し、予約件数、ダブルブッキングの有無、確認連絡にかかる時間、無断キャンセル率を記録してください。電話予約が依然として多い場合は、オンライン化より台帳への登録手順を整える方が先かもしれません。</p>
-<p>逆に営業時間外の予約希望が多いなら、オンライン受付の効果は大きくなります。数字を見て、窓口を増やすか減らすか、リマインドのタイミングを変えるかを判断すると、現場に合った形に育てられます。</p>
+<p>台帳は、Googleスプレッドシートなど、複数の人が同時に見られるものがお勧めです。</p>
+<h2 id="s2">受付のルールを、決める</h2>
+<p>ルールが決まっていないと、受け付けた人によって対応が変わります。最低限、次の点を決めておきます。</p>
+<ul class="bul"><li>いつまでに予約を受け付けるか（当日の何時まで、何日前から）</li><li>変更・キャンセルは、いつまで受け付けるか</li><li>キャンセル料がある場合は、いつから、いくらか</li><li>電話で受けた予約は、誰が、いつまでに台帳に入れるか</li></ul>
+<h2 id="s3">リマインドで、無断キャンセルを減らす</h2>
+<p>前日や当日の朝に、予約の内容をお知らせするだけで、うっかり忘れを防げます。手作業だと負担が大きく、送り忘れも起きやすいため、仕組みで送る価値が高い作業です。</p>
+<ul class="bul"><li>お知らせに入れること：日時、場所、持ち物、変更・キャンセルの連絡先。</li><li>手段：LINE、メール、SMSから、お客様が受け取りやすいものを選ぶ。</li><li>注意：キャンペーンなどの宣伝を混ぜると、広告・宣伝の規定の対象になる場合がある。</li></ul>
+<h2 id="s4">自動化できる範囲</h2>
+<div class="tbl"><table class="cmp"><thead><tr><th>作業</th><th>自動化の目安</th></tr></thead>
+<tbody>
+<tr><td data-label="作業">LINE・フォームの予約の台帳登録</td><td data-label="自動化の目安">自動化しやすい</td></tr>
+<tr><td data-label="作業">空き状況の確認と、重複の防止</td><td data-label="自動化の目安">台帳と連携すれば可能</td></tr>
+<tr><td data-label="作業">受付確認・リマインドの送信</td><td data-label="自動化の目安">自動化しやすい</td></tr>
+<tr><td data-label="作業">電話の予約の登録</td><td data-label="自動化の目安">人が入力する（仕組みは共通）</td></tr>
+<tr><td data-label="作業">例外の予約・直前の変更</td><td data-label="自動化の目安">人が判断する</td></tr>
+</tbody></table>
+</div>
+<p>予約の数が多く、決済や在庫が絡む場合は、予約システムの利用がお勧めです。システムが決まっていれば、足りない部分をつなぐ形が堅実です。</p>
 <section class="help">
-<h2 id="s6">てまへらしがお手伝いできること</h2>
-<p>てまへらしでは、現在の予約の受け方を整理し、台帳の一元化、空き枠ルールの設計、予約フォームやリマインド送信の仕組みづくりを支援します。相談・提案は無料で、既存のカレンダーや表計算で足りる場合はその方法も含めてご提案します。</p>
-<p>相談・提案は無料です。開発・導入は税込4万円〜でお引き受けしています。全国オンラインで対応しています。市販の予約システムが合う場合は選定と初期設定を、独自の条件が多い場合は小さな仕組みの構築をお手伝いします。まずは窓口と台帳の現状を一緒に確認することから始められます。</p>
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、予約の受付、台帳への登録、リマインドの送信を、いまの受け方に合わせて整えるお手伝いをしています。予約システムを使うかどうかの判断も、状況に合わせてご相談できます。</p>
+<p>詳しくは、<a href="/reservation.html">予約の受付と管理</a>をご覧ください。</p>
 </section>
-<h2 id="s7">進め方</h2>
+<h2 id="s6">進め方</h2>
 <ol class="steps">
-<li><b>窓口と台帳を整理する</b><p>予約が入る窓口を洗い出し、最終的な予約台帳を一つに決めて登録項目を統一します。</p></li>
-<li><b>空き枠ルールを決める</b><p>枠の長さ、定員、準備時間、当日予約の可否など受付条件を文章にします。</p></li>
-<li><b>確定連絡を整える</b><p>確定メールとリマインドの文面を作り、自動送信できる形にします。</p></li>
-<li><b>変更・キャンセルを明記する</b><p>期限や連絡方法、遅刻時の扱いを予約画面と確定連絡に同じ内容で載せます。</p></li>
-<li><b>一部から試して見直す</b><p>一部メニューから始め、件数と無断キャンセル率を見て範囲を広げます。</p></li>
+<li><b>現状の確認</b><p>予約の受け方と台帳のつけ方を伺います。</p></li>
+<li><b>設計とご提案</b><p>台帳、受付のルール、自動にする範囲、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>実際の予約を想定して動きを確認します。</p></li>
+<li><b>運用開始と見直し</b><p>台帳を確認しながら整えます。</p></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<h2 id="s7">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">電話予約が多い場合でもオンライン予約は必要ですか？</p><div class="a"><p>必ずしも必要ではありません。電話が中心なら、まず台帳を一つにし、確定前に空きを確認する手順を徹底する方が効果的です。営業時間外の希望や取りこぼしが多い場合に、オンライン受付の追加を検討してください。</p>
+<div class="qa"><p class="q">予約システムを入れた方がいいですか？</p><div class="a"><p>予約の数、決済の有無、メニューの複雑さで変わります。予約が少なければ、スプレッドシートの台帳とリマインドで足りることもあります。状況を伺って、お伝えします。</p>
 </div></div>
-<div class="qa"><p class="q">ダブルブッキングを防ぐ一番のポイントは何ですか？</p><div class="a"><p>どの窓口で受けても、確定連絡の前に一つの台帳へ登録して空きを確認することです。窓口ごとに別の台帳を持つ状態が最も危険なので、登録項目と確認手順を全員で統一してください。</p>
+<div class="qa"><p class="q">電話の予約が多く、減らせません。</p><div class="a"><p>電話は、受けた人が台帳に入力する運用にして、その後の連絡は、他の予約と同じ仕組みで送る方法があります。LINEやフォームへの案内を、少しずつ強める方法も併せてご提案します。</p>
 </div></div>
-<div class="qa"><p class="q">無断キャンセルを減らす方法はありますか？</p><div class="a"><p>前日のリマインドで日時とキャンセル方法を伝え、連絡しやすくすることが基本です。あわせてキャンセル期限を予約前に明記し、無断キャンセルの記録を残して対応基準を決めておくと、繰り返しを防ぎやすくなります。</p>
+<div class="qa"><p class="q">ダブルブッキングを防ぎたいです。</p><div class="a"><p>台帳を一つにして、予約の登録時に空きを確認する仕組みで、減らせます。仕組みを通らない予約があると、ずれが生じるため、すべて台帳に入れる運用が前提です。</p>
 </div></div>
 </div>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/reservation.html"><small>サービス</small>予約・顧客管理の仕組みづくり</a></li>
-<li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li>
-<li><a href="/column-email-organize.html"><small>コラム</small>メール対応の整理術</a></li>
-</ul>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<ul class="rel"><li><a href="/reservation.html"><small>サービス</small>予約の受付と管理</a></li><li><a href="/line-ai-chat.html"><small>サービス</small>LINE・チャットのAI自動応答</a></li><li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li><li><a href="/column-chatbot-fail.html"><small>コラム</small>AIチャットボット導入の失敗パターン</a></li><li><a href="/column-which-tasks-first.html"><small>コラム</small>自動化する仕事の選び方</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -101,5 +98,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>

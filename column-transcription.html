@@ -1,103 +1,85 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>受注転記の自動化｜メール・FAX・EC注文の手入力を仕組みに｜てまへらし</title>
-<meta content="メール、FAX、ECサイト、電話メモなどバラバラな受注を販売管理やExcelへ転記する作業の自動化を解説。CSV取込やOCRの使い分け、例外処理の決め方、導入前の棚卸し手順まで、中小企業が無理なく始める方法を紹介します。月数十件規模から始められる現実的な方法です。" name="description">
+<title>受注転記の自動化｜メール・FAX・EC注文の手入力を、読み取りと仕組みに｜てまへらし</title>
+<meta content="メール・FAX・ECサイトの注文を、台帳や基幹システムへ手で入力している作業を、読み取りと連携で減らす方法。確認の入れ方、できる範囲と難しい範囲を説明します。" name="description">
 <link href="https://temaherashi.com/column-transcription.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/column-transcription.html" property="og:url">
-<meta content="受注転記の自動化｜メール・FAX・EC注文の手入力を仕組みに｜てまへらし" property="og:title">
-<meta content="メール、FAX、ECサイト、電話メモなどバラバラな受注を販売管理やExcelへ転記する作業の自動化を解説。CSV取込やOCRの使い分け、例外処理の決め方、導入前の棚卸し手順まで、中小企業が無理なく始める方法を紹介します。月数十件規模から始められる現実的な方法です。" property="og:description">
+<meta content="受注転記の自動化｜メール・FAX・EC注文の手入力を、読み取りと仕組みに｜てまへらし" property="og:title">
+<meta content="メール・FAX・ECサイトの注文を、台帳や基幹システムへ手で入力している作業を、読み取りと連携で減らす方法。確認の入れ方、できる範囲と難しい範囲を説明します。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "受注転記の自動化｜メール・FAX・EC注文の手入力を仕組みに", "description": "メール、FAX、ECサイト、電話メモなどバラバラな受注を販売管理やExcelへ転記する作業の自動化を解説。CSV取込やOCRの使い分け、例外処理の決め方、導入前の棚卸し手順まで、中小企業が無理なく始める方法を紹介します。月数十件規模から始められる現実的な方法です。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "受注転記の自動化｜メール・FAX・EC注文の手入力を、読み取りと仕組みに置き換える", "description": "メール・FAX・ECサイトの注文を、台帳や基幹システムへ手で入力している作業を、読み取りと連携で減らす方法。確認の入れ方、できる範囲と難しい範囲を説明します。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-transcription.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "月何件くらいの受注から自動化の効果が出ますか？", "acceptedAnswer": {"@type": "Answer", "text": "目安として、1経路で月100件以上、1件あたり3分以上かかっている場合は検討する価値があります。月30件程度でも、ミスの手戻りが大きい、繁忙期に残業が集中するといった場合は、CSV取込など小さな自動化から始めることで負担を減らせることがあります。"}}, {"@type": "Question", "name": "FAXの注文書はOCRで正確に読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "印刷された定型様式であれば実用的な精度が出ますが、手書きや取引先ごとに様式が違う場合は誤読が増えます。そのため、読み取り結果を元画像と並べて確認・修正できる画面と組み合わせるのが前提です。確認の手間を含めても手入力より速いかどうかで判断してください。"}}, {"@type": "Question", "name": "今使っている販売管理ソフトは買い替える必要がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "多くの場合、その必要はありません。CSV取込機能があれば、受注データをソフトの形式に変換して取り込む仕組みを外付けで作れます。取込機能がない場合はExcel台帳を中継する方法もあります。まずは現在のソフトの入出力機能を確認することから始めます。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "FAXの手書き注文でも読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "読み取りは試せますが、手書きは誤りが出やすいため、必ず人が確認する前提にします。件数が多い場合は、フォームでの注文への切り替えも併せてご提案します。"}}, {"@type": "Question", "name": "取引先ごとに書式が違います。", "acceptedAnswer": {"@type": "Answer", "text": "取引先ごとの書式に合わせた設定も可能ですが、書式の数が多いと費用が上がります。書式をそろえるお願いと、あわせて検討することをお勧めします。"}}, {"@type": "Question", "name": "基幹システムがあります。つなげられますか？", "acceptedAnswer": {"@type": "Answer", "text": "システムの取り込み機能によります。最初のご相談で、使っているシステムと、取り込みの方法を伺ってお伝えします。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "受注転記の自動化", "item": "https://temaherashi.com/column-transcription.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス<span class="w">一覧</span></a><a href="/column.html" aria-current="page">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>受注転記の自動化</p>
-<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">書類と集計</span></p>
-<h1>受注転記の自動化<span class="sub">メール・FAX・EC注文の手入力を仕組みに</span></h1></div>
-<div class="lead">
-<p>受注が増えるほど、メールやFAX、ECサイトの画面を見ながら販売管理ソフトやExcelへ打ち直す転記作業が増え、入力ミスや出荷遅れの原因になります。自動化は高額なシステム導入だけではありません。経路ごとに取り込み方を分け、確認が必要な注文だけ人が見る形にすれば、月数十件規模でも効果が出ます。</p>
-<p>本記事では棚卸しから例外処理、費用対効果の測り方まで、現場で使える手順を具体的に説明します。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">転記作業がミスと残業を生む理由</a></li><li><a href="#s2">まず受注経路と転記先を棚卸しする</a></li><li><a href="#s3">自動化の方法は経路ごとに分ける</a></li><li><a href="#s4">例外処理と確認画面を先に決める</a></li><li><a href="#s5">小さく始めて効果を測る導入手順</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">転記作業がミスと残業を生む理由</h2>
-<p>転記の問題は時間だけではありません。商品コードや数量、納期、送り先住所を目で追って打ち直すため、1件あたり数分でも、繁忙期には担当者の手が止まり、確認が甘くなります。</p>
-<p class="miss">よくある失敗は、似た商品名の取り違え、税込・税抜の混在、キャンセル連絡の見落としです。</p>
-<p>受注経路が増えるほど様式も増え、ベテランしか判断できない状態になります。まず1週間、経路別の件数、1件あたりの転記時間、手戻りの件数を記録してください。感覚ではなく数字で見ると、どの経路から自動化すべきかが明確になります。まずは負担の大きい経路を一つ選び、改善前後の時間を比べられる状態を作ることが大切です。</p>
-<h2 id="s2">まず受注経路と転記先を棚卸しする</h2>
-<p>最初に、受注の入口と出口を一覧にします。入口はメール、FAX、ECモール、自社サイト、電話、取引先の発注システムなど、出口は販売管理ソフト、会計ソフト、Excel台帳、配送伝票などです。</p>
-<p>次に、各経路で必ず必要な項目を洗い出します。顧客名、商品コード、数量、単価、納期、配送先、備考がそろっているかを確認し、不足項目は誰が補っているかも記録します。この棚卸しを省いてツールを選ぶと、取り込めても使えないデータが増えます。紙の注文書が多い場合は、様式が取引先ごとに何種類あるかまで数えることが重要です。この一覧があれば、取引先へ様式統一をお願いすべき箇所も具体的に見えてきます。</p>
-<figure class="chart"><figcaption>受注1件あたりの処理時間（分）<span>想定例</span></figcaption>
-<ul>
-<li class="base"><span>手入力・目視確認</span><span class="bar"><i style="width:100.0%"></i></span><b>6分</b></li>
-<li><span>OCR＋確認画面</span><span class="bar"><i style="width:41.7%"></i></span><b>2.5分</b></li>
-<li><span>メール解析＋確認</span><span class="bar"><i style="width:25.0%"></i></span><b>1.5分</b></li>
-<li><span>CSV・API自動取込</span><span class="bar"><i style="width:8.3%"></i></span><b>0.5分</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。</p></figure>
-<h2 id="s3">自動化の方法は経路ごとに分ける</h2>
-<p>方法は一律ではありません。ECサイトや発注システムからCSVが出せる場合は、項目の対応表を作って一括取込するのが最も安定します。メール本文が定型なら、件名や本文のパターンを読み取る仕組みが使えます。</p>
-<p>FAXやPDFの注文書はOCRで文字化できますが、読み取り精度は様式の統一度に左右されるため、確認画面と組み合わせる前提で考えてください。電話受注は自動化しにくいので、入力フォームを整えて最初からデジタル化する方が現実的です。</p>
-<p>判断基準は、件数、様式の安定性、ミスしたときの影響の大きさの3点です。一つの方法に統一しようとせず、経路ごとの特性に合わせる方が定着しやすくなります。</p>
-<h2 id="s4">例外処理と確認画面を先に決める</h2>
-<p>自動化で失敗しやすいのは、通常処理ではなく例外です。新規顧客、商品コード不明、在庫不足、値引き条件、配送先の変更など、判断が必要な注文をどう扱うか先に決めます。おすすめは、自動で確定できる注文と、人が確認する注文を分ける設計です。</p>
-<p>確認画面では、元の注文書と読み取り結果を並べて表示し、修正した内容がそのまま登録されるようにします。すべてを自動確定しようとすると、誤った受注がそのまま出荷まで進む危険があります。確認に残す割合は最初は高めにし、実績を見ながら少しずつ下げると安全です。例外の種類と発生頻度を記録しておくと、確認担当者の負担も予測しやすくなります。</p>
-<div class="tbl"><table class="cmp"><thead><tr><th>受注経路</th><th>主な自動化方法</th><th>向いている条件</th><th>注意点</th></tr></thead>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">社内業務</span></p>
+<h1>受注転記の自動化<span class="sub">メール・FAX・EC注文の手入力を、読み取りと仕組みに置き換える</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>注文がメール、FAX、ECサイト、電話に分かれて届き、受注の台帳や会計ソフトに、手で入力している。この転記作業は、時間がかかるだけでなく、入力ミスの原因にもなります。</p><p>このコラムでは、受注の転記を減らす方法を、届き方別に整理します。向いている方法は、注文の形式で変わります。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">届き方で、方法が変わる</a></li><li><a href="#s2">書式を、そろえてもらう</a></li><li><a href="#s3">読み取りと、確認の入れ方</a></li><li><a href="#s4">基幹システム・会計ソフトとのつなぎ方</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">届き方で、方法が変わる</h2>
+<div class="tbl"><table class="cmp"><thead><tr><th>注文の届き方</th><th>自動化の方法</th><th>難しさ</th></tr></thead>
 <tbody>
-<tr><td data-label="受注経路">ECサイト・発注システム</td><td data-label="主な自動化方法">CSV・API取込</td><td data-label="向いている条件">様式が安定し件数が多い</td><td data-label="注意点">項目対応表の保守が必要</td></tr>
-<tr><td data-label="受注経路">メール</td><td data-label="主な自動化方法">本文・添付の解析</td><td data-label="向いている条件">件名や本文が定型に近い</td><td data-label="注意点">自由文の備考は確認に残す</td></tr>
-<tr><td data-label="受注経路">FAX・PDF注文書</td><td data-label="主な自動化方法">OCR＋確認画面</td><td data-label="向いている条件">様式が数種類に絞れる</td><td data-label="注意点">読み取り誤りを人が確認する</td></tr>
-<tr><td data-label="受注経路">電話</td><td data-label="主な自動化方法">入力フォームの整備</td><td data-label="向いている条件">聞き取り項目を統一できる</td><td data-label="注意点">最初からデジタル化する方が確実</td></tr>
+<tr><td data-label="注文の届き方">ECサイト（カート）</td><td data-label="自動化の方法">注文データを、台帳へ連携する（書き出し・連携）</td><td data-label="難しさ">比較的やさしい</td></tr>
+<tr><td data-label="注文の届き方">フォーム・決まった書式のメール</td><td data-label="自動化の方法">項目を読み取り、台帳へ登録する</td><td data-label="難しさ">書式が決まっていればやさしい</td></tr>
+<tr><td data-label="注文の届き方">自由な文章のメール</td><td data-label="自動化の方法">AIで条件を読み取り、確認して登録する</td><td data-label="難しさ">確認が必要</td></tr>
+<tr><td data-label="注文の届き方">FAX・紙の注文書</td><td data-label="自動化の方法">AI-OCRで読み取り、確認して登録する</td><td data-label="難しさ">手書きは誤りが出やすい</td></tr>
+<tr><td data-label="注文の届き方">電話</td><td data-label="自動化の方法">担当者が入力する（入力の画面を整える）</td><td data-label="難しさ">自動化は難しい</td></tr>
 </tbody></table>
 </div>
-<h2 id="s5">小さく始めて効果を測る導入手順</h2>
-<p>導入は件数の多い1経路から始めるのが基本です。例えばEC注文のCSV取込だけを先に自動化し、2週間ほど従来の手入力と並行して結果を照合します。測る指標は、1件あたりの処理時間、修正が必要だった割合、入力ミスの件数です。効果が見えたら、次にメール、FAXへ広げます。</p>
-<p class="miss">失敗例として、最初から全経路を一度に切り替え、様式変更に追いつけず現場が手入力に戻ってしまったケースがあります。</p>
-<p>小さく始めることで、取引先ごとの癖や例外を実データで学びながら、無理のない運用に育てられます。効果が数字で見えれば、現場の納得感も得やすく、次の経路への展開が進めやすくなります。</p>
+<h2 id="s2">書式を、そろえてもらう</h2>
+<p>自動化で最も効果が大きいのは、実は、注文の書式をそろえてもらうことです。取引先に、決まったフォームや、決まった書式のExcelで注文してもらえれば、読み取りの精度は高くなります。</p>
+<ul class="bul"><li>注文フォームを用意し、よく注文される取引先に案内する。</li><li>品番・数量・納期を、決まった項目で書いてもらう。</li><li>どうしても書式を変えられない取引先は、人が確認して登録する流れを残す。</li></ul>
+<h2 id="s3">読み取りと、確認の入れ方</h2>
+<p>AIやOCRで読み取った内容は、必ず確認できる形で表示します。</p>
+<ul class="bul"><li>読み取った内容を、元の注文書やメールと並べて確認できる画面にする。</li><li>品番や取引先は、マスタ（登録済みの一覧）と照合し、一致しないものは「要確認」とする。</li><li>数量や金額の読み取りに自信がない場合は、確認の印をつける。</li><li>運用のはじめは、すべての注文を人が確認する。</li></ul>
+<h2 id="s4">基幹システム・会計ソフトとのつなぎ方</h2>
+<p>受注データの登録先が、基幹システムや販売管理ソフトの場合、取り込みの方法は、ソフトによって異なります。CSVの取り込みに対応していれば、取り込み用のファイルを作る方法が現実的です。</p>
+<p>ソフトに取り込みの機能がない場合は、連携が難しいことがあります。その場合は、台帳（スプレッドシートなど）への登録までを自動にし、最後の入力は人が行う形も選べます。</p>
 <section class="help">
-<h2 id="s6">てまへらしがお手伝いできること</h2>
-<p>てまへらしは、個人事業主・中小企業向けに、受注転記の自動化を業務の棚卸しから支援します。現在の販売管理ソフトやExcelを活かせる場合は無理に置き換えず、CSV取込、メール解析、OCRと確認画面の組み合わせなど、件数と予算に合う方法を提案します。</p>
-<p>相談・提案は無料です。開発・導入は税込4万円〜でお引き受けしています。全国オンラインで対応しています。まずは経路別の件数と、転記にかけている時間を教えていただければ、自動化できる範囲と見込まれる削減時間を具体的に試算してお伝えします。小さな範囲からでも、現状のやり方を変えずに始められる方法をご提案します。</p>
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、注文の届き方に合わせて、読み取りと、台帳への登録を整えるお手伝いをしています。</p>
+<p>詳しくは、<a href="/invoice-ocr.html">請求書・領収書の読み取りと入力</a>や、<a href="/estimate-automation.html">見積書の自動作成</a>をご覧ください。注文の読み取りも、同じ考え方で設計できます。</p>
 </section>
-<h2 id="s7">進め方</h2>
+<h2 id="s6">進め方</h2>
 <ol class="steps">
-<li><b>現状を数える</b><p>1週間、経路別の受注件数、1件あたりの転記時間、ミスや手戻りの件数を記録し、負担の大きい経路を特定します。</p></li>
-<li><b>入口と出口を棚卸し</b><p>受注の入口と登録先、必要項目、不足項目を誰が補っているかを一覧にし、様式の種類も数えます。</p></li>
-<li><b>経路ごとに方法を選ぶ</b><p>CSV取込、メール解析、OCRなど、件数と様式の安定性、ミスの影響を見て経路ごとに方法を決めます。</p></li>
-<li><b>例外と確認を設計</b><p>自動確定できる注文と人が確認する注文を分け、元データと並べて修正できる確認画面を用意します。</p></li>
-<li><b>並行運用で検証</b><p>1経路から始め、手入力と結果を照合しながら処理時間と修正率を測り、問題なければ対象を広げます。</p></li>
+<li><b>現状の確認</b><p>注文の届き方と、登録先を伺います。</p></li>
+<li><b>設計とご提案</b><p>届き方ごとの方法、確認の手順、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>実際の注文で読み取りと登録を確認します。</p></li>
+<li><b>運用開始と見直し</b><p>最初は全件を確認し、整えていきます。</p></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<h2 id="s7">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">月何件くらいの受注から自動化の効果が出ますか？</p><div class="a"><p>目安として、1経路で月100件以上、1件あたり3分以上かかっている場合は検討する価値があります。月30件程度でも、ミスの手戻りが大きい、繁忙期に残業が集中するといった場合は、CSV取込など小さな自動化から始めることで負担を減らせることがあります。</p>
+<div class="qa"><p class="q">FAXの手書き注文でも読み取れますか？</p><div class="a"><p>読み取りは試せますが、手書きは誤りが出やすいため、必ず人が確認する前提にします。件数が多い場合は、フォームでの注文への切り替えも併せてご提案します。</p>
 </div></div>
-<div class="qa"><p class="q">FAXの注文書はOCRで正確に読み取れますか？</p><div class="a"><p>印刷された定型様式であれば実用的な精度が出ますが、手書きや取引先ごとに様式が違う場合は誤読が増えます。そのため、読み取り結果を元画像と並べて確認・修正できる画面と組み合わせるのが前提です。確認の手間を含めても手入力より速いかどうかで判断してください。</p>
+<div class="qa"><p class="q">取引先ごとに書式が違います。</p><div class="a"><p>取引先ごとの書式に合わせた設定も可能ですが、書式の数が多いと費用が上がります。書式をそろえるお願いと、あわせて検討することをお勧めします。</p>
 </div></div>
-<div class="qa"><p class="q">今使っている販売管理ソフトは買い替える必要がありますか？</p><div class="a"><p>多くの場合、その必要はありません。CSV取込機能があれば、受注データをソフトの形式に変換して取り込む仕組みを外付けで作れます。取込機能がない場合はExcel台帳を中継する方法もあります。まずは現在のソフトの入出力機能を確認することから始めます。</p>
+<div class="qa"><p class="q">基幹システムがあります。つなげられますか？</p><div class="a"><p>システムの取り込み機能によります。最初のご相談で、使っているシステムと、取り込みの方法を伺ってお伝えします。</p>
 </div></div>
 </div>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/automation.html"><small>サービス</small>自動化・システム連携</a></li>
-<li><a href="/ec.html"><small>サービス</small>EC運営の手作業削減</a></li>
-<li><a href="/column-invoice.html"><small>コラム</small>請求書自動化の進め方</a></li>
-<li><a href="/column-estimate-check.html"><small>コラム</small>見積書の作成ミスを減らす</a></li>
-</ul>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<ul class="rel"><li><a href="/invoice-ocr.html"><small>サービス</small>請求書・領収書の読み取り</a></li><li><a href="/estimate-automation.html"><small>サービス</small>見積書の自動作成</a></li><li><a href="/internal-ai.html"><small>サービス</small>社内のAI活用・小さな自動化</a></li><li><a href="/column-invoice.html"><small>コラム</small>請求書自動化の進め方</a></li><li><a href="/column-human-check.html"><small>コラム</small>自動で行う範囲と人が確認する範囲</a></li><li><a href="/column-estimate-check.html"><small>コラム</small>見積書の作成ミスを減らす</a></li><li><a href="/column-which-tasks-first.html"><small>コラム</small>自動化する仕事の選び方</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -105,5 +87,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>

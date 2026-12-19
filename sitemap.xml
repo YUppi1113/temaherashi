@@ -1,36 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://temaherashi.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://temaherashi.com/service.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/reservation.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/inquiry-form.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/line-ai-chat.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/automation.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/excel.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/ai.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/it-tools.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/ec.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/web-service.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/data-visualization.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-invoice.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-inventory.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-inquiry-ai.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-reservation.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-sheets-excel.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-kintone.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-ai-first.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-handover.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-transcription.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-excel.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://temaherashi.com/column-estimate-check.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-line-reservation.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-email-organize.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-customer-management.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-chatbot-fail.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-product-registration.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-monthly-closing.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-business-app.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/column-dx-vs-improvement.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://temaherashi.com/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://temaherashi.com/</loc></url>
+<url><loc>https://temaherashi.com/service.html</loc></url>
+<url><loc>https://temaherashi.com/price.html</loc></url>
+<url><loc>https://temaherashi.com/column.html</loc></url>
+<url><loc>https://temaherashi.com/about.html</loc></url>
+<url><loc>https://temaherashi.com/ai-start.html</loc></url>
+<url><loc>https://temaherashi.com/sns-automation.html</loc></url>
+<url><loc>https://temaherashi.com/followup-automation.html</loc></url>
+<url><loc>https://temaherashi.com/lead-outreach.html</loc></url>
+<url><loc>https://temaherashi.com/estimate-automation.html</loc></url>
+<url><loc>https://temaherashi.com/estimate-calculation.html</loc></url>
+<url><loc>https://temaherashi.com/proposal-automation.html</loc></url>
+<url><loc>https://temaherashi.com/line-ai-chat.html</loc></url>
+<url><loc>https://temaherashi.com/inquiry-reply.html</loc></url>
+<url><loc>https://temaherashi.com/reservation.html</loc></url>
+<url><loc>https://temaherashi.com/invoice-ocr.html</loc></url>
+<url><loc>https://temaherashi.com/internal-ai.html</loc></url>
+<url><loc>https://temaherashi.com/column-ai-vs-automation.html</loc></url>
+<url><loc>https://temaherashi.com/column-ai-first.html</loc></url>
+<url><loc>https://temaherashi.com/column-which-tasks-first.html</loc></url>
+<url><loc>https://temaherashi.com/column-human-check.html</loc></url>
+<url><loc>https://temaherashi.com/column-sns-ai.html</loc></url>
+<url><loc>https://temaherashi.com/column-estimate-ai.html</loc></url>
+<url><loc>https://temaherashi.com/column-estimate-check.html</loc></url>
+<url><loc>https://temaherashi.com/column-inquiry-ai.html</loc></url>
+<url><loc>https://temaherashi.com/column-chatbot-fail.html</loc></url>
+<url><loc>https://temaherashi.com/column-email-organize.html</loc></url>
+<url><loc>https://temaherashi.com/column-reservation.html</loc></url>
+<url><loc>https://temaherashi.com/column-line-reservation.html</loc></url>
+<url><loc>https://temaherashi.com/column-invoice.html</loc></url>
+<url><loc>https://temaherashi.com/column-transcription.html</loc></url>
+<url><loc>https://temaherashi.com/column-handover.html</loc></url>
 </urlset>

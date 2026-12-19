@@ -1,101 +1,87 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>見積書の作成ミスを減らす｜価格表と入力ルールで防ぐ｜てまへらし</title>
-<meta content="見積書の金額ミスや条件の書き漏れは、信頼低下や利益の圧迫につながります。入力ルール、検算の仕組み、テンプレート化など、小さな会社でも取り入れやすいミス防止策を解説します。現場の負担を増やしすぎない進め方を、判断基準とあわせて分かりやすく紹介します。" name="description">
+<title>見積書の作成ミスを減らす｜価格表と入力ルールで、仕組みで防ぐ方法｜てまへらし</title>
+<meta content="見積書の金額違い・数量違い・宛名間違いを、価格表の一本化と入力ルール、確認の手順で減らす方法を説明します。AIを使う場合の確認の入れ方も紹介。" name="description">
 <link href="https://temaherashi.com/column-estimate-check.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/column-estimate-check.html" property="og:url">
-<meta content="見積書の作成ミスを減らす｜価格表と入力ルールで防ぐ｜てまへらし" property="og:title">
-<meta content="見積書の金額ミスや条件の書き漏れは、信頼低下や利益の圧迫につながります。入力ルール、検算の仕組み、テンプレート化など、小さな会社でも取り入れやすいミス防止策を解説します。現場の負担を増やしすぎない進め方を、判断基準とあわせて分かりやすく紹介します。" property="og:description">
+<meta content="見積書の作成ミスを減らす｜価格表と入力ルールで、仕組みで防ぐ方法｜てまへらし" property="og:title">
+<meta content="見積書の金額違い・数量違い・宛名間違いを、価格表の一本化と入力ルール、確認の手順で減らす方法を説明します。AIを使う場合の確認の入れ方も紹介。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "見積書の作成ミスを減らす｜価格表と入力ルールで防ぐ", "description": "見積書の金額ミスや条件の書き漏れは、信頼低下や利益の圧迫につながります。入力ルール、検算の仕組み、テンプレート化など、小さな会社でも取り入れやすいミス防止策を解説します。現場の負担を増やしすぎない進め方を、判断基準とあわせて分かりやすく紹介します。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "見積書の作成ミスを減らす｜価格表と入力ルールで、ミスを仕組みで防ぐ", "description": "見積書の金額違い・数量違い・宛名間違いを、価格表の一本化と入力ルール、確認の手順で減らす方法を説明します。AIを使う場合の確認の入れ方も紹介。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-estimate-check.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "表計算シートのままでもミスは減らせますか？", "acceptedAnswer": {"@type": "Answer", "text": "減らせます。品目選択で単価を自動入力する、計算セルを保護する、必須項目をチェックするなど、表計算シートの機能だけでも多くのミスを防げます。まずは今の形式を活かした改善から始めるのがおすすめです。"}}, {"@type": "Question", "name": "確認作業が増えて、発行が遅くなりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "確認の観点を絞り、金額の大きい案件だけ第三者確認を必須にするなど、基準を決めれば遅れは抑えられます。入力や計算の自動化で浮いた時間を、条件の確認に回す考え方が現実的です。"}}, {"@type": "Question", "name": "見積システムの導入はどのくらいの費用が目安ですか？", "acceptedAnswer": {"@type": "Answer", "text": "内容によりますが、てまへらしでは開発・導入は通常は税込4万円〜が目安です。既存の表計算シートの整備だけなら、より小規模に始められる場合もあります。相談・提案は無料ですので、現状を伺ってご提案します。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "価格表がExcelのままでも、仕組みにできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。Excelやスプレッドシートの価格表を整理し、見積書がそこから金額を引く形にします。新しいシステムは必須ではありません。"}}, {"@type": "Question", "name": "ミスをゼロにできますか？", "acceptedAnswer": {"@type": "Answer", "text": "ミスをゼロにすることは、お約束できません。ミスが起きにくい仕組みと、確認の手順を整えることで、減らしていくことを目指します。"}}, {"@type": "Question", "name": "見積書の書式を変えたくありません。", "acceptedAnswer": {"@type": "Answer", "text": "いまの書式を活かすことが多いです。書式はそのままで、価格表との連携や、チェックの仕組みを足す形もご提案できます。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "見積書の作成ミスを減らす", "item": "https://temaherashi.com/column-estimate-check.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス<span class="w">一覧</span></a><a href="/column.html" aria-current="page">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>見積書の作成ミスを減らす</p>
-<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">書類と集計</span></p>
-<h1>見積書の作成ミスを減らす<span class="sub">価格表と入力ルールで防ぐ</span></h1></div>
-<div class="lead">
-<p>見積書のミスは、単なる事務の間違いでは済みません。金額が安すぎれば利益を失い、高すぎれば受注の機会を逃し、条件の書き漏れは後のトラブルの元になります。ミスを減らす鍵は、人の注意力に頼るのではなく、入力のルールと検算の仕組みを整えることです。</p>
-<p>本記事では、表計算シートや見積作成の仕組みを使って、無理なくミスを減らす方法を紹介します。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">見積ミスの主なパターンを知る</a></li><li><a href="#s2">価格表と見積テンプレートを一元化する</a></li><li><a href="#s3">入力ルールを決め、選択式にする</a></li><li><a href="#s4">検算と第三者確認の流れを作る</a></li><li><a href="#s5">発行後の履歴を残し、再利用できるようにする</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">見積ミスの主なパターンを知る</h2>
-<p>よくあるミスには、数量や単価の入力間違い、税込・税抜の取り違え、古い価格表の使用、値引き条件の反映漏れ、有効期限や支払条件の書き漏れがあります。特に、過去の見積書をコピーして使い回す方法は、顧客名や条件が前の案件のまま残る失敗を招きやすいものです。</p>
-<p>まずは直近で起きたミスや、ヒヤリとした事例を集めて分類しましょう。原因が「確認不足」なのか「情報が古い」のか「計算式が壊れている」のかで、対策は変わります。漠然と注意を呼びかけるより、パターンごとに仕組みで防ぐ方が効果的です。</p>
-<h2 id="s2">価格表と見積テンプレートを一元化する</h2>
-<p>単価の根拠となる価格表は、会社として決めた一か所で管理し、更新日と版を明記しましょう。見積テンプレートでは、品目を選ぶと単価が自動で入る形にすると、手入力の範囲が数量や条件などに絞られ、ミスが減ります。自由入力欄は必要最小限にし、税率や計算式が入ったセルは保護しておくと、うっかり上書きする事故を防げます。</p>
-<p class="miss">失敗例として、担当者ごとに自分のテンプレートを持っていると、価格改定が反映されず、同じ商品で異なる単価が提示されることがあります。</p>
-<p>テンプレートの管理者を決めることも大切です。</p>
-<figure class="chart"><figcaption>見積作成にかかる時間（1件あたり）<span>想定例</span></figcaption>
-<ul>
-<li class="base"><span>手作業中心の作成</span><span class="bar"><i style="width:100.0%"></i></span><b>45分</b></li>
-<li><span>テンプレート活用時</span><span class="bar"><i style="width:55.6%"></i></span><b>25分</b></li>
-<li><span>価格表連携・自動計算時</span><span class="bar"><i style="width:33.3%"></i></span><b>15分</b></li>
-<li><span>確認・検算</span><span class="bar"><i style="width:22.2%"></i></span><b>10分</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。</p></figure>
-<h2 id="s3">入力ルールを決め、選択式にする</h2>
-<p>入力ミスを減らすには、自由入力を減らして選択式にすることが有効です。品目、単位、税区分、支払条件などは一覧から選ぶ形にし、数値の入力欄には桁数や範囲のチェックを入れます。</p>
-<p>例えば数量が通常の範囲を大きく超えた場合に警告が出る仕組みがあると、桁の打ち間違いに気づけます。また、必須項目が空欄のままでは発行できないようにすると、条件の書き漏れを防げます。ルールは増やしすぎると使いにくくなるため、実際に起きたミスに対応するものから優先して入れていきましょう。</p>
-<h2 id="s4">検算と第三者確認の流れを作る</h2>
-<p>計算は自動化しても、条件の妥当性は人の確認が必要です。金額の大きい案件や値引き率の高い案件では、作成者とは別の人が確認するルールを決めましょう。確認の観点は、顧客名と宛名、品目と数量、単価の根拠、値引きの承認、有効期限、支払条件、納期の7点程度に絞ると続けやすくなります。</p>
-<p>目安として、一定金額以上は上長の承認を必須にするなど、基準を数値で決めておくと判断がぶれません。確認を形骸化させないため、チェックした項目に印を付ける簡単な仕組みも有効です。</p>
-<div class="tbl"><table class="cmp"><thead><tr><th>ミスの種類</th><th>主な原因</th><th>防止策の例</th></tr></thead>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">見積・提案</span></p>
+<h1>見積書の作成ミスを減らす<span class="sub">価格表と入力ルールで、ミスを仕組みで防ぐ</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>見積書のミスは、気をつけているつもりでも起こります。金額の桁違い、古い単価、数量の転記ミス、宛名や日付の間違い。原因の多くは、人の注意不足ではなく、仕組みの問題です。</p><p>このコラムでは、見積書の作成ミスを減らすために、価格表と入力のルール、確認の手順をどう整えるかを説明します。AIを使う場合の確認の入れ方にも触れます。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">見積のミスは、どこで起きるか</a></li><li><a href="#s2">価格表を、一本化する</a></li><li><a href="#s3">確認の手順を、決める</a></li><li><a href="#s4">AIを使う場合の確認</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">見積のミスは、どこで起きるか</h2>
+<p>ミスの起きやすい場所は、ある程度決まっています。自分の仕事に当てはめて、どこで起きているかを、まず確認します。</p>
+<div class="tbl"><table class="cmp"><thead><tr><th>ミスの種類</th><th>よくある原因</th><th>防ぎ方</th></tr></thead>
 <tbody>
-<tr><td data-label="ミスの種類">単価・数量の入力間違い</td><td data-label="主な原因">手入力が多い</td><td data-label="防止策の例">品目選択式・異常値警告</td></tr>
-<tr><td data-label="ミスの種類">古い価格の使用</td><td data-label="主な原因">価格表が分散</td><td data-label="防止策の例">価格表の一元化と版管理</td></tr>
-<tr><td data-label="ミスの種類">条件の書き漏れ</td><td data-label="主な原因">必須項目がない</td><td data-label="防止策の例">空欄では発行できない仕組み</td></tr>
-<tr><td data-label="ミスの種類">計算式の破損</td><td data-label="主な原因">セルの上書き</td><td data-label="防止策の例">計算セルの保護と検算</td></tr>
+<tr><td data-label="ミスの種類">金額の違い</td><td data-label="よくある原因">古い単価、担当者ごとに別の価格表</td><td data-label="防ぎ方">価格表を一か所にまとめ、更新日を明記する</td></tr>
+<tr><td data-label="ミスの種類">数量・単位の違い</td><td data-label="よくある原因">メールの文面からの手入力・転記</td><td data-label="防ぎ方">入力欄を選択式にする、読み取りは元の文面と並べて確認</td></tr>
+<tr><td data-label="ミスの種類">計算の違い</td><td data-label="よくある原因">手計算、電卓、セルの数式の崩れ</td><td data-label="防ぎ方">計算は数式で行い、手で上書きしない</td></tr>
+<tr><td data-label="ミスの種類">宛名・日付の違い</td><td data-label="よくある原因">前回の見積書の使い回し</td><td data-label="防ぎ方">書式にひな形を作り、毎回新しい書式から始める</td></tr>
+<tr><td data-label="ミスの種類">条件の書き漏れ</td><td data-label="よくある原因">有効期限、納期、支払条件の入れ忘れ</td><td data-label="防ぎ方">必須項目のチェックリストを作る</td></tr>
 </tbody></table>
 </div>
-<h2 id="s5">発行後の履歴を残し、再利用できるようにする</h2>
-<p>発行した見積書は、案件ごとに履歴として残し、後から検索できるようにしましょう。見積番号、発行日、顧客名、金額、成否を一覧にしておくと、似た案件の見積作成が速くなるだけでなく、失注の理由を振り返る材料にもなります。改訂版を出す場合は、版番号を付けて旧版と区別し、顧客へ送った最終版がどれか分かるようにします。</p>
-<p>メールに添付したファイルだけが頼りだと、担当者の不在時に経緯が追えません。保管場所と命名ルールを決め、誰でも探せる状態にしておくことが、ミス防止と引き継ぎの両方に役立ちます。</p>
+<h2 id="s2">価格表を、一本化する</h2>
+<p>最も効果が大きいのは、価格表の一本化です。担当者ごとに手元の表があると、更新のたびにずれていきます。</p>
+<ul class="bul"><li>価格表は、1つのファイルに集める（スプレッドシートなど）。</li><li>更新日と更新した人を、表の先頭に書く。</li><li>価格を変えるときは、そのファイルだけを直す。</li><li>見積書は、価格表から引いて入力する（VLOOKUPなどの関数や、台帳との連携）。</li></ul>
+<h2 id="s3">確認の手順を、決める</h2>
+<p>どれだけ仕組みを整えても、最後の確認は必要です。確認する人と、確認する項目を決めておくと、見落としが減ります。</p>
+<ol class="num"><li>金額：合計と、明細の合計が合っているか。</li><li>数量・単位：依頼の内容と合っているか。</li><li>宛名・日付・有効期限：正しいか。</li><li>条件：納期、支払条件、含まれないものが書かれているか。</li></ol>
+<p>確認は、作った本人とは別の人が行えると、思い込みによる見落としを防げます。1人で行う場合は、時間をおいてから見直します。</p>
+<h2 id="s4">AIを使う場合の確認</h2>
+<p>依頼のメールから条件を読み取る、見積書の下書きを作る、といった作業にAIを使う場合も、確認の考え方は同じです。AIは、数字を読み間違えたり、記載のない条件を補ってしまったりすることがあります。</p>
+<ul class="bul"><li>読み取った内容を、元のメール文面と並べて確認できるようにする。</li><li>金額は、AIに計算させず、価格表と計算式で出す。</li><li>資料から確認できない項目は、推測せず「要確認」と示す。</li><li>最初のうちは、すべての見積を人が確認する。</li></ul>
 <section class="help">
-<h2 id="s6">てまへらしがお手伝いできること</h2>
-<p>てまへらしでは、現在の見積書の作り方を伺い、価格表の一元化、テンプレートの整備、入力チェックや検算の仕組みづくりをお手伝いします。今お使いの表計算シートを活かす形でも、見積作成の小さなシステムを作る形でも対応できます。相談・提案は無料です。開発・導入は税込4万円〜でお引き受けしています。</p>
-<p>全国オンラインで対応していますので、ミスの事例や今の見積書の形式を共有いただければ、無理のない改善案をご提案します。</p>
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、見積依頼の読み取り、価格表との照合、見積書の下書きまでを、仕組みにするお手伝いをしています。金額と条件の確定は、人が確認する設計です。</p>
+<p>見積の流れの整理だけのご相談も承ります。詳しくは、<a href="/estimate-automation.html">見積書の自動作成</a>をご覧ください。</p>
 </section>
-<h2 id="s7">進め方</h2>
+<h2 id="s6">進め方</h2>
 <ol class="steps">
-<li><b>ミスの事例を集める</b><p>過去のミスやヒヤリ事例を分類し、原因ごとに優先して対策を決めます。</p></li>
-<li><b>価格表を一元化する</b><p>単価の根拠を一か所で管理し、更新日と版を明記して古い情報を使わせません。</p></li>
-<li><b>テンプレートを整える</b><p>品目選択で単価が入る形にし、計算式のセルは保護して上書きを防ぎます。</p></li>
-<li><b>入力チェックを入れる</b><p>選択式入力と必須項目、異常値の警告で、入力段階のミスを減らします。</p></li>
-<li><b>確認と履歴の流れを作る</b><p>金額に応じた第三者確認と、発行履歴の保管ルールを決めて運用します。</p></li>
+<li><b>現状の確認</b><p>見積の流れ、価格表、書式を拝見し、ミスが起きている場所を伺います。</p></li>
+<li><b>設計とご提案</b><p>価格表の整理、入力のルール、確認の手順、自動にする範囲をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>過去の見積で試し、金額や条件のずれを直します。</p></li>
+<li><b>運用開始と見直し</b><p>最初は全件を確認して使い、ミスの傾向を見て整えます。</p></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<h2 id="s7">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">表計算シートのままでもミスは減らせますか？</p><div class="a"><p>減らせます。品目選択で単価を自動入力する、計算セルを保護する、必須項目をチェックするなど、表計算シートの機能だけでも多くのミスを防げます。まずは今の形式を活かした改善から始めるのがおすすめです。</p>
+<div class="qa"><p class="q">価格表がExcelのままでも、仕組みにできますか？</p><div class="a"><p>できます。Excelやスプレッドシートの価格表を整理し、見積書がそこから金額を引く形にします。新しいシステムは必須ではありません。</p>
 </div></div>
-<div class="qa"><p class="q">確認作業が増えて、発行が遅くなりませんか？</p><div class="a"><p>確認の観点を絞り、金額の大きい案件だけ第三者確認を必須にするなど、基準を決めれば遅れは抑えられます。入力や計算の自動化で浮いた時間を、条件の確認に回す考え方が現実的です。</p>
+<div class="qa"><p class="q">ミスをゼロにできますか？</p><div class="a"><p>ミスをゼロにすることは、お約束できません。ミスが起きにくい仕組みと、確認の手順を整えることで、減らしていくことを目指します。</p>
 </div></div>
-<div class="qa"><p class="q">見積システムの導入はどのくらいの費用が目安ですか？</p><div class="a"><p>内容によりますが、てまへらしでは開発・導入は通常は税込4万円〜が目安です。既存の表計算シートの整備だけなら、より小規模に始められる場合もあります。相談・提案は無料ですので、現状を伺ってご提案します。</p>
+<div class="qa"><p class="q">見積書の書式を変えたくありません。</p><div class="a"><p>いまの書式を活かすことが多いです。書式はそのままで、価格表との連携や、チェックの仕組みを足す形もご提案できます。</p>
 </div></div>
 </div>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/excel.html"><small>サービス</small>Excel業務の改善</a></li>
-<li><a href="/automation.html"><small>サービス</small>自動化・システム連携</a></li>
-<li><a href="/column-monthly-closing.html"><small>コラム</small>月末の集計を軽くする</a></li>
-<li><a href="/column-transcription.html"><small>コラム</small>受注転記の自動化</a></li>
-</ul>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<ul class="rel"><li><a href="/estimate-automation.html"><small>サービス</small>見積書の自動作成</a></li><li><a href="/estimate-calculation.html"><small>サービス</small>条件が多い見積の自動計算</a></li><li><a href="/proposal-automation.html"><small>サービス</small>提案書と返事待ちの管理</a></li><li><a href="/column-estimate-ai.html"><small>コラム</small>見積書をAIで作る、どこまで任せるか</a></li><li><a href="/column-human-check.html"><small>コラム</small>自動で行う範囲と人が確認する範囲</a></li><li><a href="/column-which-tasks-first.html"><small>コラム</small>自動化する仕事の選び方</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -103,5 +89,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>

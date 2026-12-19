@@ -1,102 +1,79 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AIチャットボット導入の失敗パターン｜入れても使われない理由と対策｜てまへらし</title>
-<meta content="AIチャットボットを導入したのに質問に答えられず、結局電話やメールが減らなかった。そんな失敗は準備不足が原因のことが多いです。よくある失敗パターンと、導入前に整えるべきFAQや運用体制を具体的に解説します。導入前に確認すべきポイントを順番に整理しました。" name="description">
+<title>AIチャットボット導入の失敗パターン｜情報の古さ・範囲の広げすぎなど、防ぎ方｜てまへらし</title>
+<meta content="AIチャットボット・LINE自動応答の導入でよくある失敗（情報が古い、範囲を広げすぎる、引き継ぎがない）と、それぞれの防ぎ方を整理します。" name="description">
 <link href="https://temaherashi.com/column-chatbot-fail.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/column-chatbot-fail.html" property="og:url">
-<meta content="AIチャットボット導入の失敗パターン｜入れても使われない理由と対策｜てまへらし" property="og:title">
-<meta content="AIチャットボットを導入したのに質問に答えられず、結局電話やメールが減らなかった。そんな失敗は準備不足が原因のことが多いです。よくある失敗パターンと、導入前に整えるべきFAQや運用体制を具体的に解説します。導入前に確認すべきポイントを順番に整理しました。" property="og:description">
+<meta content="AIチャットボット導入の失敗パターン｜情報の古さ・範囲の広げすぎなど、防ぎ方｜てまへらし" property="og:title">
+<meta content="AIチャットボット・LINE自動応答の導入でよくある失敗（情報が古い、範囲を広げすぎる、引き継ぎがない）と、それぞれの防ぎ方を整理します。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "AIチャットボット導入の失敗パターン｜入れても使われない理由と対策", "description": "AIチャットボットを導入したのに質問に答えられず、結局電話やメールが減らなかった。そんな失敗は準備不足が原因のことが多いです。よくある失敗パターンと、導入前に整えるべきFAQや運用体制を具体的に解説します。導入前に確認すべきポイントを順番に整理しました。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "AIチャットボット導入の失敗パターン｜つまずきやすい点と、防ぎ方", "description": "AIチャットボット・LINE自動応答の導入でよくある失敗（情報が古い、範囲を広げすぎる、引き継ぎがない）と、それぞれの防ぎ方を整理します。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-chatbot-fail.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "問い合わせが月数十件でも導入する価値はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "定型質問の割合によります。件数が少なくても夜間の確認需要が多い業種では有効な場合がありますが、まずはFAQページの整備で足りるかどうかを確認するのがおすすめです。"}}, {"@type": "Question", "name": "AIが間違った回答をしたらどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "誤答のリスクはゼロにはできません。対応範囲を定型質問に絞り、根拠となる情報を整え、答えられない場合は人へ案内する設計にすることで、影響を小さくできます。"}}, {"@type": "Question", "name": "導入後、どれくらいで効果が分かりますか？", "acceptedAnswer": {"@type": "Answer", "text": "最初の2〜3か月は未回答への対応など改善期間と考えるのが現実的です。問い合わせ件数や解決割合を記録しておくと、継続や範囲拡大の判断がしやすくなります。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "すでに導入済みのチャットボットを、見直したいです。", "acceptedAnswer": {"@type": "Answer", "text": "はい。いまの回答の記録や資料を拝見し、改善する点をご提案します。作り直しが必要か、設定の見直しで済むかも、あわせてお伝えします。"}}, {"@type": "Question", "name": "導入しても、お客様に使ってもらえるか不安です。", "acceptedAnswer": {"@type": "Answer", "text": "使われるかどうかは、入り口の分かりやすさと、答えの質で決まります。まず、よくある質問の上位に絞り、使われ方を見ながら調整することをお勧めします。"}}, {"@type": "Question", "name": "費用は、どのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "規模M〜L（税込8万円〜）が目安です。連携するツールや、窓口の数で変わります。詳しくは料金と進め方をご覧ください。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "AIチャットボット導入の失敗パターン", "item": "https://temaherashi.com/column-chatbot-fail.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス<span class="w">一覧</span></a><a href="/column.html" aria-current="page">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>AIチャットボット導入の失敗パターン</p>
-<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">問い合わせ・予約の対応</span></p>
-<h1>AIチャットボット導入の失敗パターン<span class="sub">入れても使われない理由と対策</span></h1></div>
-<div class="lead">
-<p>問い合わせ対応を減らす手段としてAIチャットボットが注目されていますが、導入しただけで自動的に楽になるわけではありません。答えの元になる情報が整っていなかったり、対応範囲を広げすぎたりすると、利用者が離れてしまいます。</p>
-<p>この記事では、個人事業主・中小企業で起きやすい失敗パターンと、導入前に確認すべき準備、向いている問い合わせの見極め方を紹介します。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">失敗1：答えの元になる情報が整っていない</a></li><li><a href="#s2">失敗2：対応範囲を広げすぎて精度が落ちる</a></li><li><a href="#s3">失敗3：利用者に存在と使い方が伝わっていない</a></li><li><a href="#s4">失敗4：導入後の改善を誰も担当していない</a></li><li><a href="#s5">向いている問い合わせと、向いていない問い合わせ</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">失敗1：答えの元になる情報が整っていない</h2>
-<p>チャットボットは、登録されたFAQやWebサイトの情報をもとに回答します。料金、営業時間、対応範囲、キャンセル条件などの基本情報が古いまま、あるいはページごとに食い違っていると、誤った案内をしてしまいます。導入前に、よくある質問と正式な回答を一覧化し、情報の正を1か所に決めることが欠かせません。</p>
-<p>目安として、問い合わせの上位10〜20件を書き出し、回答が確定しているかを確認してください。</p>
-<p class="miss">失敗例として、サイトの更新に合わせてボット側を直さず、旧料金を案内し続けてクレームにつながるケースがあります。</p>
-<p>情報更新の担当と手順も合わせて決めましょう。回答の根拠になるページや資料へのリンクを添えると、利用者が自分で確認できるため安心感も高まります。</p>
-<h2 id="s2">失敗2：対応範囲を広げすぎて精度が落ちる</h2>
-<p>「何でも答えられる」状態を目指すと、個別事情の判断が必要な質問にも無理に答えようとして、的外れな回答が増えます。まずは営業時間、アクセス、料金の目安、申し込み方法など、定型で答えられる質問に範囲を絞るほうが満足度は安定します。答えられない場合は、無理に回答せず、問い合わせフォームや電話へ案内する設計にしてください。</p>
-<p>判断基準は、その質問に誰が答えても同じ回答になるかどうかです。見積もりやトラブル対応のように状況で答えが変わるものは、人の対応に残すほうが結果的に手間もトラブルも少なくなります。範囲を絞ることは機能を落とすことではなく、得意な質問で確実に役立つための設計判断といえます。</p>
-<figure class="chart"><figcaption>問い合わせの内訳<span>想定例</span></figcaption>
-<ul>
-<li><span>営業時間・料金など定型質問</span><span class="bar"><i style="width:100.0%"></i></span><b>45%</b></li>
-<li><span>申し込み・手順の確認</span><span class="bar"><i style="width:44.4%"></i></span><b>20%</b></li>
-<li><span>個別の見積もり・相談</span><span class="bar"><i style="width:55.6%"></i></span><b>25%</b></li>
-<li><span>トラブル・その他</span><span class="bar"><i style="width:22.2%"></i></span><b>10%</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。</p></figure>
-<h2 id="s3">失敗3：利用者に存在と使い方が伝わっていない</h2>
-<p>サイトの隅に小さく置いただけでは、利用者は気づかず、いつもの電話やメールで問い合わせます。問い合わせページやよくある質問の近くに案内を置き、「営業時間や料金の確認はこちら」といった具体的な使い道を示すことが大切です。一方で、画面を覆うような表示は閲覧の邪魔になり、離脱の原因になります。</p>
-<p class="miss">失敗例として、開くたびに自動で話しかける設定にして、うるさいと感じられて閉じられてしまうケースがあります。</p>
-<p>表示のタイミングや頻度は、実際の利用状況を見ながら調整し、押し付けにならない形を目指しましょう。実際に利用者がどのような言葉で質問するかは、問い合わせ履歴や検索キーワードからも読み取ることができます。</p>
-<h2 id="s4">失敗4：導入後の改善を誰も担当していない</h2>
-<p>チャットボットは、答えられなかった質問を集めて回答を追加していくことで少しずつ使えるようになります。導入直後は想定外の聞き方が多く、放置すると「使えない」という印象のまま定着しません。月に一度でも、未回答の質問や誤答を確認し、FAQを追加・修正する担当と時間を決めてください。</p>
-<p>あわせて、問い合わせ件数の変化や、ボット経由で解決した割合など、効果を測る指標も最初に決めておくと判断しやすくなります。目安として、最初の2〜3か月は改善前提で運用し、そのうえで継続や範囲拡大を判断する進め方が現実的です。改善の記録を残しておくと、どの質問が増えているか、案内内容に不足がないかも把握しやすくなります。</p>
-<div class="tbl"><table class="cmp"><thead><tr><th>失敗パターン</th><th>起きやすい原因</th><th>対策の目安</th></tr></thead>
-<tbody>
-<tr><td data-label="失敗パターン">誤った料金・条件を案内する</td><td data-label="起きやすい原因">元情報が古い、ページ間で食い違う</td><td data-label="対策の目安">情報の正を1か所に決め更新担当を置く</td></tr>
-<tr><td data-label="失敗パターン">的外れな回答が多い</td><td data-label="起きやすい原因">対応範囲が広すぎる</td><td data-label="対策の目安">定型質問に絞り、無理な回答をさせない</td></tr>
-<tr><td data-label="失敗パターン">そもそも使われない</td><td data-label="起きやすい原因">存在と使い道が伝わっていない</td><td data-label="対策の目安">問い合わせ導線の近くに具体例付きで案内</td></tr>
-<tr><td data-label="失敗パターン">精度が上がらない</td><td data-label="起きやすい原因">未回答の確認と改善が放置されている</td><td data-label="対策の目安">月1回、未回答・誤答を見直す時間を確保</td></tr>
-</tbody></table>
-</div>
-<h2 id="s5">向いている問い合わせと、向いていない問い合わせ</h2>
-<p>チャットボットに向いているのは、営業時間、定休日、料金の目安、納期の目安、申し込み手順など、繰り返し聞かれて答えが決まっている質問です。夜間や休日に確認したい利用者にとってもメリットがあります。向いていないのは、個別の見積もり、クレーム、契約条件の交渉など、相手の状況を聞きながら判断する相談です。</p>
-<p>導入を検討する際は、直近の問い合わせを分類し、定型質問が全体のどのくらいを占めるかを確認してください。定型が少ない場合は、FAQページの充実や問い合わせフォームの項目改善のほうが費用対効果が高いこともあります。定型質問が全体の半分程度を占めるようであれば、ボットやFAQ整備による負担軽減が見込める目安になります。</p>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">顧客対応</span></p>
+<h1>AIチャットボット導入の失敗パターン<span class="sub">つまずきやすい点と、防ぎ方</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>AIチャットボットは、よくある質問に24時間答えられる便利な仕組みです。一方で、導入したものの、お客様に使われなくなった、誤った回答でトラブルになった、というケースもあります。</p><p>このコラムでは、失敗しやすいパターンと、それぞれの防ぎ方を整理します。導入を検討するとき、あるいは、いまのチャットボットを見直すときの、チェックの材料にしてください。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">失敗パターン1：登録した情報が、古くなる</a></li><li><a href="#s2">失敗パターン2：答える範囲を、広げすぎる</a></li><li><a href="#s3">失敗パターン3：人への引き継ぎがない</a></li><li><a href="#s4">失敗パターン4：導入後に、誰も見ていない</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">失敗パターン1：登録した情報が、古くなる</h2>
+<p>チャットボットが答える元の資料が古いと、料金や営業時間が違う回答が出てしまいます。導入したときは正しくても、数か月後には、変わっていることがあります。</p>
+<ul class="bul"><li>防ぎ方：資料の更新を担当する人と、見直す時期（月1回など）を決める。</li><li>防ぎ方：料金・営業時間など、変わりやすい情報は、一か所のデータから回答に反映する。</li><li>防ぎ方：回答の画面に、情報の更新日を表示する。</li></ul>
+<h2 id="s2">失敗パターン2：答える範囲を、広げすぎる</h2>
+<p>最初から「何でも答える」チャットボットを目指すと、誤回答が増え、チェックも追いつかなくなります。</p>
+<ul class="bul"><li>防ぎ方：最初は、よくある質問の上位だけに絞る。</li><li>防ぎ方：登録した範囲の外は、答えずに担当者へ引き継ぐ。</li><li>防ぎ方：答えられなかった質問の記録を見て、少しずつ範囲を広げる。</li></ul>
+<h2 id="s3">失敗パターン3：人への引き継ぎがない</h2>
+<p>AIが答えられない質問に、「分かりません」と繰り返すだけだと、お客様は離れてしまいます。判断が必要な相談や、クレームは、人が対応する必要があります。</p>
+<ul class="bul"><li>防ぎ方：答えられない場合は、担当者へつなぐ導線（連絡先やフォーム）を必ず用意する。</li><li>防ぎ方：営業時間外は、返信できる時間をお知らせする。</li><li>防ぎ方：引き継ぐときに、それまでのやりとりも渡す。</li></ul>
+<h2 id="s4">失敗パターン4：導入後に、誰も見ていない</h2>
+<p>チャットボットは、導入して終わりではありません。どんな質問が来て、どう答えたかを、定期的に見直さないと、改善されないまま放置されます。</p>
+<ul class="bul"><li>防ぎ方：やりとりの記録を、月に1回は確認する日を決める。</li><li>防ぎ方：答えられなかった質問を一覧にし、資料に追加する。</li><li>防ぎ方：お客様の反応（引き継ぎの数など）を見て、効果を確認する。</li></ul>
+<aside class="warn"><b>AIであることの表示</b><p>お客様が人間と話していると誤解しないよう、AIの自動応答であることを案内する設計をお勧めします。</p></aside>
 <section class="help">
-<h2 id="s6">てまへらしがお手伝いできること</h2>
-<p>てまへらしでは、AIチャットボットの導入前に、問い合わせの分類とFAQの整備から支援し、ボットが向いているかどうかも含めてご提案しています。相談・提案は無料です。開発・導入は税込4万円〜でお引き受けしています。全国オンラインで対応しています。</p>
-<p>「問い合わせを減らしたいが、何から整えればよいか分からない」という段階でもご相談ください。FAQページの改善やフォームの見直しで足りる場合は、その方法も含めて、費用と手間のバランスを見ながら進め方を一緒に決めます。既存の問い合わせ履歴をもとに、対応範囲やFAQの優先順位を一緒に決めるところから支援します。</p>
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、答えてよい範囲の整理、元になる資料の整え方、担当者への引き継ぎの設計まで含めて、LINE・チャットの自動応答をお手伝いしています。</p>
+<p>詳しくは、<a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a>をご覧ください。いま使っているチャットボットの見直しのご相談も承ります。</p>
 </section>
-<h2 id="s7">進め方</h2>
+<h2 id="s6">進め方</h2>
 <ol class="steps">
-<li><b>問い合わせを分類する</b><p>直近の問い合わせを定型質問と個別相談に分け、ボットで対応できる割合の目安を把握します。</p></li>
-<li><b>FAQと正の情報を整える</b><p>上位の質問への正式な回答を一覧化し、料金や条件など情報の正を1か所に決めて古い情報を直します。</p></li>
-<li><b>対応範囲を絞る</b><p>誰が答えても同じになる質問だけを対象にし、答えられない場合は人への案内に切り替える設計にします。</p></li>
-<li><b>案内の置き方を決める</b><p>問い合わせページ近くに具体的な使い道を示し、閲覧を邪魔しない表示タイミングと頻度に設定します。</p></li>
-<li><b>月次で改善する</b><p>未回答や誤答を確認してFAQを追加・修正し、問い合わせ件数の変化を見て継続や拡大を判断します。</p></li>
+<li><b>現状の確認</b><p>いまのチャットボットの状況と、お客様からの質問を伺います。</p></li>
+<li><b>設計とご提案</b><p>答える範囲、引き継ぎの方法、更新の体制、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>実際の質問で動きを確認します。</p></li>
+<li><b>運用開始と見直し</b><p>記録を見ながら、少しずつ範囲を広げます。</p></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<h2 id="s7">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">問い合わせが月数十件でも導入する価値はありますか？</p><div class="a"><p>定型質問の割合によります。件数が少なくても夜間の確認需要が多い業種では有効な場合がありますが、まずはFAQページの整備で足りるかどうかを確認するのがおすすめです。</p>
+<div class="qa"><p class="q">すでに導入済みのチャットボットを、見直したいです。</p><div class="a"><p>はい。いまの回答の記録や資料を拝見し、改善する点をご提案します。作り直しが必要か、設定の見直しで済むかも、あわせてお伝えします。</p>
 </div></div>
-<div class="qa"><p class="q">AIが間違った回答をしたらどうなりますか？</p><div class="a"><p>誤答のリスクはゼロにはできません。対応範囲を定型質問に絞り、根拠となる情報を整え、答えられない場合は人へ案内する設計にすることで、影響を小さくできます。</p>
+<div class="qa"><p class="q">導入しても、お客様に使ってもらえるか不安です。</p><div class="a"><p>使われるかどうかは、入り口の分かりやすさと、答えの質で決まります。まず、よくある質問の上位に絞り、使われ方を見ながら調整することをお勧めします。</p>
 </div></div>
-<div class="qa"><p class="q">導入後、どれくらいで効果が分かりますか？</p><div class="a"><p>最初の2〜3か月は未回答への対応など改善期間と考えるのが現実的です。問い合わせ件数や解決割合を記録しておくと、継続や範囲拡大の判断がしやすくなります。</p>
+<div class="qa"><p class="q">費用は、どのくらいかかりますか？</p><div class="a"><p>規模M〜L（税込8万円〜）が目安です。連携するツールや、窓口の数で変わります。詳しくは<a href="/price.html">料金と進め方</a>をご覧ください。</p>
 </div></div>
 </div>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/line-ai-chat.html"><small>サービス</small>LINE・AIチャット導入支援</a></li>
-<li><a href="/column-reservation.html"><small>コラム</small>予約管理を整える方法</a></li>
-<li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li>
-</ul>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<ul class="rel"><li><a href="/line-ai-chat.html"><small>サービス</small>LINE・チャットのAI自動応答</a></li><li><a href="/inquiry-reply.html"><small>サービス</small>問い合わせメール・フォームの返信</a></li><li><a href="/reservation.html"><small>サービス</small>予約の受付と管理</a></li><li><a href="/column-inquiry-ai.html"><small>コラム</small>問い合わせ対応にAIを使う始め方</a></li><li><a href="/column-human-check.html"><small>コラム</small>自動で行う範囲と人が確認する範囲</a></li><li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -104,5 +81,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>

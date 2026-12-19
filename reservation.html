@@ -1,108 +1,121 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>予約・顧客管理の仕組みづくり｜予約とお客様の情報を、ひとつの流れに｜てまへらし</title>
-<meta content="予約の受付・確認・変更と顧客情報をまとめる仕組みづくりを支援します。空き枠の表示やLINE通知にも対応します。相談・提案は無料。開発・導入は税込4万円〜（他社相場の半額以下が目安）。" name="description">
+<title>予約の受付・変更・リマインドの自動化｜予約管理の手間を減らす｜てまへらし</title>
+<meta content="予約の受付、変更・キャンセル、前日のリマインド、台帳への記録を自動化します。電話・LINE・フォームがばらばらでも、ひとつにまとめて管理。相談・提案は無料です。" name="description">
 <link href="https://temaherashi.com/reservation.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/reservation.html" property="og:url">
-<meta content="予約・顧客管理の仕組みづくり｜予約とお客様の情報を、ひとつの流れに｜てまへらし" property="og:title">
-<meta content="予約の受付・確認・変更と顧客情報をまとめる仕組みづくりを支援します。空き枠の表示やLINE通知にも対応します。相談・提案は無料。開発・導入は税込4万円〜（他社相場の半額以下が目安）。" property="og:description">
+<meta content="予約の受付・変更・リマインドの自動化｜予約管理の手間を減らす｜てまへらし" property="og:title">
+<meta content="予約の受付、変更・キャンセル、前日のリマインド、台帳への記録を自動化します。電話・LINE・フォームがばらばらでも、ひとつにまとめて管理。相談・提案は無料です。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Service", "name": "予約・顧客管理の仕組みづくり", "description": "予約の受付・確認・変更と顧客情報をまとめる仕組みづくりを支援します。空き枠の表示やLINE通知にも対応します。相談・提案は無料。開発・導入は税込4万円〜（他社相場の半額以下が目安）。", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "areaServed": "JP"}
+{"@context": "https://schema.org", "@type": "Service", "name": "予約の受付と管理", "description": "予約の受付、変更・キャンセル、前日のリマインド、台帳への記録を自動化します。電話・LINE・フォームがばらばらでも、ひとつにまとめて管理。相談・提案は無料です。", "serviceType": "AI自動化支援", "areaServed": "JP", "provider": {"@type": "ProfessionalService", "name": "てまへらし", "url": "https://temaherashi.com/"}, "url": "https://temaherashi.com/reservation.html"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "電話予約と併用できますか？", "acceptedAnswer": {"@type": "Answer", "text": "可能です。電話で受けた予約をカレンダーに反映する運用ルールを決めれば、ダブルブッキングを防げます。導入初期は併用し、お客様の利用状況を見ながらオンライン予約の割合を増やす進め方が現実的です。慣れてきた段階で、オンライン予約の比率を少しずつ高められます。"}}, {"@type": "Question", "name": "高齢のお客様が多くても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "入力項目を絞り、文字を大きくすることで使いやすくできます。ただし全員にオンライン予約を強制する必要はなく、電話の受け付けを残しながら、使える層から移行する形をおすすめしています。案内文や入力画面の工夫で、家族の代理予約もしやすくできます。"}}, {"@type": "Question", "name": "キャンセル料の徴収にも対応できますか？", "acceptedAnswer": {"@type": "Answer", "text": "事前決済やカード登録に対応した予約サービスを選ぶことで可能です。ただし導入のハードルも上がるため、無断キャンセルの頻度と客層を見て、必要かどうかを一緒に判断します。まずはリマインドなど負担の少ない対策から始める選択もあります。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "予約サイトや、予約システムは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "必ずしも必要ではありません。LINEやフォームの予約を台帳にまとめる方法もあります。予約の数が多い、決済や在庫が絡む場合は、予約システムを使うことをお勧めするため、最初のご相談で状況を伺います。"}}, {"@type": "Question", "name": "ダブルブッキングは、完全に防げますか？", "acceptedAnswer": {"@type": "Answer", "text": "台帳の空きと照らして重複を防ぎますが、電話など、仕組みを通らない予約があると、ずれが生じる可能性があります。電話の予約も台帳に入力する運用を前提にします。"}}, {"@type": "Question", "name": "リマインドは、どんな手段で送りますか？", "acceptedAnswer": {"@type": "Answer", "text": "LINE、メール、SMSなどから、お客様が受け取りやすい手段を選びます。LINEやSMSは、サービスごとの料金がかかる場合があります。"}}, {"@type": "Question", "name": "決済も自動でできますか？", "acceptedAnswer": {"@type": "Answer", "text": "決済は、決済サービス（Stripeなど）を使う形になり、費用や手続きが別に必要です。予約の台帳との連携も含めて、規模L〜XLでご相談ください。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "サービス一覧", "item": "https://temaherashi.com/service.html"}, {"@type": "ListItem", "position": 3, "name": "予約の受付と管理", "item": "https://temaherashi.com/reservation.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html" aria-current="page">サービス<span class="w">一覧</span></a><a href="/column.html">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html" aria-current="page">サービス</a><a href="/price.html">料金</a><a href="/column.html">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
-<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/service.html">サービス一覧</a><span>›</span>予約・顧客管理</p>
-<div class="ph"><p class="tags"><span class="tag">サービス</span><span class="cat">業務アプリ・AIアシスタント</span></p>
-<h1>予約・顧客管理の仕組みづくり<span class="sub">予約とお客様の情報を、ひとつの流れに</span></h1></div>
-<div class="lead">
-<p>「電話予約の対応で作業が中断する」「予約の書き写しでミスが起きる」「お客様の情報が予約表と別々になっている」。こうした手間は、予約の受付と顧客情報の管理をまとめることで減らせます。てまへらしでは、受付フォーム、管理画面、確認の通知を、今の受付の流れに合わせて整えます。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">業種に合った予約の受け方を選ぶ</a></li><li><a href="#s2">空き状況の見せ方と入力項目</a></li><li><a href="#s3">ダブルブッキングを防ぐ</a></li><li><a href="#s4">リマインドで無断キャンセルを減らす</a></li><li><a href="#s5">顧客情報をまとめて管理する</a></li><li><a href="#s6">費用の目安</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">業種に合った予約の受け方を選ぶ</h2>
-<p>美容室のように担当者とメニューで時間が変わる業種、飲食店のように席数で管理する業種、相談業のように面談枠を提示する業種では、必要な仕組みが異なります。既存の予約サービスを使うか、受付フォームを用意するか、LINEと連携するかは、予約の件数と管理方法で判断します。</p>
-<p>今の電話や台帳の流れを伺い、無理に全面移行せず、オンライン予約と既存の受け付けが共存できる形から始めることも可能です。業種ごとの事情を踏まえることで、現場で使われない仕組みになるのを防ぎます。無料相談では、現在の一日の予約件数や受付方法を伺います。</p>
-<h2 id="s2">空き状況の見せ方と入力項目</h2>
-<p>お客様が迷う最大の要因は、空いている時間が分からないことです。カレンダー形式で空き枠を表示し、日時、メニュー、名前、連絡先など必要最小限の項目で申し込めるようにします。項目を増やすほど離脱しやすくなるため、事前に知りたい情報は備考欄や確認メールで補う設計にします。</p>
-<p>スマホからの操作を前提に、ボタンや文字の大きさを確認し、予約完了までの画面数もできるだけ少なくします。予約完了までの手数が少ないほど、営業時間外の取りこぼしも減らせます。入力画面の分かりやすさは、実際に触って確認しながら整えます。</p>
-<figure class="chart"><figcaption>予約1件あたりの対応時間<span>想定例</span></figcaption>
-<ul>
-<li class="base"><span>電話受付・書き写し</span><span class="bar"><i style="width:100.0%"></i></span><b>8分/件</b></li>
-<li><span>フォーム受付・手動確認</span><span class="bar"><i style="width:50.0%"></i></span><b>4分/件</b></li>
-<li><span>空き枠表示・自動通知</span><span class="bar"><i style="width:25.0%"></i></span><b>2分/件</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。受付から確定連絡までの目安です。業種や確認内容によって前後します。</p></figure>
-<h2 id="s3">ダブルブッキングを防ぐ</h2>
-<p>電話予約とオンライン予約が並行すると、同じ枠に重なって入る危険があります。カレンダー連携で空き枠を自動で閉じる、受付は仮予約として店舗確認後に確定するなど、業種と件数に合った方法を選びます。定休日や臨時休業、準備時間の設定も最初に整えます。</p>
-<p>導入直後は予約状況をこまめに確認し、想定と違う動きがないかを一緒にチェックすることで、トラブルを早い段階で防げます。導入初期は、予約が入るたびに通知で確認できる設定にしておくと安心です。スタッフ全員が同じルールで運用できるよう、手順も共有します。</p>
-<h2 id="s4">リマインドで無断キャンセルを減らす</h2>
-<p>予約直後の確認メールに加え、前日などにリマインドを送ることで、うっかり忘れによる無断キャンセルを減らせます。メールかLINEかは客層に合わせて選び、変更やキャンセルの方法も分かりやすく案内します。キャンセルポリシーは予約画面と確認メールの両方に明記し、トラブルの予防につなげます。</p>
-<p>ただし、通知を送りすぎると煩わしく感じられるため、回数と文面は控えめに設計します。文面には店舗名や連絡先を明記し、安心して来店できる内容にします。リマインドのタイミングは、業種や客層に合わせて調整します。</p>
-<h2 id="s5">顧客情報をまとめて管理する</h2>
-<p>予約日時、顧客情報、対応履歴を一か所で確認できるようにすると、予約のたびに台帳を探したり、書き写したりする手間が減ります。予約の受付や変更に合わせた通知も組み合わせられます。</p>
-<p>名前や連絡先は個人情報です。どこに保管し、誰が見られるか、不要になった情報をどう扱うかを先に決めます。今の顧客台帳がある場合は、移し方と二重管理を避けるルールも含めて設計します。</p>
-<h2 id="s6">費用の目安</h2>
-<div class="tbl"><table class="cmp"><thead><tr><th>導入タイプ</th><th>内容</th><th>費用の目安（税込）</th><th>向いているケース</th></tr></thead>
-<tbody>
-<tr><td data-label="導入タイプ">フォーム型</td><td data-label="内容">希望日時を受け付けて、お店が確定</td><td data-label="費用の目安（税込）">4万円〜</td><td data-label="向いているケース">件数が少ない・まず始めたい</td></tr>
-<tr><td data-label="導入タイプ">空き枠表示型</td><td data-label="内容">カレンダーから予約がそのまま確定</td><td data-label="費用の目安（税込）">8万円〜</td><td data-label="向いているケース">枠の管理を自動にしたい</td></tr>
-<tr><td data-label="導入タイプ">顧客管理連携型</td><td data-label="内容">顧客情報・対応履歴・LINE通知と連携</td><td data-label="費用の目安（税込）">16万円〜</td><td data-label="向いているケース">予約とお客様の情報をまとめたい</td></tr>
-</tbody></table>
-<p class="tnote">表の金額は通常料金（税込）の目安です。開発・導入は通常料金（税込4万円〜）でお引き受けしています。ツール利用料は別途お客様のご負担です。</p>
-</div>
-<p>相談・提案は無料です。導入支援は税込4万円〜でお引き受けしています。既存の予約サービスの初期設定だけか、担当者ごとの枠の管理や顧客管理、LINE通知まで行うかで費用は変わります。予約サービス側の月額費用が別途かかる場合もあります。</p>
-<p>まずはシンプルな形で始めて予約の流れを安定させ、件数が増えてから機能を追加する進め方も可能です。見積もりでは月額費用の有無も含めて提示します。まずは小さく始めて、効果を確認してから広げることも可能です。</p>
-<h2 id="s7">進め方</h2>
-<ol class="steps">
-<li><b>無料相談・現状確認</b><p>現在の予約の受け方、件数、困っている点を伺い、必要な機能を整理します。繁忙期や定休日の扱いなど、現場特有の事情も伺います。</p></li>
-<li><b>仕組みの提案</b><p>予約サービスの選定や連携方法、費用と月額負担の目安を提示します。既存の受け付けとどう併用するかも、あわせてご提案します。</p></li>
-<li><b>初期設定</b><p>営業時間、メニュー、空き枠、確認メールやリマインドの文面を設定します。キャンセルや変更の案内文も、現場に合わせて整えます。</p></li>
-<li><b>動作確認と公開</b><p>実際に予約を入れて流れを確認し、お客様への案内を始めます。スタッフの皆さまにも操作を確認いただき、不安を解消します。</p></li>
-<li><b>運用の見直し</b><p>予約状況やキャンセルの傾向を見て、枠の出し方や案内文を調整します。必要に応じて、枠の出し方や受付期間の見直しも行います。</p></li>
+<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/service.html">サービス一覧</a><span>›</span>予約の受付と管理</p>
+<div class="ph"><p class="tags"><span class="tag">サービス</span><span class="cat">顧客対応</span></p>
+<h1>予約の受付と管理<span class="sub">受付・変更・リマインドを仕組みに</span></h1></div>
+<div class="lead"><p>予約が電話・LINE・メール・フォームに分かれて届き、台帳に写し、ダブルブッキングに気をつけ、前日にご連絡する。予約まわりの作業は、小さなものが積み重なって大きな負担になります。</p><p>てまへらしでは、予約の受付、変更・キャンセル、前日のリマインド、台帳への記録を自動で行う仕組みを整えます。受付の窓口がばらばらでも、ひとつの台帳にまとめて管理します。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">こんなお悩みに</a></li><li><a href="#s2">仕組みの流れ</a></li><li><a href="#s3">自動化する仕事</a></li><li><a href="#s4">どこまで自動で、どこから人が確認するか</a></li><li><a href="#s5">予約の受け方を、整理する</a></li><li><a href="#s6">予約システムとの使い分け</a></li><li><a href="#s7">電話の予約は、どうする？</a></li><li><a href="#s8">納期・進捗のお知らせにも使えます</a></li><li><a href="#s9">お客様の情報と、連絡の注意点</a></li><li><a href="#s10">活用イメージ</a></li><li><a href="#s11">費用の目安</a></li><li><a href="#s12">進め方</a></li><li><a href="#s13">よくある質問</a></li></ol></nav>
+<h2 id="s1">こんなお悩みに</h2>
+<ul class="pains"><li>予約が電話・LINE・メール・フォームに分かれ、台帳へ写す手間がかかる</li><li>ダブルブッキングや、予約の入れ忘れが起きる</li><li>変更やキャンセルの連絡が、あとで分からなくなる</li><li>予約の前日の連絡を、手作業で送っている</li></ul>
+<h2 id="s2">仕組みの流れ</h2>
+<p>予約の受付から、前日の連絡、当日の記録までを次の流れにします。</p>
+<ol class="flow" aria-label="自動化の流れ">
+<li class="a"><small>STEP 1</small><b>受け取る</b><span>LINE・フォーム・メール・電話の予約</span></li>
+<li class="a"><small>STEP 2</small><b>AIが整理・下書き</b><span>予約の内容を整理して台帳に登録、空き状況を確認</span></li>
+<li class="h"><small>STEP 3</small><b>人が確認</b><span>例外の予約・変更・キャンセルの判断</span></li>
+<li class="a"><small>STEP 4</small><b>送る・記録する</b><span>確認の連絡とリマインドを送り、台帳に記録</span></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<p class="legend"><i class="a"></i>自動で行う　<i class="h"></i>人が行う</p>
+<h2 id="s3">自動化する仕事</h2>
+<ol class="jobs">
+<li><b>予約の受付と登録</b><p>LINEやフォームの予約を、日時・人数・メニューなどを整理して、台帳に登録します。</p></li>
+<li><b>空き状況の確認</b><p>台帳の空きと照らして、重複した予約を防ぎます。</p></li>
+<li><b>確認の連絡</b><p>受け付けた旨と、予約の内容を、お客様へ自動でお知らせします。</p></li>
+<li><b>リマインドの送信</b><p>前日や当日の朝などに、予約の内容と注意事項をお知らせします。</p></li>
+<li><b>変更・キャンセルの反映</b><p>変更やキャンセルの連絡を、台帳に反映します。判断が要るものは担当者へ回します。</p></li>
+<li><b>予約の集計</b><p>日ごとの予約数、キャンセルの数などを集計し、見直しに使えるようにします。</p></li>
+</ol>
+<h2 id="s4">どこまで自動で、どこから人が確認するか</h2>
+<p>予約は、受付の仕方と例外の扱いを決めておくことで、自動にできる部分が広がります。</p>
+<div class="split"><div class="sa"><h3>自動で行うこと</h3><ul><li>予約内容の整理と台帳への登録</li><li>空き状況の確認と、重複の防止</li><li>受付確認・リマインドの送信</li><li>変更・キャンセルの台帳への反映</li><li>予約数の集計</li></ul></div><div class="sh"><h3>人が確認・決めること</h3><ul><li>予約を受ける条件（日時・人数・メニュー）の決定</li><li>例外の予約・直前の変更・キャンセルの判断</li><li>個別の相談への返信</li><li>キャンセル料などの扱い</li><li>台帳の定期的な確認</li></ul></div></div>
+<h2 id="s5">予約の受け方を、整理する</h2>
+<p>最初に、予約の受け方と、決まりごとを整理します。ここが決まると、自動にする範囲が決まります。</p>
+<div class="tbl"><table class="cmp"><thead><tr><th>確認すること</th><th>例</th></tr></thead>
+<tbody>
+<tr><td data-label="確認すること">受付の窓口</td><td data-label="例">電話、LINE、メール、フォーム、予約サイト</td></tr>
+<tr><td data-label="確認すること">予約の単位</td><td data-label="例">日時、所要時間、人数、メニュー、担当者</td></tr>
+<tr><td data-label="確認すること">受付の条件</td><td data-label="例">何日前まで、定員、締め切りの時間</td></tr>
+<tr><td data-label="確認すること">変更・キャンセル</td><td data-label="例">受け付ける期限、キャンセル料の有無</td></tr>
+<tr><td data-label="確認すること">連絡のタイミング</td><td data-label="例">受付直後、前日、当日の朝</td></tr>
+</tbody></table>
+</div>
+<h2 id="s6">予約システムとの使い分け</h2>
+<p>予約の機能がそろった予約システムを、すでに使っている、あるいは導入できる場合は、そのシステムに合わせて、足りない部分をつなぐ形が、費用面でも運用面でも堅実です。</p>
+<p>予約システムの導入が難しい場合や、いまの受け方を変えたくない場合は、LINEやフォームの予約を、スプレッドシートやkintoneの台帳にまとめる方法を取ります。どちらが合うかは、最初のご相談で、予約の数と受け方を伺ってお伝えします。</p>
+<h2 id="s7">電話の予約は、どうする？</h2>
+<p>電話の予約は、AIで自動化するのが難しい部分です。電話で受けた予約を、担当者が台帳に入力する形にして、受付のあとの連絡やリマインドは、ほかの予約と同じ仕組みで送ります。</p>
+<p>電話を減らしたい場合は、LINEやフォームへの案内を強化し、予約をそちらに誘導する方法も合わせてご提案します。</p>
+<h2 id="s8">納期・進捗のお知らせにも使えます</h2>
+<p>予約の台帳と連絡の仕組みは、受注後の納期・進捗のお知らせにも使えます。「制作に入りました」「発送しました」といった状況を台帳で更新すると、決めた文面のお知らせの下書きが用意され、担当者が確認して送る形です。</p>
+<p>お客様からの「いまどうなっていますか」という問い合わせを減らし、お待たせしている間の不安を和らげます。納期の変更など、お約束の内容が動くお知らせは、必ず人が書いて送ります。</p>
+<p>納品後のお礼や、使い心地の確認など、アフターフォローの連絡については、<a href="/followup-automation.html">追客・口コミ返信</a>のページをご覧ください。</p>
+<h2 id="s9">お客様の情報と、連絡の注意点</h2>
+<aside class="warn"><b>個人情報と、連絡の同意について</b><p>予約には、お名前・連絡先などの個人情報が含まれます。台帳の閲覧できる人と、保存の期間を、導入前に決めます。</p><p>リマインドは、予約の内容の確認として送る連絡です。ただし、キャンペーンなどの宣伝を混ぜる場合は、お客様の同意と配信停止の方法に注意が必要です。</p></aside>
+<h2 id="s10">活用イメージ</h2>
+<figure class="ex"><figcaption>予約が複数の窓口から届く場合<span>想定例</span></figcaption><dl><div><dt>いまの仕事</dt><dd>LINE・電話・メールで届く予約を、台帳へ手で写している。ダブルブッキングや、前日の連絡の送り忘れが起きる。</dd></div><div><dt>仕組みを整えると</dt><dd>LINEとフォームの予約が台帳に自動で登録され、空きが確認される。前日のリマインドも、自動で届く。</dd></div><div><dt>減らせる手間</dt><dd>予約の転記、空き状況の確認、前日の連絡、変更・キャンセルの反映。</dd></div></dl><p class="note">説明のための想定例で、実績や調査の結果ではありません。実際の効果は、予約の数や窓口の数によって変わります。</p></figure>
+<h2 id="s11">費用の目安</h2>
+<div class="tbl"><table class="cmp"><thead><tr><th>規模</th><th>料金の目安（税込）</th><th>このページの内容の例</th></tr></thead>
+<tbody>
+<tr><td data-label="規模">M</td><td data-label="料金の目安（税込）">8万円〜</td><td data-label="このページの内容の例">LINEまたはフォームの予約の台帳登録と、確認・リマインドの送信</td></tr>
+<tr><td data-label="規模">L</td><td data-label="料金の目安（税込）">16万円〜</td><td data-label="このページの内容の例">複数の窓口の予約をまとめ、空き確認・変更・キャンセル・集計まで</td></tr>
+</tbody></table></div>
+<p>相談・提案は無料です。開発・導入は税込4万円〜で、規模（S 4万円〜／M 8万円〜／L 16万円〜／XL 30万円〜）ごとの目安を<a href="/price.html">料金のページ</a>にまとめています。機能、連携するツール、対応範囲によって金額が変わるため、お引き受けする前にお見積りをお出しします。</p>
+<p class="tnote">Google Workspace、kintone、LINE公式アカウントなどのツール利用料や、AIサービスの利用料（API利用料など）は別途お客様のご負担です。</p>
+<h2 id="s12">進め方</h2>
+<ol class="steps">
+<li><b>現状の確認</b><p>予約の受け方、台帳のつけ方、連絡のタイミングを伺います。</p></li>
+<li><b>設計とご提案</b><p>予約システムを使うかどうか、自動にする範囲、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>実際の予約を想定して、登録・連絡・変更の動きを確認します。</p></li>
+<li><b>運用開始と見直し</b><p>最初は台帳を毎日確認し、ずれや例外を見つけて、仕組みを整えます。</p></li>
+</ol>
+<h2 id="s13">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">電話予約と併用できますか？</p><div class="a"><p>可能です。電話で受けた予約をカレンダーに反映する運用ルールを決めれば、ダブルブッキングを防げます。導入初期は併用し、お客様の利用状況を見ながらオンライン予約の割合を増やす進め方が現実的です。慣れてきた段階で、オンライン予約の比率を少しずつ高められます。</p>
+<div class="qa"><p class="q">予約サイトや、予約システムは必要ですか？</p><div class="a"><p>必ずしも必要ではありません。LINEやフォームの予約を台帳にまとめる方法もあります。予約の数が多い、決済や在庫が絡む場合は、予約システムを使うことをお勧めするため、最初のご相談で状況を伺います。</p>
 </div></div>
-<div class="qa"><p class="q">高齢のお客様が多くても使えますか？</p><div class="a"><p>入力項目を絞り、文字を大きくすることで使いやすくできます。ただし全員にオンライン予約を強制する必要はなく、電話の受け付けを残しながら、使える層から移行する形をおすすめしています。案内文や入力画面の工夫で、家族の代理予約もしやすくできます。</p>
+<div class="qa"><p class="q">ダブルブッキングは、完全に防げますか？</p><div class="a"><p>台帳の空きと照らして重複を防ぎますが、電話など、仕組みを通らない予約があると、ずれが生じる可能性があります。電話の予約も台帳に入力する運用を前提にします。</p>
 </div></div>
-<div class="qa"><p class="q">キャンセル料の徴収にも対応できますか？</p><div class="a"><p>事前決済やカード登録に対応した予約サービスを選ぶことで可能です。ただし導入のハードルも上がるため、無断キャンセルの頻度と客層を見て、必要かどうかを一緒に判断します。まずはリマインドなど負担の少ない対策から始める選択もあります。</p>
+<div class="qa"><p class="q">リマインドは、どんな手段で送りますか？</p><div class="a"><p>LINE、メール、SMSなどから、お客様が受け取りやすい手段を選びます。LINEやSMSは、サービスごとの料金がかかる場合があります。</p>
+</div></div>
+<div class="qa"><p class="q">決済も自動でできますか？</p><div class="a"><p>決済は、決済サービス（Stripeなど）を使う形になり、費用や手続きが別に必要です。予約の台帳との連携も含めて、規模L〜XLでご相談ください。</p>
 </div></div>
 </div>
-<h2>近い活用例</h2>
-<ul class="rel case">
-<li><a href="/#cases"><small>活用例 3｜通常 16〜30万円</small>予約・顧客管理＋LINE通知</a></li>
-</ul>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/column-reservation.html"><small>コラム</small>予約管理を整える方法</a></li>
-<li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li>
-</ul>
+<ul class="rel"><li><a href="/line-ai-chat.html"><small>サービス</small>LINE・チャットのAI自動応答</a></li><li><a href="/inquiry-reply.html"><small>サービス</small>問い合わせメール・フォームの返信</a></li><li><a href="/followup-automation.html"><small>サービス</small>追客・口コミ返信</a></li><li><a href="/column-reservation.html"><small>コラム</small>予約管理を整える方法</a></li><li><a href="/column-line-reservation.html"><small>コラム</small>LINE公式アカウントで予約を受け付ける</a></li><li><a href="/column-chatbot-fail.html"><small>コラム</small>AIチャットボット導入の失敗パターン</a></li></ul>
 <h2>ほかのサービス</h2>
-<div class="map">
-<div class="grp one"><p class="gh">今ある道具を活かす</p><div class="cells">
-<div class="cell"><p class="ch">ITツールの導入</p><ul><li><a href="/it-tools.html">ITツール導入</a></li><li><a href="/excel.html">Excel業務の改善</a></li></ul></div>
-</div></div>
-<div class="grp"><p class="gh">個別システムの開発</p><div class="cells">
-<div class="cell"><p class="ch">自動化・システム連携</p><ul><li><a href="/automation.html">自動化・システム連携</a></li><li><a href="/inquiry-form.html">問い合わせ対応</a></li><li><a href="/data-visualization.html">集計・見える化</a></li><li><a href="/ec.html">EC運営の手作業削減</a></li></ul></div>
-<div class="cell"><p class="ch">業務アプリ・AIアシスタント</p><ul><li><a href="/web-service.html">業務アプリ開発</a></li><li><a href="/reservation.html" aria-current="page">予約・顧客管理</a></li><li><a href="/ai.html">AIアシスタント</a></li><li><a href="/line-ai-chat.html">LINE・AIチャット</a></li></ul></div>
-</div></div>
-</div>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<p class="maphead"><b>はじめに</b><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a></p>
+<div class="map"><div class="cell"><p class="ch">営業・集客</p><ul><li><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a></li><li><a href="/followup-automation.html">追客・口コミ返信</a></li><li><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></li></ul></div><div class="cell"><p class="ch">見積・提案</p><ul><li><a href="/estimate-automation.html">見積書の自動作成</a></li><li><a href="/estimate-calculation.html">条件が多い見積の自動計算</a></li><li><a href="/proposal-automation.html">提案書と返事待ちの管理</a></li></ul></div><div class="cell"><p class="ch">顧客対応</p><ul><li><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a></li><li><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a></li><li><a href="/reservation.html" aria-current="page">予約の受付と管理</a></li></ul></div><div class="cell"><p class="ch">社内業務</p><ul><li><a href="/invoice-ocr.html">請求書・領収書の読み取り</a></li><li><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></li></ul></div></div>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -110,5 +123,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>

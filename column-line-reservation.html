@@ -1,102 +1,83 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LINE公式アカウントで予約を受け付ける｜流れの設計と運用のポイント｜てまへらし</title>
-<meta content="電話対応の負担を減らしたい店舗・事業者向けに、LINE公式アカウントで予約を受け付ける方法を解説。運用ルール、自動応答、予約管理との連携、注意点まで具体的に紹介します。運用の負担を抑えながら始める方法を、注意点とあわせて分かりやすく紹介します。" name="description">
+<title>LINE公式アカウントで予約を受け付ける｜返信漏れと二重予約を防ぐ方法｜てまへらし</title>
+<meta content="LINE公式アカウントで予約を受け付ける方法を整理します。トークでの受付、予約フォーム、予約システム連携の違いと、返信漏れ・二重予約を防ぐ運用を説明します。" name="description">
 <link href="https://temaherashi.com/column-line-reservation.html" rel="canonical">
 <meta content="article" property="og:type">
 <meta content="てまへらし" property="og:site_name">
 <meta content="ja_JP" property="og:locale">
 <meta content="https://temaherashi.com/column-line-reservation.html" property="og:url">
-<meta content="LINE公式アカウントで予約を受け付ける｜流れの設計と運用のポイント｜てまへらし" property="og:title">
-<meta content="電話対応の負担を減らしたい店舗・事業者向けに、LINE公式アカウントで予約を受け付ける方法を解説。運用ルール、自動応答、予約管理との連携、注意点まで具体的に紹介します。運用の負担を抑えながら始める方法を、注意点とあわせて分かりやすく紹介します。" property="og:description">
+<meta content="LINE公式アカウントで予約を受け付ける｜返信漏れと二重予約を防ぐ方法｜てまへらし" property="og:title">
+<meta content="LINE公式アカウントで予約を受け付ける方法を整理します。トークでの受付、予約フォーム、予約システム連携の違いと、返信漏れ・二重予約を防ぐ運用を説明します。" property="og:description">
 <meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
 <meta content="summary_large_image" name="twitter:card">
 <meta content="#0000FF" name="theme-color">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261217">
+<link rel="stylesheet" href="sub.css?v=20261219">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "LINE公式アカウントで予約を受け付ける｜流れの設計と運用のポイント", "description": "電話対応の負担を減らしたい店舗・事業者向けに、LINE公式アカウントで予約を受け付ける方法を解説。運用ルール、自動応答、予約管理との連携、注意点まで具体的に紹介します。運用の負担を抑えながら始める方法を、注意点とあわせて分かりやすく紹介します。", "author": {"@type": "Person", "name": "益田勇斗"}, "publisher": {"@type": "Organization", "name": "てまへらし"}, "datePublished": "2026-12-16"}
+{"@context": "https://schema.org", "@type": "Article", "headline": "LINE公式アカウントで予約を受け付ける｜返信漏れや二重予約を防ぎながら、LINEで予約を受ける", "description": "LINE公式アカウントで予約を受け付ける方法を整理します。トークでの受付、予約フォーム、予約システム連携の違いと、返信漏れ・二重予約を防ぐ運用を説明します。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-line-reservation.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LINE公式アカウントの利用に費用はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "基本的な利用は無料のプランから始められますが、メッセージの送信数などによって有料プランが必要になる場合があります。予約受付の返信程度であれば、まずは無料の範囲で運用し、件数に応じて見直す進め方が現実的です。"}}, {"@type": "Question", "name": "営業時間外に予約の連絡が来たらどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "自動応答で対応時間と返信の目安を伝え、翌営業日に確認して返信する形が一般的です。確定ではないことが伝わる文面にしておくと、お客様の誤解や二重予約の心配を減らせます。"}}, {"@type": "Question", "name": "高齢のお客様が多くても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "LINEを使っているお客様であれば、電話より気軽に連絡できる場合もあります。ただし全員が使えるわけではないため、電話受付も残し、選べる形にするのがおすすめです。店頭での案内や登録のお手伝いも有効です。"}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LINE公式アカウントを持っていなくても、相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。開設の手順や、料金プランの選び方も含めてご案内します。"}}, {"@type": "Question", "name": "予約システムは、必ず必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "必須ではありません。予約が少ない場合は、フォームと台帳で運用できます。予約が増えたときに、システムへ移ることもできます。"}}, {"@type": "Question", "name": "お客様は、LINEの友だち登録が必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "LINE公式アカウントからお知らせを受け取るには、友だち登録が必要です。登録を面倒に感じる方向けに、電話やフォームの窓口を残すことをお勧めします。"}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "LINE公式アカウントで予約を受け付ける", "item": "https://temaherashi.com/column-line-reservation.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
 </head><body>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス<span class="w">一覧</span></a><a href="/column.html" aria-current="page">コラム<span class="w">一覧</span></a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>LINE公式アカウントで予約を受け付ける</p>
-<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">問い合わせ・予約の対応</span></p>
-<h1>LINE公式アカウントで予約を受け付ける<span class="sub">流れの設計と運用のポイント</span></h1></div>
-<div class="lead">
-<p>予約の電話対応は、接客や作業の手を止めてしまう負担の大きい業務です。LINE公式アカウントを使えば、お客様は空き時間に予約の連絡ができ、事業者側も履歴が残る形で受け付けられます。</p>
-<p>ただし、運用ルールを決めずに始めると、返信漏れやダブルブッキングの原因にもなります。本記事では、予約受付の仕組みづくりと、無理なく続けるための運用のポイントを紹介します。</p>
-</div>
-<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">LINEで予約を受け付けるメリットと向き不向き</a></li><li><a href="#s2">予約受付の流れを設計する</a></li><li><a href="#s3">返信漏れとダブルブッキングを防ぐ運用ルール</a></li><li><a href="#s4">予約管理ツールやカレンダーと連携する</a></li><li><a href="#s5">キャンセル・変更・リマインドの扱いを決める</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
-<h2 id="s1">LINEで予約を受け付けるメリットと向き不向き</h2>
-<p>LINEは多くのお客様が日常的に使っているため、新しいアプリの登録なしに連絡できる点が強みです。文章で履歴が残るので、電話の聞き間違いも減らせます。一方で、即時の返信が期待されやすいこと、複雑な条件調整には向かないことには注意が必要です。</p>
-<p>例えば、空き状況が刻々と変わる業種や、事前のカウンセリングが必要なサービスでは、LINEは受付の入口として使い、確定は事業者側の確認後に行う形が向いています。まずは自社の予約の流れの中で、どこをLINEに置き換えられるかを整理しましょう。</p>
-<h2 id="s2">予約受付の流れを設計する</h2>
-<p>基本の流れは、お客様が希望日時と内容を送り、事業者が空きを確認して確定の返信を送る形です。このとき、最初に聞く項目を決めておくとやり取りの往復が減ります。例えば、氏名、希望日時（第2希望まで）、メニューや人数、連絡先などです。</p>
-<p>リッチメニューや自動応答メッセージで「予約の際は以下の項目をお送りください」と案内すると、お客様も迷いません。</p>
-<p class="miss">失敗例として、自由文だけで受け付けると、必要な情報が揃わず何度も聞き直すことになります。</p>
-<p>入力フォームへ誘導する方法も含め、業種に合った形を選びましょう。</p>
-<figure class="chart"><figcaption>予約1件あたりの対応時間<span>想定例</span></figcaption>
-<ul>
-<li class="base"><span>電話受付と台帳記入</span><span class="bar"><i style="width:100.0%"></i></span><b>8分</b></li>
-<li><span>LINE手作業対応</span><span class="bar"><i style="width:75.0%"></i></span><b>6分</b></li>
-<li><span>フォーム連携時</span><span class="bar"><i style="width:37.5%"></i></span><b>3分</b></li>
-<li><span>予約システム連携時</span><span class="bar"><i style="width:25.0%"></i></span><b>2分</b></li>
-</ul>
-<p class="note">説明のための仮の数字で、実績や調査の結果ではありません。</p></figure>
-<h2 id="s3">返信漏れとダブルブッキングを防ぐ運用ルール</h2>
-<p>予約受付で最も避けたいのは、返信漏れと二重予約です。対策として、対応する時間帯と返信の目安をプロフィールや自動応答で明示し、営業時間外の連絡には翌営業日に返信する旨を伝えます。予約の確定は、台帳やカレンダーへ登録した時点とするルールを決め、LINEのトークだけを台帳代わりにしないことが大切です。</p>
-<p>複数人で対応する場合は、誰が返信したか分かるよう、対応済みの印や担当の割り振りを決めておきましょう。未対応のトークが残っていないか、営業終了前に確認する習慣も有効です。</p>
-<h2 id="s4">予約管理ツールやカレンダーと連携する</h2>
-<p>予約件数が増えてきたら、LINEの受付と予約台帳をつなげる仕組みを検討しましょう。例えば、予約フォームの回答が表計算シートやカレンダーに自動で記録される形にすると、転記の手間とミスが減ります。空き枠を表示して選んでもらう予約システムを併用すれば、確定までの往復も減らせます。</p>
-<p>ただし、最初から高機能な仕組みを入れると運用が複雑になるため、まずは手作業で流れを固め、件数や負担が増えた段階で自動化する進め方が無理がありません。費用対効果は、電話対応に使っている時間と比較して判断しましょう。</p>
-<div class="tbl"><table class="cmp"><thead><tr><th>受付方法</th><th>お客様の手軽さ</th><th>事業者側の負担</th><th>向いている場面</th></tr></thead>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">顧客対応</span></p>
+<h1>LINE公式アカウントで予約を受け付ける<span class="sub">返信漏れや二重予約を防ぎながら、LINEで予約を受ける</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>お客様の多くが日常的に使っているLINEで、予約を受け付けたい。そう考える事業者は多い一方で、トークでのやりとりだけだと、返信が遅れたり、二重予約が起きたりします。</p><p>このコラムでは、LINE公式アカウントで予約を受ける方法を整理し、返信漏れや二重予約を防ぐ運用を説明します。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">LINEで予約を受ける、3つの方法</a></li><li><a href="#s2">返信漏れを防ぐ</a></li><li><a href="#s3">二重予約を防ぐ</a></li><li><a href="#s4">LINE公式アカウントの料金・機能の注意</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">LINEで予約を受ける、3つの方法</h2>
+<div class="tbl"><table class="cmp"><thead><tr><th>方法</th><th>仕組み</th><th>向いているケース</th><th>注意点</th></tr></thead>
 <tbody>
-<tr><td data-label="受付方法">電話</td><td data-label="お客様の手軽さ">その場で確定できる</td><td data-label="事業者側の負担">作業が中断しやすい</td><td data-label="向いている場面">急ぎ・複雑な調整</td></tr>
-<tr><td data-label="受付方法">LINE（手作業対応）</td><td data-label="お客様の手軽さ">空き時間に送れる</td><td data-label="事業者側の負担">返信と転記が必要</td><td data-label="向いている場面">件数が少なめの店舗</td></tr>
-<tr><td data-label="受付方法">LINE＋予約フォーム</td><td data-label="お客様の手軽さ">項目に沿って入力</td><td data-label="事業者側の負担">転記が減る</td><td data-label="向いている場面">聞く項目が多い業種</td></tr>
-<tr><td data-label="受付方法">予約システム連携</td><td data-label="お客様の手軽さ">空き枠を見て選べる</td><td data-label="事業者側の負担">初期設定が必要</td><td data-label="向いている場面">件数が多い・枠管理が必要</td></tr>
+<tr><td data-label="方法">トークで受ける</td><td data-label="仕組み">お客様がメッセージで希望を送り、担当者が返信</td><td data-label="向いているケース">予約が少ない、個別の相談が多い</td><td data-label="注意点">返信漏れ、空きの確認の手間、転記が必要</td></tr>
+<tr><td data-label="方法">予約フォームへ誘導</td><td data-label="仕組み">リッチメニューなどからフォームを開き、台帳に自動で記録</td><td data-label="向いているケース">予約の数が増えてきた、受付を整理したい</td><td data-label="注意点">フォームの作成と、台帳の整備が必要</td></tr>
+<tr><td data-label="方法">予約システムと連携</td><td data-label="仕組み">LINEから予約システムの画面を開き、空きを自動で確認</td><td data-label="向いているケース">予約が多い、決済・メニューが複雑</td><td data-label="注意点">システムの利用料がかかる、連携の確認が必要</td></tr>
 </tbody></table>
 </div>
-<h2 id="s5">キャンセル・変更・リマインドの扱いを決める</h2>
-<p>予約受付と合わせて、キャンセルや変更の連絡方法、期限、キャンセル料の有無を事前に案内しておくと、トラブルを防げます。確定の返信にこれらの条件を添えると、お客様にも伝わりやすくなります。</p>
-<p>また、前日にリマインドのメッセージを送ると、無断キャンセルの防止に役立つ場合があります。ただし、メッセージの送りすぎはブロックの原因にもなるため、頻度は必要最小限にしましょう。個人情報の取り扱いについては、予約に必要な範囲にとどめ、保管場所と閲覧できる人を決めておくことも大切です。</p>
+<p>どの方法が合うかは、予約の数と、受け付けた後の作業量で決めます。トークでの受付から始めて、予約が増えたらフォームやシステムへ移る方法もあります。</p>
+<h2 id="s2">返信漏れを防ぐ</h2>
+<ul class="bul"><li>通知を担当者のスマホやチャットに飛ばし、気づける状態にする。</li><li>営業時間外は、応答メッセージで、返信できる時間をお知らせする。</li><li>未返信のメッセージを、一覧で確認できるようにする。</li><li>よくある質問は、自動応答（AIや定型文）で一次対応を行い、個別の相談は人が返信する。</li></ul>
+<h2 id="s3">二重予約を防ぐ</h2>
+<p>二重予約の原因は、空きの確認が、予約の登録と別の作業になっていることです。次のような対策があります。</p>
+<ul class="bul"><li>予約を、一つの台帳（スプレッドシートなど）に集約し、登録のときに空きを確認する。</li><li>電話などの、LINE以外の予約も、同じ台帳に入れる。</li><li>予約システムを使う場合は、空きの管理をシステム側に任せる。</li></ul>
+<h2 id="s4">LINE公式アカウントの料金・機能の注意</h2>
+<p>LINE公式アカウントには、メッセージの配信数に応じて料金が変わるプランがあります。リマインドや案内を多く送ると、上限を超えて追加の費用がかかる場合があります。プランや機能は変更されることがあるため、導入前に、LINE公式の最新の案内をご確認ください。</p>
+<aside class="warn"><b>友だちの情報の取り扱い</b><p>LINEで受けた予約には、お名前などの個人情報が含まれます。台帳の閲覧できる人を限定し、保存の期間を決めます。宣伝のメッセージを送る場合は、配信を止める方法の案内も必要です。</p></aside>
 <section class="help">
-<h2 id="s6">てまへらしがお手伝いできること</h2>
-<p>てまへらしでは、LINE公式アカウントの開設や設定、予約受付の流れの設計、自動応答やリッチメニューの整備、予約台帳やカレンダーとの連携までをお手伝いします。今の電話対応の負担や予約の流れを伺い、無理なく続けられる形をご提案します。相談・提案は無料です。開発・導入は税込4万円〜でお引き受けしています。</p>
-<p>全国オンラインで対応していますので、「LINEで予約を受けたいが運用が不安」という段階でも、まずはお気軽にご相談ください。</p>
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、LINEの予約受付、台帳への登録、リマインドの送信を、いまのアカウントに合わせて整えるお手伝いをしています。</p>
+<p>詳しくは、<a href="/reservation.html">予約の受付と管理</a>と、<a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a>をご覧ください。</p>
 </section>
-<h2 id="s7">進め方</h2>
+<h2 id="s6">進め方</h2>
 <ol class="steps">
-<li><b>予約の流れを整理する</b><p>現在の受付から確定までの流れを書き出し、LINEに置き換える範囲を決めます。</p></li>
-<li><b>聞く項目と案内文を決める</b><p>希望日時や内容など必要な項目を決め、自動応答やメニューで案内します。</p></li>
-<li><b>運用ルールを定める</b><p>対応時間、返信の目安、確定の基準、担当の割り振りを決めて共有します。</p></li>
-<li><b>台帳とつなげる</b><p>予約をカレンダーや表計算シートへ記録し、二重予約を防ぐ形にします。</p></li>
-<li><b>運用しながら見直す</b><p>返信漏れや往復の多さを確認し、案内文や自動化の範囲を調整します。</p></li>
+<li><b>現状の確認</b><p>LINE公式アカウントの状況と、予約の受け方を伺います。</p></li>
+<li><b>設計とご提案</b><p>受け方、台帳、連絡の流れ、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>テストの予約で、登録・連絡の動きを確認します。</p></li>
+<li><b>運用開始と見直し</b><p>使いながら、受付の方法を整えます。</p></li>
 </ol>
-<h2 id="s8">よくある質問</h2>
+<h2 id="s7">よくある質問</h2>
 <div class="faq">
-<div class="qa"><p class="q">LINE公式アカウントの利用に費用はかかりますか？</p><div class="a"><p>基本的な利用は無料のプランから始められますが、メッセージの送信数などによって有料プランが必要になる場合があります。予約受付の返信程度であれば、まずは無料の範囲で運用し、件数に応じて見直す進め方が現実的です。</p>
+<div class="qa"><p class="q">LINE公式アカウントを持っていなくても、相談できますか？</p><div class="a"><p>はい。開設の手順や、料金プランの選び方も含めてご案内します。</p>
 </div></div>
-<div class="qa"><p class="q">営業時間外に予約の連絡が来たらどうすればよいですか？</p><div class="a"><p>自動応答で対応時間と返信の目安を伝え、翌営業日に確認して返信する形が一般的です。確定ではないことが伝わる文面にしておくと、お客様の誤解や二重予約の心配を減らせます。</p>
+<div class="qa"><p class="q">予約システムは、必ず必要ですか？</p><div class="a"><p>必須ではありません。予約が少ない場合は、フォームと台帳で運用できます。予約が増えたときに、システムへ移ることもできます。</p>
 </div></div>
-<div class="qa"><p class="q">高齢のお客様が多くても使えますか？</p><div class="a"><p>LINEを使っているお客様であれば、電話より気軽に連絡できる場合もあります。ただし全員が使えるわけではないため、電話受付も残し、選べる形にするのがおすすめです。店頭での案内や登録のお手伝いも有効です。</p>
+<div class="qa"><p class="q">お客様は、LINEの友だち登録が必要ですか？</p><div class="a"><p>LINE公式アカウントからお知らせを受け取るには、友だち登録が必要です。登録を面倒に感じる方向けに、電話やフォームの窓口を残すことをお勧めします。</p>
 </div></div>
 </div>
 <h2>あわせて読みたい</h2>
-<ul class="rel">
-<li><a href="/reservation.html"><small>サービス</small>予約・顧客管理の仕組みづくり</a></li>
-<li><a href="/line-ai-chat.html"><small>サービス</small>LINE・AIチャット導入支援</a></li>
-<li><a href="/column-email-organize.html"><small>コラム</small>メール対応の整理術</a></li>
-<li><a href="/column-inquiry-ai.html"><small>コラム</small>問い合わせ対応にAIを使う始め方</a></li>
-</ul>
-<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表／京都大学大学院在籍。個人事業主・中小企業向けに、ITツールの導入から自動化や業務アプリの開発まで、直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<ul class="rel"><li><a href="/reservation.html"><small>サービス</small>予約の受付と管理</a></li><li><a href="/line-ai-chat.html"><small>サービス</small>LINE・チャットのAI自動応答</a></li><li><a href="/followup-automation.html"><small>サービス</small>追客・口コミ返信</a></li><li><a href="/column-reservation.html"><small>コラム</small>予約管理を整える方法</a></li><li><a href="/column-chatbot-fail.html"><small>コラム</small>AIチャットボット導入の失敗パターン</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
 <aside class="cta">
 <p class="cta-h">その「てま」、一緒に減らしませんか。</p>
 <p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
@@ -104,5 +85,5 @@
 <a class="btn" href="/#contact">無料で相談する</a>
 </aside>
 </main>
-<footer><div class="wrap"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></footer>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
 </body></html>
