@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>条件が多い見積の計算ルールの作り方｜ルール表にして、ミスと属人化を減らす｜てまへらし</title>
+<meta content="サイズ、数量、素材、納期など条件が多い見積を、ルール表にして整理する方法。条件の洗い出し、価格表、例外の扱い、検算、更新の管理を説明します。AIに計算させる前の準備です。" name="description">
+<link href="https://temaherashi.com/column-estimate-rules.html" rel="canonical">
+<meta content="article" property="og:type">
+<meta content="てまへらし" property="og:site_name">
+<meta content="ja_JP" property="og:locale">
+<meta content="https://temaherashi.com/column-estimate-rules.html" property="og:url">
+<meta content="条件が多い見積の計算ルールの作り方｜ルール表にして、ミスと属人化を減らす｜てまへらし" property="og:title">
+<meta content="サイズ、数量、素材、納期など条件が多い見積を、ルール表にして整理する方法。条件の洗い出し、価格表、例外の扱い、検算、更新の管理を説明します。AIに計算させる前の準備です。" property="og:description">
+<meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="#0000FF" name="theme-color">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="sub.css?v=20261219">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "条件が多い見積の計算ルールの作り方｜ルール表にして、ミスと属人化を減らす", "description": "サイズ、数量、素材、納期など条件が多い見積を、ルール表にして整理する方法。条件の洗い出し、価格表、例外の扱い、検算、更新の管理を説明します。AIに計算させる前の準備です。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-estimate-rules.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ルールが全部は言葉にできません。それでも進められますか？", "acceptedAnswer": {"@type": "Answer", "text": "進められます。過去の見積書を一緒に見ながら、条件を書き出し、言葉にできない部分は「人が判断する」例外として残します。"}}, {"@type": "Question", "name": "AIに計算させればよいのでは？", "acceptedAnswer": {"@type": "Answer", "text": "AIは、文章を読み取るのは得意ですが、金額の計算は、決まったルールで行うほうが、結果が安定しやすいです。てまへらしでは、読み取りはAI、計算はルール、確定は人、と分ける設計をお勧めします。"}}, {"@type": "Question", "name": "ルール表は、Excelで作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Excelやスプレッドシートで作れます。そのまま、計算の仕組みの元データとして使えます。"}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "条件が多い見積の計算ルールの作り方", "item": "https://temaherashi.com/column-estimate-rules.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
+</head><body>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<main class="wrap">
+<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>条件が多い見積の計算ルールの作り方</p>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">見積・提案</span></p>
+<h1>条件が多い見積の計算ルールの作り方<span class="sub">ルール表にして、ミスと属人化を減らす</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>条件が多い見積は、ベテランの頭の中にしかないルールで決まっていることが多く、担当者によって金額がぶれたり、計算ミスが起きたりしがちです。</p><p>このコラムでは、見積の計算ルールを書き出して、表にする手順を説明します。AIや自動化を使う前に、必ず必要になる準備です。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">ステップ1：金額を決める条件を、書き出す</a></li><li><a href="#s2">ステップ2：価格表とルール表にする</a></li><li><a href="#s3">ステップ3：例外を、決めておく</a></li><li><a href="#s4">ステップ4：検算と、更新の管理</a></li><li><a href="#s5">ルール表ができたら、自動化へ</a></li><li><a href="#s6">てまへらしがお手伝いできること</a></li><li><a href="#s7">進め方</a></li><li><a href="#s8">よくある質問</a></li></ol></nav>
+<h2 id="s1">ステップ1：金額を決める条件を、書き出す</h2>
+<p>過去の見積書を5〜10件並べて、「何が違うと、金額が変わったか」を書き出します。</p>
+<div class="tbl"><table class="cmp"><thead><tr><th>条件の種類</th><th>例</th></tr></thead>
+<tbody>
+<tr><td data-label="条件の種類">製品・サービスの種類</td><td data-label="例">品名、型番、サイズ</td></tr>
+<tr><td data-label="条件の種類">数量・規模</td><td data-label="例">個数、面積、人数、時間</td></tr>
+<tr><td data-label="条件の種類">仕様・オプション</td><td data-label="例">素材、色、加工、追加機能</td></tr>
+<tr><td data-label="条件の種類">納期</td><td data-label="例">通常、急ぎ（特急料金）</td></tr>
+<tr><td data-label="条件の種類">相手・取引条件</td><td data-label="例">取引先ごとの掛け率、支払い条件</td></tr>
+<tr><td data-label="条件の種類">その他の費用</td><td data-label="例">送料、設置、出張、廃棄</td></tr>
+</tbody></table>
+</div>
+<h2 id="s2">ステップ2：価格表とルール表にする</h2>
+<ol class="num"><li>基本の金額を、価格表（品目ごとの単価）にまとめる。</li><li>条件による加算・割引を、「条件」と「計算の方法」の組に分けて書く（例：数量が一定以上なら、単価を割り引く）。</li><li>条件が重なったときの順番（先に何を計算するか）を決める。</li><li>端数の処理（切り上げ・切り捨て）と、税の扱いを決める。</li></ol>
+<figure class="ex"><figcaption>ルール表の書き方の例<span>想定例</span></figcaption><dl><div><dt>条件</dt><dd>素材がAで、数量が100以上。</dd></div><div><dt>計算</dt><dd>基本単価に、素材Aの加算をして、数量による割引をかける。</dd></div><div><dt>例外</dt><dd>特注サイズの場合は、見積を人が個別に判断する。</dd></div></dl><p class="note">説明のための想定例で、実際の金額や割引率ではありません。</p></figure>
+<h2 id="s3">ステップ3：例外を、決めておく</h2>
+<p>ルールで決められないものは、無理に自動計算にせず、「人が判断する」と決めておきます。</p>
+<ul class="bul"><li>特注・初めての仕様</li><li>大きな値引きの要望</li><li>ルール表にない組み合わせ</li><li>金額が、一定以上になる場合</li></ul>
+<p>「ルール表にない場合は、計算せず、担当者に知らせる」仕組みにしておくと、間違った金額が出るのを防げます。</p>
+<h2 id="s4">ステップ4：検算と、更新の管理</h2>
+<ul class="bul"><li>過去の見積書で、ルール表を使って計算し直し、金額が合うか確認する（合わない場合は、ルールが抜けている）。</li><li>ルール表を直した日付と、直した人を記録する。</li><li>価格改定・仕入れ値の変更があったときに、見直す担当を決める。</li><li>最終的な金額と納期は、人が確認して確定する。</li></ul>
+<h2 id="s5">ルール表ができたら、自動化へ</h2>
+<p>ルール表があれば、見積書の自動作成や、条件が多い見積の自動計算が、現実的に設計できます。AIは、メールや依頼書から条件を読み取って、ルール表に当てはめる部分を助けます。計算そのものは、ルールに沿って、決まった方法で行います。</p>
+<section class="help">
+<h2 id="s6">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、ルール表づくりのお手伝いから、計算の仕組みの構築まで、ご相談いただけます。金額・納期の確定と送信は、人が行う設計です。</p>
+<p>詳しくは、<a href="/estimate-calculation.html">条件が多い見積の自動計算</a>をご覧ください。</p>
+</section>
+<h2 id="s7">進め方</h2>
+<ol class="steps">
+<li><b>お問い合わせ</b><p>「30分の無料相談」とお知らせください。</p></li>
+<li><b>30分の無料相談</b><p>いまの進め方と、困っていることを伺います。</p></li>
+<li><b>整理とご提案</b><p>自動化する範囲、人が確認する範囲、規模と費用の目安をお伝えします。ここまでは無料です。</p></li>
+<li><b>ご判断</b><p>進めるかどうかは、お見積りを見てからお決めください。</p></li>
+</ol>
+<h2 id="s8">よくある質問</h2>
+<div class="faq">
+<div class="qa"><p class="q">ルールが全部は言葉にできません。それでも進められますか？</p><div class="a"><p>進められます。過去の見積書を一緒に見ながら、条件を書き出し、言葉にできない部分は「人が判断する」例外として残します。</p>
+</div></div>
+<div class="qa"><p class="q">AIに計算させればよいのでは？</p><div class="a"><p>AIは、文章を読み取るのは得意ですが、金額の計算は、決まったルールで行うほうが、結果が安定しやすいです。てまへらしでは、読み取りはAI、計算はルール、確定は人、と分ける設計をお勧めします。</p>
+</div></div>
+<div class="qa"><p class="q">ルール表は、Excelで作れますか？</p><div class="a"><p>はい。Excelやスプレッドシートで作れます。そのまま、計算の仕組みの元データとして使えます。</p>
+</div></div>
+</div>
+<h2>あわせて読みたい</h2>
+<ul class="rel"><li><a href="/estimate-calculation.html"><small>サービス</small>条件が多い見積の自動計算</a></li><li><a href="/estimate-automation.html"><small>サービス</small>見積書の自動作成</a></li><li><a href="/column-estimate-check.html"><small>コラム</small>見積書の作成ミスを減らす</a></li><li><a href="/column-estimate-ai.html"><small>コラム</small>見積書をAIで作る、どこまで任せるか</a></li><li><a href="/column-proposal-ai.html"><small>コラム</small>提案書のたたき台をAIで作る</a></li><li><a href="/column-human-check.html"><small>コラム</small>自動で行う範囲と人が確認する範囲</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<aside class="cta">
+<p class="cta-h">その「てま」、一緒に減らしませんか。</p>
+<p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
+<p class="small">通常は税込4万円〜（他社相場の半額以下）。<br>相談・提案は無料です。オンラインでも、訪問でもご相談いただけます。</p>
+<a class="btn" href="/#contact">無料で相談する</a>
+</aside>
+</main>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
+</body></html>

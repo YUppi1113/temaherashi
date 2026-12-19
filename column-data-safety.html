@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>顧客情報をAIに入れるときのルール｜入れてよい情報・いけない情報を決める｜てまへらし</title>
+<meta content="お客様の名前や連絡先、見積の内容などを、AIサービスに入れてよいか。情報の区分、サービスごとに確認する点、匿名化、権限の決め方など、事故を防ぐルールの作り方を説明します。" name="description">
+<link href="https://temaherashi.com/column-data-safety.html" rel="canonical">
+<meta content="article" property="og:type">
+<meta content="てまへらし" property="og:site_name">
+<meta content="ja_JP" property="og:locale">
+<meta content="https://temaherashi.com/column-data-safety.html" property="og:url">
+<meta content="顧客情報をAIに入れるときのルール｜入れてよい情報・いけない情報を決める｜てまへらし" property="og:title">
+<meta content="お客様の名前や連絡先、見積の内容などを、AIサービスに入れてよいか。情報の区分、サービスごとに確認する点、匿名化、権限の決め方など、事故を防ぐルールの作り方を説明します。" property="og:description">
+<meta content="https://temaherashi.com/og.png?v=20261218a" property="og:image">
+<meta content="summary_large_image" name="twitter:card">
+<meta content="#0000FF" name="theme-color">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1319 1319%22 role=%22img%22 aria-label=%22%E3%81%A6%E3%81%BE%E3%81%B8%E3%82%89%E3%81%97%E3%80%82%22%3E%3Crect width=%221319%22 height=%221319%22 fill=%22%230000FF%22/%3E%3Cpath d=%22M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="sub.css?v=20261219">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "顧客情報をAIに入れるときのルール｜入れてよい情報・いけない情報を決め、事故を防ぐ手順", "description": "お客様の名前や連絡先、見積の内容などを、AIサービスに入れてよいか。情報の区分、サービスごとに確認する点、匿名化、権限の決め方など、事故を防ぐルールの作り方を説明します。", "author": {"@type": "Person", "name": "益田勇斗", "url": "https://temaherashi.com/about.html"}, "publisher": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": "https://temaherashi.com/column-data-safety.html", "image": "https://temaherashi.com/og.png?v=20261218a"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料のAIサービスに、お客様の情報を入れても大丈夫ですか？", "acceptedAnswer": {"@type": "Answer", "text": "お勧めしません。無料のプランは、入力内容の扱いが有料プランと異なる場合があります。個人情報や取引先の情報は入れず、必要な場合は、条件を確認できる企業向けのプランを検討してください。"}}, {"@type": "Question", "name": "匿名化すれば、何でも入れていいですか？", "acceptedAnswer": {"@type": "Answer", "text": "名前を伏せても、状況から個人が特定できる場合があります。特定できないかを確認し、迷うときは、入れない判断をお勧めします。"}}, {"@type": "Question", "name": "社員がAIを勝手に使っていないか、心配です。", "acceptedAnswer": {"@type": "Answer", "text": "禁止するよりも、使ってよい範囲と、使い方のルールを決めて共有するほうが、現実的です。ルールづくりのご相談も承ります。"}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム一覧", "item": "https://temaherashi.com/column.html"}, {"@type": "ListItem", "position": 3, "name": "顧客情報をAIに入れるときのルール", "item": "https://temaherashi.com/column-data-safety.html"}]}
+</script>
+<script src="sub.js?v=20261219" defer></script>
+</head><body>
+<div class="bar0" aria-hidden="true"></div>
+<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html" aria-current="page">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
+<main class="wrap">
+<p class="crumb"><a href="/">トップ</a><span>›</span><a href="/column.html">コラム一覧</a><span>›</span>顧客情報をAIに入れるときのルール</p>
+<div class="ph"><p class="tags"><span class="tag">コラム</span><span class="cat">はじめに</span></p>
+<h1>顧客情報をAIに入れるときのルール<span class="sub">入れてよい情報・いけない情報を決め、事故を防ぐ手順</span></h1>
+<p class="upd">最終更新：2026年12月19日</p></div>
+<div class="lead"><p>AIを仕事で使うとき、いちばん気をつけたいのは、お客様や取引先の情報の扱いです。便利さを優先して、そのまま入力してしまうと、情報の流出や、お客様からの信頼の低下につながるおそれがあります。</p><p>このコラムでは、AIに入れてよい情報・いけない情報を決める手順と、サービスごとに確認したい点を説明します。</p></div>
+<nav class="toc" aria-label="目次"><b>このページの内容</b><ol><li><a href="#s1">情報を、3つに分ける</a></li><li><a href="#s2">AIサービスで確認する4点</a></li><li><a href="#s3">伏せる・まとめる工夫</a></li><li><a href="#s4">権限と、運用のルール</a></li><li><a href="#s5">てまへらしがお手伝いできること</a></li><li><a href="#s6">進め方</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+<h2 id="s1">情報を、3つに分ける</h2>
+<div class="tbl"><table class="cmp"><thead><tr><th>区分</th><th>例</th><th>扱い</th></tr></thead>
+<tbody>
+<tr><td data-label="区分">入れてよい</td><td data-label="例">公開している情報、サービスの説明、一般的な文章の素材</td><td data-label="扱い">自由に使う</td></tr>
+<tr><td data-label="区分">確認してから入れる</td><td data-label="例">社内の資料、取引先名が入った文書、個人名のない見積の内容</td><td data-label="扱い">サービスの条件を確認し、名前などを伏せてから使う</td></tr>
+<tr><td data-label="区分">入れない</td><td data-label="例">お客様の氏名・住所・電話番号・メールアドレスなどの個人情報、マイナンバー、パスワード、契約書の全文、健康に関わる情報</td><td data-label="扱い">原則として入れない。必要な場合は、取り扱いの条件を決めてから</td></tr>
+</tbody></table>
+</div>
+<p>区分は、会社の状況に合わせて決めます。最初は厳しめに決め、運用しながら見直します。</p>
+<h2 id="s2">AIサービスで確認する4点</h2>
+<p>同じ「AI」でも、サービスやプランによって、入力した情報の扱いは違います。導入前に、公式の説明で次の4点を確認します。</p>
+<ol class="num"><li>入力した内容が、AIの学習に使われるか（使われない設定にできるか）。</li><li>入力した内容が、どれくらいの期間、保存されるか。</li><li>誰が、その内容を見られるか（自社の中の権限、サービス提供会社の担当者）。</li><li>契約の主体と、利用条件（企業向けのプランか、個人向けか）。</li></ol>
+<p>これらの条件は、プランの改定で変わることがあります。導入後も、定期的に確認します。</p>
+<h2 id="s3">伏せる・まとめる工夫</h2>
+<ul class="bul"><li>名前を「A社」「お客様」などに置き換えてから、AIに入れる。</li><li>電話番号・メールアドレスなど、不要な情報は、入れない（削る）。</li><li>個別のお客様の文章をそのまま入れず、要点だけを入れる。</li><li>AIの出力にも個人情報が含まれることがあるため、保存先と共有先に注意する。</li></ul>
+<h2 id="s4">権限と、運用のルール</h2>
+<ul class="bul"><li>AIサービスのアカウントは、会社名義で契約し、退職者のアカウントはすぐに停止する。</li><li>ツールにつながる権限（メール、台帳、ドライブ）は、必要な範囲に絞る。</li><li>AIの利用記録（誰が、いつ、何に使ったか）を、確認できるようにする。</li><li>ルールは、1枚の文書にまとめ、使う人全員で共有する。</li><li>事故（誤って入れてしまった等）が起きたときの、連絡先と手順を決めておく。</li></ul>
+<aside class="warn"><b>個人情報保護法などについて</b><p>個人情報を扱う事業者には、利用目的の特定と公表、安全管理措置、委託先の監督などが求められます。クラウドサービスに個人データを預ける形になる場合もあります。業種や状況により、守るべき内容は変わるため、必要に応じて、専門家や、個人情報保護委員会の資料でご確認ください。</p></aside>
+<section class="help">
+<h2 id="s5">てまへらしがお手伝いできること</h2>
+<p>てまへらしでは、自動化の仕組みをつくる前に、AIに送る情報の範囲と、保存・閲覧の権限を、ご相談して決めます。利用ルールの文書づくりもお手伝いできます。</p>
+<p>詳しくは、<a href="/internal-ai.html">社内のAI活用・小さな自動化</a>をご覧ください。</p>
+</section>
+<h2 id="s6">進め方</h2>
+<ol class="steps">
+<li><b>現状の確認</b><p>AIを使っている場面と、扱っている情報を伺います。</p></li>
+<li><b>設計とご提案</b><p>情報の区分、使うサービス、権限、費用をご提案します。ここまでは無料です。</p></li>
+<li><b>構築とテスト</b><p>ルールに沿って、仕組みと運用を整えます。</p></li>
+<li><b>運用開始と見直し</b><p>使いながら、ルールを見直します。</p></li>
+</ol>
+<h2 id="s7">よくある質問</h2>
+<div class="faq">
+<div class="qa"><p class="q">無料のAIサービスに、お客様の情報を入れても大丈夫ですか？</p><div class="a"><p>お勧めしません。無料のプランは、入力内容の扱いが有料プランと異なる場合があります。個人情報や取引先の情報は入れず、必要な場合は、条件を確認できる企業向けのプランを検討してください。</p>
+</div></div>
+<div class="qa"><p class="q">匿名化すれば、何でも入れていいですか？</p><div class="a"><p>名前を伏せても、状況から個人が特定できる場合があります。特定できないかを確認し、迷うときは、入れない判断をお勧めします。</p>
+</div></div>
+<div class="qa"><p class="q">社員がAIを勝手に使っていないか、心配です。</p><div class="a"><p>禁止するよりも、使ってよい範囲と、使い方のルールを決めて共有するほうが、現実的です。ルールづくりのご相談も承ります。</p>
+</div></div>
+</div>
+<h2>あわせて読みたい</h2>
+<ul class="rel"><li><a href="/internal-ai.html"><small>サービス</small>社内のAI活用・小さな自動化</a></li><li><a href="/line-ai-chat.html"><small>サービス</small>LINE・チャットのAI自動応答</a></li><li><a href="/inquiry-reply.html"><small>サービス</small>問い合わせメール・フォームの返信</a></li><li><a href="/column-ai-first.html"><small>コラム</small>AI活用の最初の一歩</a></li><li><a href="/column-human-check.html"><small>コラム</small>自動で行う範囲と人が確認する範囲</a></li><li><a href="/column-faq-prep.html"><small>コラム</small>AIが答える元のFAQ・資料の整え方</a></li><li><a href="/column-internal-faq.html"><small>コラム</small>社内FAQ検索AIをつくる前に</a></li></ul>
+<div class="author"><p><b>この記事を書いた人</b></p><p>てまへらし代表の益田勇斗です。京都大学大学院に在籍しながら、個人事業主・中小企業向けに、営業・集客、見積・提案、顧客対応などのAI自動化を、相談から導入後の運用まで直接お手伝いしています。</p><a href="/about.html">代表プロフィールを見る</a></div>
+<aside class="cta">
+<p class="cta-h">その「てま」、一緒に減らしませんか。</p>
+<p>相談・提案は無料<br><strong>開発・導入は4万円〜</strong></p>
+<p class="small">通常は税込4万円〜（他社相場の半額以下）。<br>相談・提案は無料です。オンラインでも、訪問でもご相談いただけます。</p>
+<a class="btn" href="/#contact">無料で相談する</a>
+</aside>
+</main>
+<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">営業・集客</p><a href="/sns-automation.html">SNS・ブログ・メルマガの発信</a><a href="/followup-automation.html">追客・口コミ返信</a><a href="/lead-outreach.html">見込み客リサーチと営業連絡</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a></nav><p>© 2026 てまへらし</p></div></div></footer>
+</body></html>
