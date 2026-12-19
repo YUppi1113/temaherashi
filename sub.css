@@ -334,3 +334,15 @@ h2{font-size:22px;margin-top:48px}
 .prm td{font-size:12px;padding:9px 3px;word-break:keep-all}
 .prm tbody th{font-size:12.5px}
 }
+
+/* スマホ表示の崩れ修正 2026-12-19 */
+@media (max-width:760px){
+  header,.hd,.site-header{opacity:1!important;background:#fff!important;backdrop-filter:none!important}
+  header .wrap,.hd .wrap{padding-right:16px!important;gap:10px!important;flex-wrap:wrap!important}
+  footer .ft-l,footer ul{grid-template-columns:1fr!important}
+  footer a{word-break:keep-all;overflow-wrap:anywhere}
+  .reveal,.fade,.inview,[data-reveal]{opacity:1!important;transform:none!important;transition:none!important}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  img,svg{max-width:100%;height:auto}
+  .btn{white-space:normal;text-align:center}
+}
