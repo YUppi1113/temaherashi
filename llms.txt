@@ -1,0 +1,11 @@
+# てまへらし
+> 個人事業主・中小企業向けAI自動化支援。営業・集客、見積・提案、顧客対応の手作業をAIで自動化する仕組みを開発・導入する。相談・提案は無料、開発・導入は4万円〜（税込）。
+
+## サービス
+- [サービス一覧](https://temaherashi.com/service.html): 営業・集客、見積・提案、顧客対応をAIで自動化
+- [料金と進め方](https://temaherashi.com/price.html): 相談・提案は無料、開発・導入は4万円〜
+- [AI活用の最初の一歩](https://temaherashi.com/ai-start.html): 仕事の棚卸しと自動化する順番づくり
+- [代表プロフィール](https://temaherashi.com/about.html): 益田勇斗、京都大学大学院在籍
+
+## コラム
+- [コラム一覧](https://temaherashi.com/column.html): AI自動化の考え方・進め方・注意点
