@@ -1,11 +1,92 @@
 # てまへらし
-> 個人事業主・中小企業向けAI自動化支援。営業・集客、見積・提案、顧客対応の手作業をAIで自動化する仕組みを開発・導入する。相談・提案は無料、開発・導入は4万円〜（税込）。
 
-## サービス
-- [サービス一覧](https://temaherashi.com/service.html): 営業・集客、見積・提案、顧客対応をAIで自動化
-- [料金と進め方](https://temaherashi.com/price.html): 相談・提案は無料、開発・導入は4万円〜
-- [AI活用の最初の一歩](https://temaherashi.com/ai-start.html): 仕事の棚卸しと自動化する順番づくり
-- [代表プロフィール](https://temaherashi.com/about.html): 益田勇斗、京都大学大学院在籍
+> てまへらしは、個人事業主・中小企業向けのAI自動化支援です。営業・集客、見積・提案、顧客対応、社内業務の手作業を、AIが整理・下書き・登録まで行い、金額の確定やお客様への送信は人が確認する仕組みとして開発・導入します。相談・提案は無料、開発・導入は税込4万円〜、保守・点検は希望者のみ月3万円〜（外部ツール利用料は別途）。全国オンライン対応、京都府京都市西京区拠点。代表は益田勇斗（京都大学大学院在籍）。
 
-## コラム
-- [コラム一覧](https://temaherashi.com/column.html): AI自動化の考え方・進め方・注意点
+## 事業概要
+
+- 屋号: てまへらし
+- 代表: 益田勇斗（ますだ ゆうと）。京都大学大学院工学研究科在籍。相談から開発・導入、導入後の運用まで代表が直接対応
+- 対象: 個人事業主・中小企業（業種不問）。AIやITに詳しくない方、ひとつの作業だけ自動化したい方も対象
+- 対応地域: 全国オンライン対応。訪問は場所・日程に応じて相談
+- 所在地: 〒615-8021 京都府京都市西京区桂浅原町239
+- 営業時間: 平日9:00〜19:00、土日休み
+- 連絡先: temaherashi.masuda@gmail.com / 070-4019-2743
+- 公式サイト: https://temaherashi.com/
+- 相談方法: 公式サイトの無料相談フォーム（https://temaherashi.com/#contact）から、30分の無料相談を申し込める
+
+## 料金
+
+- 相談・提案: 無料（30分の相談と改善案の提案まで。申し込みだけで契約や費用は発生しない）
+- 開発・導入: 税込4万円〜。規模の目安は S 4万円／M 8万円／L 16万円／XL 30万円〜。他社相場の半額以下が目安
+- 保守・点検: 希望者のみ。ライト月3万円（月4時間程度）／スタンダード月6万円（月8時間程度）／プラス月10万円〜（月15時間〜）
+- 別途かかる費用: 外部ツール・AIサービスの利用料、ドメイン代、販売手数料など
+- 見積の有効期間: 30日
+- 詳細: [AI自動化支援の料金と進め方](https://temaherashi.com/price.html)
+
+## 進め方
+
+1. 無料相談（30分）: いまの仕事の流れと時間のかかっている作業を聞き、AIで自動化できる仕事と優先順位を整理する
+2. 提案・見積: 仕組みの内容と費用を提案する。ここまで無料
+3. 開発・導入: 納得した場合のみ依頼。必要な機能に絞って開発し、使い方の説明と手順書を付ける
+4. 運用: 保守・点検は希望者のみ。導入後に必要になった時点での申し込みも可能
+
+設計の原則: AIが行うのは整理・下書き・登録までを基本とし、金額や納期の確定、お客様への送信、公開は人が確認してから行う。
+
+## サービス一覧
+
+- [AI自動化支援サービス一覧](https://temaherashi.com/service.html): 営業・集客、見積・提案、顧客対応、社内業務の全体像
+- [中小企業・個人事業主のAI活用、何から始める？](https://temaherashi.com/ai-start.html): 仕事の棚卸しと、自動化する順番づくり
+- [SNS・メルマガ運用の自動化](https://temaherashi.com/sns-automation.html): ネタ出し・下書き・配信の準備まで。公開は人が確認
+- [追客の自動化・LINEステップ配信](https://temaherashi.com/followup-automation.html): 次回連絡日の管理、フォロー文の下書き、口コミ返信案
+- [営業リスト作成と営業連絡の自動化](https://temaherashi.com/lead-outreach.html): 見込み客リサーチから文面下書きまで。法令と規約の範囲で設計
+- [見積書の自動作成（AI）](https://temaherashi.com/estimate-automation.html): 見積依頼の読み取りから、価格表照合、見積書の下書きまで
+- [複雑な見積の自動計算](https://temaherashi.com/estimate-calculation.html): 建築・製造などの条件計算から見積書作成まで
+- [提案書の自動作成・下書き（AI）](https://temaherashi.com/proposal-automation.html): 提案書のたたき台と、返事待ちの管理
+- [LINE・チャットのAI自動応答](https://temaherashi.com/line-ai-chat.html): よくある質問に自動回答し、判断が必要なものは担当者へ引き継ぐ
+- [問い合わせ対応の自動化](https://temaherashi.com/inquiry-reply.html): メール・フォームの仕分けと返信下書き。送信前に人が確認
+- [予約受付・予約管理の自動化](https://temaherashi.com/reservation.html): 受付・変更・リマインド・台帳記録
+- [請求書・領収書のOCR自動入力](https://temaherashi.com/invoice-ocr.html): AI読み取りで転記の手間を減らす
+- [社内業務のAI活用・自動化](https://temaherashi.com/internal-ai.html): 議事録・社内FAQ・集計・引き継ぎ資料
+- [代表プロフィール](https://temaherashi.com/about.html): 益田勇斗の経歴・得意分野・対応範囲
+
+## よくある質問（要約）
+
+- AI導入とAI自動化の違いは？ 「導入」はAIを使える状態にすること、「自動化」は仕事の流れの中でAIが動くようにすること。てまへらしは実際の仕事の流れに組み込むところまで支援する。
+- 何から始めればいいか分からない場合は？ 30分の無料相談で仕事の流れを聞き、自動化できる作業と優先順位を一緒に整理する。ツールが決まっていなくてよい。
+- AIやITに詳しくなくても相談できる？ できる。専門用語を避けて説明し、使い方の説明と手順書を付ける。
+- ひとつの作業だけでも依頼できる？ できる。集客だけ、見積だけなど一箇所から小さく始められる。
+- AIが勝手に見積を決めたり送信したりする？ しない設計にする。金額・納期の確定、送信、公開は人が確認してから行う。
+- AIが間違えることはある？ あるため、確認の入れ方と、答えてよい範囲の設定を設計に含める。
+- 保守は必須？ 必須ではない。希望者のみ月3万円〜。
+- 補助金は使える？ デジタル化・AI導入補助金には支援事業者と登録ツールの前提があり、使える場合と難しい場合がある。詳細はコラム参照。
+
+## コラム（考え方・進め方・注意点）
+
+- [コラム一覧](https://temaherashi.com/column.html)
+- [AI導入とAI自動化の違い](https://temaherashi.com/column-ai-vs-automation.html)
+- [中小企業・個人事業主のAI活用の最初の一歩](https://temaherashi.com/column-ai-first.html)
+- [自動化する仕事の選び方](https://temaherashi.com/column-which-tasks-first.html)
+- [自動で行う範囲と、人が確認する範囲](https://temaherashi.com/column-human-check.html)
+- [AI自動化の費用・相場の考え方](https://temaherashi.com/column-ai-cost.html)
+- [顧客情報をAIに入れるときのルール](https://temaherashi.com/column-data-safety.html)
+- [デジタル化・AI導入補助金は使えるか](https://temaherashi.com/column-subsidy.html)
+- [SNS投稿をAIで続ける仕組み](https://temaherashi.com/column-sns-ai.html)
+- [口コミ返信をAIで下書きするときの注意](https://temaherashi.com/column-review-reply.html)
+- [LINEステップ配信の作り方](https://temaherashi.com/column-line-step.html)
+- [営業メール・フォーム営業と法令・規約](https://temaherashi.com/column-outreach-law.html)
+- [追客のし忘れを防ぐ仕組み](https://temaherashi.com/column-followup.html)
+- [見積書をAIで作る、どこまで任せるか](https://temaherashi.com/column-estimate-ai.html)
+- [見積書の作成ミスを減らす](https://temaherashi.com/column-estimate-check.html)
+- [条件が多い見積の計算ルールの作り方](https://temaherashi.com/column-estimate-rules.html)
+- [提案書のたたき台をAIで作る](https://temaherashi.com/column-proposal-ai.html)
+- [問い合わせ対応にAIを使う始め方](https://temaherashi.com/column-inquiry-ai.html)
+- [AIチャットボット導入の失敗パターン](https://temaherashi.com/column-chatbot-fail.html)
+- [AIが答える元のFAQ・資料の整え方](https://temaherashi.com/column-faq-prep.html)
+- [メール対応の整理術](https://temaherashi.com/column-email-organize.html)
+- [予約管理を整える方法](https://temaherashi.com/column-reservation.html)
+- [LINE公式アカウントで予約を受け付ける](https://temaherashi.com/column-line-reservation.html)
+- [請求書自動化の進め方](https://temaherashi.com/column-invoice.html)
+- [受注転記の自動化](https://temaherashi.com/column-transcription.html)
+- [担当者が辞めても止まらない業務の作り方](https://temaherashi.com/column-handover.html)
+- [議事録AIの選び方](https://temaherashi.com/column-minutes-ai.html)
+- [社内FAQ検索AIをつくる前に](https://temaherashi.com/column-internal-faq.html)
