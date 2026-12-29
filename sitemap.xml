@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://temaherashi.com/</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/service.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/price.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/about.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/ai-start.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/sns-automation.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/followup-automation.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/lead-outreach.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://temaherashi.com/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/service.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/price.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/column.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/about.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/ai-start.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://temaherashi.com/estimate-automation.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/estimate-calculation.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/proposal-automation.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -24,11 +21,7 @@
 <url><loc>https://temaherashi.com/column-ai-cost.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-data-safety.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-subsidy.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column-sns-ai.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column-review-reply.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column-line-step.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column-outreach-law.html</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://temaherashi.com/column-followup.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://temaherashi.com/column-outreach-law.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://temaherashi.com/column-estimate-ai.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-estimate-check.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-estimate-rules.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -44,4 +37,7 @@
 <url><loc>https://temaherashi.com/column-handover.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-minutes-ai.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://temaherashi.com/column-internal-faq.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://temaherashi.com/b2b-sales-automation.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/column-form-sales-start.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://temaherashi.com/column-b2b-sales-message.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
