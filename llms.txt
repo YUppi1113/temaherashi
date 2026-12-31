@@ -90,3 +90,5 @@
 - [担当者が辞めても止まらない業務の作り方](https://temaherashi.com/column-handover.html)
 - [議事録AIの選び方](https://temaherashi.com/column-minutes-ai.html)
 - [社内FAQ検索AIをつくる前に](https://temaherashi.com/column-internal-faq.html)
+- [プライバシーポリシー](https://temaherashi.com/privacy.html): 個人情報とGoogleユーザーデータの取り扱い
+- [利用規約](https://temaherashi.com/terms.html): サービスの利用条件
