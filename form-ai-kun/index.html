@@ -125,10 +125,9 @@ svg{flex:none}
 .visual{background:#fff;border:1.5px solid var(--blue);box-shadow:0 26px 60px rgba(20,26,51,.17);padding:0;overflow:hidden}
 .visual img{display:block;width:100%;height:auto}
 .visual{position:relative;container-type:inline-size}
-.visual__say{position:absolute;left:11.5%;top:2.2%;margin:0;padding:.42em .85em;background:#fff;border:max(1.5px,.3cqw) solid var(--blue);border-radius:2em;color:var(--navy);font-weight:700;font-size:max(11px,2.5cqw);line-height:1.5;white-space:nowrap}
+.visual__say{position:absolute;right:64%;top:6.5%;margin:0;padding:.42em .85em;background:#fff;border:max(1.5px,.3cqw) solid var(--blue);border-radius:2em;color:var(--navy);font-weight:700;font-size:max(11px,2.5cqw);line-height:1.5;white-space:nowrap}
 .visual__say::after{content:"";position:absolute;right:1.1em;bottom:-.42em;width:.55em;height:.55em;background:#fff;border-right:max(1.5px,.3cqw) solid var(--blue);border-bottom:max(1.5px,.3cqw) solid var(--blue);transform:skew(12deg,12deg) rotate(45deg)}
-@container (max-width:480px){.visual__say{left:4.5%}}
-@container (max-width:320px){.visual__say{left:2%;font-size:10px}}
+@container (max-width:320px){.visual__say{font-size:10px}}
 
 /* 送信ログ（画面イメージ） */
 .console{background:#fff;border:1.5px solid var(--blue);box-shadow:0 26px 60px rgba(20,26,51,.17)}
@@ -1459,8 +1458,8 @@ html{scroll-padding-top:128px}
 
       <div class="hero__side">
         <div class="visual">
-          <img src="hero.webp" width="1536" height="890" decoding="async" fetchpriority="high"
-             alt="概念図：会社の送り先リストを受け取ったフォームAIくんが、相手に合わせた内容を各社の問い合わせフォームへ送り、返信を振り分けて担当者に届ける流れ">
+          <img src="hero.webp" width="1536" height="1024" decoding="async" fetchpriority="high"
+             alt="概念図：画面の上から顔を出したフォームAIくんが、相手企業を調べて、工場・飲食店・物流倉庫の問い合わせフォームへ営業文を送り、返信が担当者のパソコンに届く流れ">
           <p class="visual__say">ぼくに任せて！</p>
         </div>
       </div>
