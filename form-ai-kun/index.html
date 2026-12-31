@@ -1116,20 +1116,20 @@ th .fai.th-face{display:inline-block;width:36px;height:31px;vertical-align:middl
   .flow li > span:not(.ic){align-self:start}
 }
 
-/* ===== てまへらし ⇄ フォームAIくん の切り替え（両ページ共通） ===== */
-.tmsw{background:#141A33;view-transition-name:tmsw}
-.tmsw__in{display:flex;align-items:flex-end;gap:4px;height:40px}
-.tmsw__a{display:flex;align-items:center;gap:8px;height:34px;padding:0 18px;background:rgba(255,255,255,.1);color:#fff;font-size:13.5px;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background .2s}
-.tmsw__a:hover{background:rgba(255,255,255,.22);color:#fff}
-.tmsw .tmsw__a b{font-weight:700;color:inherit}
-.tmsw .tmsw__a small{font-size:11.5px;opacity:.72;color:inherit}
-.tmsw__a[aria-current=page]{background:#fff;color:#0000FF;box-shadow:inset 0 3px 0 #0000FF}
-.tmsw .tmsw__a[aria-current=page] small{color:#4B5470;opacity:1}
-.tmsw__a:focus-visible{outline:3px solid #FFEE4D;outline-offset:-3px}
-.tmsw__ic{width:18px;height:18px;flex:none}
-.tmsw__ic.is-face{width:22px;height:19px}
-@media(max-width:600px){.tmsw__in{padding-inline:10px!important}.tmsw__a{flex:1;justify-content:center;gap:6px;padding:0 6px;font-size:13px}.tmsw__a small{display:none}}
-@media print{.tmsw{display:none}}
+/* ===== 行き来の移動バナー（てまへらし ⇄ フォームAIくん） ===== */
+.xbn{display:flex;justify-content:center;align-items:center;gap:14px;height:46px;box-sizing:border-box;padding:0 16px;background:#0000FF;color:#fff;font-family:inherit;line-height:1.35;text-decoration:none;white-space:nowrap;view-transition-name:xbn;transition:background-color .2s}
+.xbn:hover{background:#0000C4;color:#fff}
+.xbn:focus-visible{outline:3px solid #FFEE4A;outline-offset:-5px}
+.xbn .xbn__mk{display:flex;align-items:center;justify-content:center;width:36px;height:34px;flex:none;background:#fff}
+.xbn .xbn__mk svg{display:block;width:29px;height:25px;margin:0}
+.xbn .xbn__tx{display:flex;align-items:baseline;gap:12px;min-width:0}
+.xbn .xbn__tx small{font-size:13px;font-weight:700;color:#fff}
+.xbn .xbn__tx b{font-size:17px;font-weight:700;color:#FFEE4A}
+.xbn .xbn__go{display:flex;align-items:center;gap:7px;height:30px;padding:0 14px;flex:none;background:#fff;color:#0000FF;font-size:12.5px;font-weight:700}
+.xbn .xbn__go::after{content:"";border-left:7px solid currentColor;border-block:4.5px solid transparent}
+@media(max-width:600px){.xbn{justify-content:flex-start;gap:10px;padding:0 12px}.xbn .xbn__tx{flex-direction:column;align-items:flex-start;gap:0;margin-right:auto}.xbn .xbn__tx small{font-size:10.5px}.xbn .xbn__tx b{font-size:14.5px}.xbn .xbn__go{padding:0 10px;font-size:11.5px}}
+@media(max-width:350px){.xbn{gap:8px;padding:0 8px}.xbn .xbn__tx small{font-size:9.5px}.xbn .xbn__go{padding:0 8px;gap:5px}}
+@media print{.xbn{display:none}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 
 /* ===== 本体サイト（temaherashi.com）と同じ「私について」「無料相談」 ===== */
@@ -1336,8 +1336,10 @@ th .fai.th-face{display:inline-block;width:36px;height:31px;vertical-align:middl
 .m-fbox{scroll-margin-top:120px}
 @media(max-width:700px){.m-pj-ic .fai{width:50px;height:44px}}
 
-html{scroll-padding-top:122px}
-@media(max-width:920px){.hd__in{height:60px}html{scroll-padding-top:108px}.nav{max-height:calc(100vh - 101px);max-height:calc(100dvh - 101px);overflow-y:auto;overscroll-behavior:contain}}
+html{scroll-padding-top:128px}
+@media(max-width:920px){.hd__in{height:60px}html{scroll-padding-top:114px}.nav{max-height:calc(100vh - 107px);max-height:calc(100dvh - 107px);overflow-y:auto;overscroll-behavior:contain}}
+.ft__tm{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);max-width:560px;margin-inline:auto}
+.ft__tm span{color:var(--mute)}
 .tmband{padding:8px 0 64px}
 .tmband__box{border:2px solid var(--b);background:#fff;padding:clamp(24px,3.4vw,44px) clamp(18px,3.6vw,48px);text-align:center;box-shadow:var(--sh)}
 .tmband .tmband__logo{margin:0 auto 16px;height:32px}
@@ -1416,12 +1418,7 @@ html{scroll-padding-top:122px}
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="hd">
-  <div class="tmsw">
-    <nav class="wrap tmsw__in" aria-label="ページの切り替え">
-      <a class="tmsw__a" href="https://temaherashi.com/"><svg class="tmsw__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.2 12 4l9 7.2V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg><b>てまへらし</b><small>トップ・業務の自動化</small></a>
-      <a class="tmsw__a" href="#top" aria-current="page"><svg class="fai tmsw__ic is-face" aria-hidden="true"><use href="#fai-face"/></svg><b>フォームAIくん</b><small>フォーム営業の代行</small></a>
-    </nav>
-  </div>
+  <a class="xbn" href="https://temaherashi.com/"><span class="xbn__mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11.2 12 4l9 7.2V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="#0000FF"/></svg></span><span class="xbn__tx"><small>営業・見積・顧客対応の自動化は</small><b>てまへらし</b></span><span class="xbn__go">トップへ</span></a>
   <div class="wrap hd__in">
     <a class="logo" href="#top" aria-label="フォームAIくん トップへ"><svg class="fai logo__face" aria-hidden="true"><use href="#fai-face"/></svg><span class="logo__txt"><span class="logo__name">フォームAIくん</span><span class="logo__by">by <span class="logo__box">てまへらし。</span></span></span></a>
     <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
@@ -2191,13 +2188,18 @@ html{scroll-padding-top:122px}
   <div class="wrap">
     <span class="logo"><svg class="fai logo__face" aria-hidden="true"><use href="#fai-face"/></svg><span class="logo__txt"><span class="logo__name">フォームAIくん</span><span class="logo__by">by <span class="logo__box">てまへらし。</span></span></span></span>
     <p class="ft__tag">AIで、日々に余白を。</p>
-    <nav class="ft__links" aria-label="フッター">
-      <a href="https://temaherashi.com/">てまへらしトップ</a>
+    <nav class="ft__links" aria-label="フォームAIくん">
+      <a href="#price">料金</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">無料相談</a>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <nav class="ft__links ft__tm" aria-label="てまへらし">
+      <span>てまへらし</span>
+      <a href="https://temaherashi.com/">トップ</a>
       <a href="https://temaherashi.com/service.html">できること</a>
       <a href="https://temaherashi.com/column.html">コラム</a>
-      <a href="#price">料金</a>
-      <a href="#contact">無料相談</a>
-      <button type="button" class="linkbtn" data-privacy style="font-size:13px">個人情報の取り扱い</button>
     </nav>
     <p class="ft__copy">© 2026 てまへらし</p>
   </div>
@@ -2244,6 +2246,7 @@ html{scroll-padding-top:122px}
     <p>利用目的の通知、開示、訂正、利用停止、削除などのご依頼と、苦情のお申し出は、temaherashi.masuda@gmail.com で受け付けます。ご本人であることを確認して対応します。</p>
     <h3>事業者</h3>
     <p>てまへらし（代表　益田 勇斗）<br>住所は、ご請求があれば遅滞なくお知らせします。</p>
+    <p>詳しくは<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>をご覧ください。</p>
   </div>
 </dialog>
 
