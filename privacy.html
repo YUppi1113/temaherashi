@@ -1,106 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
+<html lang="ja">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>てまへらし｜プライバシーポリシー</title>
-<meta content="てまへらしのプライバシーポリシー。お問い合わせ情報と、営業AIのメール連携で扱うGoogleユーザーデータのアクセス・利用・保存・共有について説明します。" name="description">
-<link href="https://temaherashi.com/privacy.html" rel="canonical">
-<meta content="website" property="og:type">
-<meta content="てまへらし" property="og:site_name">
-<meta content="ja_JP" property="og:locale">
-<meta content="https://temaherashi.com/privacy.html" property="og:url">
-<meta content="てまへらし｜プライバシーポリシー" property="og:title">
-<meta content="お問い合わせ情報と、営業AIのメール連携で扱うGoogleユーザーデータの取り扱いについて説明します。" property="og:description">
-<meta content="https://temaherashi.com/og.png?v=20261229a" property="og:image">
-<meta content="summary_large_image" name="twitter:card">
-<meta content="#0000FF" name="theme-color">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&amp;display=swap">
-<link rel="stylesheet" href="sub.css?v=20261219b">
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://temaherashi.com/"}, {"@type": "ListItem", "position": 2, "name": "プライバシーポリシー", "item": "https://temaherashi.com/privacy.html"}]}
-</script>
-<script src="sub.js?v=20261219" defer></script>
-</head><body>
-<div class="bar0" aria-hidden="true"></div>
-<header class="hd"><div class="wrap"><a class="logo" href="/"><img src="logo.svg" alt="てまへらし。" width="118" height="34"></a><nav><a href="/service.html">サービス</a><a href="/price.html">料金</a><a href="/column.html">コラム</a><a class="hbtn" href="/#contact">無料相談</a></nav></div></header>
-<main class="wrap">
-<p class="crumb"><a href="/">トップ</a><span>›</span>プライバシーポリシー</p>
-<div class="ph"><p class="tags"><span class="tag">個人情報の取り扱い</span></p>
-<h1>プライバシーポリシー</h1></div>
-<p>てまへらし（代表：益田勇斗。以下「当方」といいます）は、当方が提供するAI自動化支援サービスおよび営業代行サービス「営業AI」（以下「本サービス」といいます）における個人情報とGoogleユーザーデータの取り扱いについて、次のとおり定めます。</p>
-<p>制定日：2026年12月31日</p>
-
-<h2>1. 事業者情報</h2>
-<p>屋号：てまへらし<br>
-代表：益田勇斗<br>
-所在地：京都府京都市西京区桂浅原町239<br>
-メール：temaherashi.masuda@gmail.com<br>
-電話：070-4019-2743</p>
-
-<h2>2. お問い合わせ・ご相談で取得する情報</h2>
-<p>本サイトのお申し込みフォームやメールでご相談いただく際、氏名、会社名・屋号、メールアドレス、電話番号、ご相談内容、相談方法、希望日時を取得します。これらは、ご相談への対応、日程調整、提案の作成のために使用します。</p>
-<p>お申し込みの受付にはGoogle Apps Scriptを利用し、フォームの内容、受付番号、受付日時をGoogleのサービス上で処理します。担当者への通知と、ご入力のメールアドレスへの申込内容の控えは、担当者のGmailから自動でお送りします。これらの情報は担当者のメールと、担当者のGoogleアカウント内のスプレッドシートで管理します。</p>
-<p>本サイトは広告目的のアクセス解析や追跡用Cookieを使用しません。</p>
-
-<h2>3. 営業AIのメール連携で扱うGoogleユーザーデータ</h2>
-<p>営業AIでは、お客様がご用意くださる営業専用メールアドレス（以下「営業用BOX」といいます）に届く自動受付メール等の中から、人からの返信を取りこぼさずお客様へお届けするため、お客様の同意のもと、Googleアカウントとの連携（OAuth）を行います。連携は次の2つに分け、権限を最小限にしています。</p>
-<ul>
-<li><b>営業用BOX：読み取りのみ</b>（スコープ <code>https://www.googleapis.com/auth/gmail.readonly</code>）。新着メールを取得し、自動受付・不在通知・配信エラー等の自動通知と、人からの返信・要確認・配信停止のご依頼とを仕分けするために使います。営業用BOX内のメールを削除・アーカイブ・既読化することはありません。</li>
-<li><b>メインBOX：投入のみ</b>（スコープ <code>https://www.googleapis.com/auth/gmail.insert</code>）。人からの返信等を、お客様が普段お使いのメインの受信トレイへ、元の差出人・件名・本文・添付のままコピーして入れるためだけに使います。メインBOXの中身を当方が読むことはありません。</li>
-<li><b>アカウント確認</b>（スコープ <code>openid</code>、<code>email</code>）。同意したアカウントが、事前にご指定いただいたアドレスと一致するかを確認するために使います。</li>
-</ul>
-<p>メールアカウントのパスワードをお預かりすることはありません。返信文の作成・送信は当方では行わず、お客様がメインの受信トレイから直接行っていただきます。</p>
-
-<h2>4. Googleユーザーデータの利用目的</h2>
-<p>取得したGoogleユーザーデータは、次の目的にのみ使用します。</p>
-<ul>
-<li>営業用BOXに届いたメールの仕分け（自動通知と人からの返信等の判別）</li>
-<li>人からの返信等のメインBOXへのコピー</li>
-<li>配信停止のご依頼があった企業の送信対象外への登録</li>
-<li>仕分け・コピーの記録、連携切れや失敗の検知とお客様への通知</li>
-<li>送信記録・初回返信記録との突合など、本サービスの提供と運用管理</li>
-</ul>
-<p>仕分けは決定的なルールを基本とします。明確な自動通知や人からの返信はルールだけで判定します。ルールで判断できないメール、および自動受付の定型と人の言葉が競合する境界ケースに限り、分類判定のため、差出人、件名、本文の抜粋（上限2,000字）と判定に必要なヘッダー情報をOpenAI API（GPT-6 Luna）へ送信します。添付ファイルは送信しません。送信した本文抜粋を当方のシステムへ保存することはありません。OpenAI側での取り扱いについては、API利用条件・データポリシーを確認し、モデルの学習に使われない前提で運用します。その前提が確認できない場合は、このAI判定を行いません。AI判定に失敗した場合は「要確認」として扱います。Googleユーザーデータを、広告、信用調査、AIモデルの学習・改善、その他上記以外の目的に使用することはありません。</p>
-<p>当方のGoogle APIから受け取った情報の使用および第三者への移転は、Limited Use要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>に準拠します。（Temaherashi's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.）</p>
-
-<h2>5. 保存する情報と保存しない情報</h2>
-<p>メール本文、生のメールデータ（MIME）、添付ファイルは、当方のシステムへ保存しません。仕分けとコピーの処理中のみ一時的に扱い、処理が終われば保持しません。</p>
-<p>運用記録として保存するのは、次のメタデータです。</p>
-<ul>
-<li>受信日時、差出人アドレス、件名</li>
-<li>仕分けの分類と判定理由コード、コピーの成否</li>
-<li>見込み客との突合結果、配信停止の記録</li>
-<li>連携状態、最終取得時刻、エラー情報</li>
-</ul>
-<p>OAuthのrefresh tokenは暗号化して保存し、平文で保存・表示することはありません。記録はお客様ごとに分離して管理し、他社と混ざることはありません。</p>
-
-<h2>6. 保持期間と削除</h2>
-<p>上記の運用記録は、契約終了後180日を目安に削除します。お客様から削除のご請求があった場合は、法令上保存が必要なものを除き、速やかに削除します。</p>
-<p>連携はいつでも解除できます。解除すると、当方が保存しているトークンを削除し、Google側の許可の失効を行います。解除後は営業用BOXの取得とメインBOXへのコピーを停止します。お客様ご自身でも、Googleアカウントのサードパーティアクセス設定からいつでも許可を取り消せます。</p>
-
-<h2>7. 第三者への提供・共有</h2>
-<p>個人情報およびGoogleユーザーデータを、第三者へ販売・提供することはありません。次の場合を除き、第三者と共有しません。</p>
-<ul>
-<li>お客様の同意がある場合</li>
-<li>本サービスの提供に必要な範囲で、サーバー等のインフラ事業者を利用する場合（データの処理場所として利用するもので、事業者が内容を利用することはありません）</li>
-<li>上記4の境界ケースの分類判定のため、OpenAI APIへ差出人・件名・本文抜粋を送信する場合</li>
-<li>法令に基づく場合</li>
-</ul>
-<p>コピー先は、初期設定時にご指定いただいたお客様のメインのメールアドレスのみです。</p>
-
-<h2>8. 安全管理</h2>
-<p>通信は暗号化し、トークンは暗号化して保存します。管理画面へのアクセスは認証で保護し、操作は監査ログへ記録します。連携権限は読み取りと投入に分けて最小限とし、パスワードをお預かりしません。</p>
-
-<h2>9. 開示・訂正・削除等のご請求</h2>
-<p>当方が保有する個人情報の開示、訂正、削除、利用停止をご希望の場合は、下記の連絡先までお知らせください。ご本人であることを確認のうえ、合理的な範囲で速やかに対応します。</p>
-
-<h2>10. 本ポリシーの変更</h2>
-<p>本ポリシーを変更する場合は、本ページへ掲載してお知らせします。重要な変更については、掲載に加えてお客様へ個別にご連絡します。</p>
-
-<h2>11. お問い合わせ先</h2>
-<p>てまへらし（代表：益田勇斗）<br>
-メール：temaherashi.masuda@gmail.com<br>
-電話：070-4019-2743</p>
-</main>
-<footer><div class="wrap"><div class="fgrid"><div class="fcol"><p class="fh">BtoB営業</p><a href="/b2b-sales-automation.html#form">問い合わせフォーム営業</a><a href="/b2b-sales-automation.html#email">メール営業</a><a href="/b2b-sales-automation.html#instagram">インスタDM営業</a></div><div class="fcol"><p class="fh">見積・提案</p><a href="/estimate-automation.html">見積書の自動作成</a><a href="/estimate-calculation.html">条件が多い見積の自動計算</a><a href="/proposal-automation.html">提案書と返事待ちの管理</a></div><div class="fcol"><p class="fh">顧客対応</p><a href="/line-ai-chat.html">LINE・チャットのAI自動応答</a><a href="/inquiry-reply.html">問い合わせメール・フォームの返信</a><a href="/reservation.html">予約の受付と管理</a></div><div class="fcol"><p class="fh">社内業務</p><a href="/invoice-ocr.html">請求書・領収書の読み取り</a><a href="/internal-ai.html">社内のAI活用・小さな自動化</a></div><div class="fcol"><p class="fh">はじめに</p><a href="/ai-start.html">AIで何ができるか分からない方へ</a><a href="/price.html">料金と進め方</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a></div></div><div class="fbase"><nav><a href="/">トップページ</a><a href="/service.html">サービス一覧</a><a href="/price.html">料金</a><a href="/column.html">コラム一覧</a><a href="/about.html">代表プロフィール</a><a href="/#contact">無料相談</a><a href="/privacy.html">プライバシーポリシー</a><a href="/terms.html">利用規約</a></nav><p>© 2026 てまへらし</p></div></div></footer>
-</body></html>
+<title>プライバシーポリシーは移転しました｜フォームAIくん</title>
+<meta http-equiv="refresh" content="0; url=/form-ai-kun/privacy.html">
+<link rel="canonical" href="https://temaherashi.com/form-ai-kun/privacy.html">
+</head>
+<body>
+<p>フォームAIくんのプライバシーポリシーは、<a href="/form-ai-kun/privacy.html">https://temaherashi.com/form-ai-kun/privacy.html</a> に移りました。</p>
+</body>
+</html>

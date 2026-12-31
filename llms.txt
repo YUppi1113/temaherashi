@@ -38,6 +38,8 @@
 - [AI自動化支援サービス一覧](https://temaherashi.com/service.html): BtoB営業、見積・提案、顧客対応、社内業務の全体像
 - [中小企業・個人事業主のAI活用、何から始める？](https://temaherashi.com/ai-start.html): 仕事の棚卸しと、自動化する順番づくり
 - [フォームAIくん（お問い合わせフォーム営業の代行）](https://temaherashi.com/form-ai-kun/): 自社開発のAIで相手企業のサイトを読んで一社ずつ文面を調整し、問い合わせフォームから送る代行サービス。BtoB向け
+- [フォームAIくんの利用規約](https://temaherashi.com/form-ai-kun/terms.html): フォームAIくんの料金・契約期間などの利用条件
+- [フォームAIくんのプライバシーポリシー](https://temaherashi.com/form-ai-kun/privacy.html): 個人情報と、メール連携で扱うGoogleユーザーデータの取り扱い
 - [BtoB営業のAI自動化](https://temaherashi.com/b2b-sales-automation.html): 見込み客リストに沿って、AIが個別の営業文を生成し、問い合わせフォーム営業（おすすめ）・メール営業・インスタDM営業で送信。toC向けの集客・宣伝は対象外。法令と規約の範囲で設計
 - [見積書の自動作成（AI）](https://temaherashi.com/estimate-automation.html): 見積依頼の読み取りから、価格表照合、見積書の下書きまで
 - [複雑な見積の自動計算](https://temaherashi.com/estimate-calculation.html): 建築・製造などの条件計算から見積書作成まで
@@ -92,5 +94,3 @@
 - [担当者が辞めても止まらない業務の作り方](https://temaherashi.com/column-handover.html)
 - [議事録AIの選び方](https://temaherashi.com/column-minutes-ai.html)
 - [社内FAQ検索AIをつくる前に](https://temaherashi.com/column-internal-faq.html)
-- [プライバシーポリシー](https://temaherashi.com/privacy.html): 個人情報とGoogleユーザーデータの取り扱い
-- [利用規約](https://temaherashi.com/terms.html): サービスの利用条件
