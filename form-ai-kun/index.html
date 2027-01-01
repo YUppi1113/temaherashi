@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>フォームAIくん｜お問い合わせフォーム営業、丸ごと代行（by てまへらし。）</title>
-<meta name="description" content="お問い合わせフォーム営業、丸ごと代行。てまへらし開発のBtoBフォーム営業特化AI「フォームAIくん」が、お客様のフォーム営業を完全代行します。成果報酬型（アポ獲得1件10,000円・税込）か、サブスク型（月額19,800円〜・税込）を選べます。">
+<meta name="description" content="お問い合わせフォーム営業、丸ごと代行。てまへらし開発のBtoBフォーム営業特化AI「フォームAIくん」が、お客様のフォーム営業を完全代行します。成果報酬型（アポ獲得1件15,000円・税込）か、サブスク型（月額29,800円〜・税込）を選べます。">
 <link rel="canonical" href="https://temaherashi.com/form-ai-kun/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="てまへらし">
@@ -37,13 +37,13 @@
   "areaServed": "JP",
   "provider": {"@type": "Organization", "name": "てまへらし", "url": "https://temaherashi.com/", "email": "temaherashi.masuda@gmail.com"},
   "offers": [
-    {"@type": "Offer", "name": "成果報酬型（アポ獲得1件）", "price": "10000", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 4,000件/月", "price": "19800", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 8,000件/月", "price": "34800", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 12,000件/月", "price": "49800", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 16,000件/月", "price": "64800", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 20,000件/月", "price": "79800", "priceCurrency": "JPY"},
-    {"@type": "Offer", "name": "サブスク型 30,000件/月", "price": "109800", "priceCurrency": "JPY"}
+    {"@type": "Offer", "name": "成果報酬型（アポ獲得1件）", "price": "15000", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 5,000件/月", "price": "29800", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 10,000件/月", "price": "49800", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 15,000件/月", "price": "69800", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 20,000件/月", "price": "89800", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 25,000件/月", "price": "109800", "priceCurrency": "JPY"},
+    {"@type": "Offer", "name": "サブスク型 30,000件/月", "price": "129800", "priceCurrency": "JPY"}
   ]
 }
 </script>
@@ -125,9 +125,10 @@ svg{flex:none}
 .visual{background:#fff;border:1.5px solid var(--blue);box-shadow:0 26px 60px rgba(20,26,51,.17);padding:0;overflow:hidden}
 .visual img{display:block;width:100%;height:auto}
 .visual{position:relative;container-type:inline-size}
-.visual__say{position:absolute;right:64%;top:6.5%;margin:0;padding:.42em .85em;background:#fff;border:max(1.5px,.3cqw) solid var(--blue);border-radius:2em;color:var(--navy);font-weight:700;font-size:max(11px,2.5cqw);line-height:1.5;white-space:nowrap}
+.visual__say{position:absolute;right:64%;top:6.5%;margin:0;padding:.42em .85em;background:#fff;border:max(1.5px,.3cqw) solid var(--blue);border-radius:2em;color:var(--navy);font-weight:700;font-size:max(11px,2.5cqw);line-height:1.5;white-space:nowrap;text-align:center}
 .visual__say::after{content:"";position:absolute;right:1.1em;bottom:-.42em;width:.55em;height:.55em;background:#fff;border-right:max(1.5px,.3cqw) solid var(--blue);border-bottom:max(1.5px,.3cqw) solid var(--blue);transform:skew(12deg,12deg) rotate(45deg)}
-@container (max-width:320px){.visual__say{font-size:10px}}
+@container (max-width:440px){.visual__say{font-size:10px;line-height:1.4;padding:.3em .6em}}
+@container (max-width:320px){.visual__say{font-size:9px}}
 
 /* 送信ログ（画面イメージ） */
 .console{background:#fff;border:1.5px solid var(--blue);box-shadow:0 26px 60px rgba(20,26,51,.17)}
@@ -290,14 +291,17 @@ svg{flex:none}
 #plans{margin-bottom:4px}
 #plans tbody td:nth-child(2){background:linear-gradient(var(--blue-soft),var(--blue-soft)) 0 50%/var(--w) calc(100% - 14px) no-repeat;font-weight:700}
 #plans tbody th{white-space:nowrap}
-#plans tbody tr:nth-child(1){--w:13.33%}
-#plans tbody tr:nth-child(2){--w:26.67%}
-#plans tbody tr:nth-child(3){--w:40%}
-#plans tbody tr:nth-child(4){--w:53.33%}
-#plans tbody tr:nth-child(5){--w:66.67%}
+#plans tbody tr:nth-child(1){--w:16.67%}
+#plans tbody tr:nth-child(2){--w:33.33%}
+#plans tbody tr:nth-child(3){--w:50%}
+#plans tbody tr:nth-child(4){--w:66.67%}
+#plans tbody tr:nth-child(5){--w:83.33%}
 #plans tbody tr:nth-child(6){--w:100%}
 #plans tbody tr:last-child td:last-child{background:var(--blue);color:#fff;font-weight:700}
 .eg__zero.eg__zero--end{margin:auto 0 12px}
+.eg__zero.eg__sum{align-items:baseline;gap:4px 8px;margin:18px 0 0;padding:12px 14px;font-size:clamp(16px,1.7vw,19px);line-height:1.6;background:var(--blue-pale);border:1.5px solid var(--blue);color:var(--navy)}
+.eg__zero.eg__sum b{font-size:1.25em;line-height:1;margin:0 2px;color:var(--blue)}
+.eg__sum > span:last-child{color:var(--blue);white-space:nowrap;font-size:1.12em;background:linear-gradient(transparent 64%,var(--yellow) 64%)}
 .eg__zero > span{word-break:auto-phrase}
 
 /* 仕組みのフローチャート */
@@ -435,7 +439,7 @@ svg{flex:none}
   .cmp{min-width:480px}
   .cmp thead th:first-child{width:100px}
 }
-@media (min-width:921px) and (max-width:1040px){.nav{gap:14px}}
+@media (min-width:1024px) and (max-width:1199px){.nav{gap:14px}}
 
 /* 05 料金 */
 .types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
@@ -473,6 +477,11 @@ svg{flex:none}
 .type__name{margin:0;font-size:19px;line-height:1.4}
 .type__price{margin:0;font-family:var(--en);font-weight:700;font-size:32px;line-height:1.3;white-space:nowrap}
 .type__price span{font-family:var(--ja);font-size:15px}
+.cmp__half{display:block;width:max-content;max-width:100%;margin-top:6px;padding:0 .7em;background:#fff6a3;border-radius:2em;color:var(--blue);font-weight:700;font-size:.9em;line-height:1.6;white-space:nowrap}
+@media (max-width:600px){.cmp__half{font-size:.9em;padding:0 .4em}}
+@media (min-width:900px){.tbl.cmp .cmp__half{display:inline-block;margin:0 0 0 8px;vertical-align:middle}}
+.type__price .type__half,.type__price .type__vs{display:block;width:max-content;margin:4px 0 0 auto;padding:0 .8em;background:var(--yellow);border-radius:2em;color:var(--blue);font-family:var(--ja);font-size:15px;font-weight:700;line-height:1.5}
+@media (max-width:600px){.type__price .type__half,.type__price .type__vs{font-size:13.5px}}
 .type__body{padding:20px 22px 8px;font-size:14.5px}
 .type__tag{display:inline-block;border:1.5px solid var(--blue);color:var(--blue);font-weight:700;font-size:12px;line-height:1.5;padding:2px 10px;margin-bottom:12px}
 .dots{list-style:none;margin:0 0 14px;padding:0;color:var(--sub);font-size:14px}
@@ -557,6 +566,22 @@ svg{flex:none}
 .sim details table{margin-top:8px}
 .sim details .tbl th,.sim details .tbl td{padding:4px 10px}
 
+/* 料金の比較例 */
+.h3.cx__h{justify-content:center;margin:32px 0 10px;font-size:17px}
+.cx ~ .notes:not(.fine *){text-align:center}
+.cx{width:100%;max-width:760px;margin:0 auto;table-layout:fixed;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.5}
+.cx th,.cx td{border:1px solid var(--line);padding:6px 10px;text-align:center}
+.cx thead td{border:0;width:38%}
+.cx thead th{background:var(--blue);color:#fff;border-color:var(--blue);padding:4px 10px}
+.cx tbody th{text-align:left;background:#fafbff;font-size:13px}
+.cx th small{display:block;font-weight:400;font-size:11px;color:var(--sub)}
+.cx td{font-weight:700;font-variant-numeric:tabular-nums}
+.cx td.is-win{background:var(--blue-pale);color:var(--blue)}
+.cx .cx__res td{background:var(--yellow)}
+.cx__res span{display:block;font-size:12.5px;white-space:nowrap}
+.cx + .eg__zero.eg__sum{max-width:760px;margin:10px auto 0;padding:8px 12px;font-size:15px}
+@media (max-width:560px){.cx{font-size:13px}.cx th,.cx td{padding:6px 5px}.cx tbody th{font-size:12px}}
+
 /* 料金の細かい条件（畳んで表示） */
 .fine{margin-top:8px;font-size:13px;color:var(--mute)}
 .types + .fine,.types ~ .fine:first-of-type{margin-top:20px}
@@ -594,7 +619,7 @@ svg{flex:none}
 .scope .scope__tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .scope__tiles li{display:flex;align-items:center;gap:10px;padding:10px;background:var(--pale);font-size:13.5px}
 .scope__tiles li > i{width:38px;height:38px;background:#fff}
-.scope__tiles li:last-child{grid-column:1 / -1}
+
 @media (max-width:760px){.scope{gap:20px}}
 @media (max-width:420px){.scope .scope__tiles{grid-template-columns:minmax(0,1fr)}}
 /* サービス範囲をコンパクトに */
@@ -772,7 +797,7 @@ dialog::backdrop{background:rgba(10,14,40,.55)}
   .lane:not(.lane--you) .steps{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
   .sim{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:920px){
+@media (max-width:1023px){
   .menu{display:inline-flex}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:2px solid var(--blue);padding:6px 24px 20px;box-shadow:0 18px 30px rgba(20,26,51,.12)}
   .nav.is-open{display:flex}
@@ -1064,7 +1089,18 @@ dialog::backdrop{background:rgba(10,14,40,.55)}
 .meet__fig{margin:0;padding:6px 6px 12px;text-align:center;background:var(--blue-pale);border:1.5px solid var(--blue-line);border-radius:24px}
 .meet__fig figcaption{color:var(--blue);font-weight:700;font-size:16px;line-height:1.4}
 .meet__fig small{display:block;color:var(--mute);font-size:11px}
-.meet .lead{margin:0;max-width:none}
+.meet__hit{margin-bottom:18px;max-width:none;text-align:center}
+@media (min-width:761px){.meet{grid-template-columns:auto minmax(0,640px);justify-content:center}}
+.meet__hit .lead__hit{margin:0}
+.bubble.meet__bubble{display:block;justify-self:start;width:100%;max-width:640px;padding:16px 22px;font-size:15px;word-break:auto-phrase}
+.bubble.meet__bubble::after{bottom:auto;top:calc(50% - 6px)}
+.meet__ttl{margin:0 0 6px;color:var(--blue);font-size:17px}
+.meet__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px}
+.meet__list li{position:relative;padding-left:16px}
+.meet__list li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--blue)}
+.meet__note{margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--blue-line);color:var(--sub);font-weight:400;font-size:13.5px}
+@media (max-width:760px){.bubble.meet__bubble{padding:14px 16px;font-size:14px}.bubble.meet__bubble::after{left:calc(50% - 6px);top:-7.5px;transform:rotate(135deg)}}
+@media (max-width:560px){.meet__list{grid-template-columns:minmax(0,1fr)}}
 .rf__who .fai.rf__face{display:inline-block;width:28px;height:24px;vertical-align:-7px;margin-right:4px;filter:drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff)}
 .eq__foot{display:flex;align-items:center;gap:24px}
 .eq__foot .eq__note{flex:1;min-width:0}
@@ -1115,21 +1151,23 @@ th .fai.th-face{display:inline-block;width:36px;height:31px;vertical-align:middl
   .flow li > span:not(.ic){align-self:start}
 }
 
-/* ===== 行き来の移動バナー（てまへらし ⇄ フォームAIくん） ===== */
-.xbn{display:flex;justify-content:center;align-items:center;gap:14px;height:46px;box-sizing:border-box;padding:0 16px;background:#0000FF;color:#fff;font-family:inherit;line-height:1.35;text-decoration:none;white-space:nowrap;view-transition-name:xbn;transition:background-color .2s}
-.xbn:hover{background:#0000C4;color:#fff}
-.xbn:focus-visible{outline:3px solid #FFEE4A;outline-offset:-5px}
-.xbn .xbn__mk{display:flex;align-items:center;justify-content:center;width:36px;height:34px;flex:none;background:#fff}
-.xbn .xbn__mk svg{display:block;width:29px;height:25px;margin:0}
-.xbn .xbn__tx{display:flex;align-items:baseline;gap:12px;min-width:0}
-.xbn .xbn__tx small{font-size:13px;font-weight:700;color:#fff}
-.xbn .xbn__tx b{font-size:17px;font-weight:700;color:#FFEE4A}
-.xbn .xbn__go{display:flex;align-items:center;gap:7px;height:30px;padding:0 14px;flex:none;background:#fff;color:#0000FF;font-size:12.5px;font-weight:700}
-.xbn .xbn__go::after{content:"";border-left:7px solid currentColor;border-block:4.5px solid transparent}
-@media(max-width:600px){.xbn{justify-content:flex-start;gap:10px;padding:0 12px}.xbn .xbn__tx{flex-direction:column;align-items:flex-start;gap:0;margin-right:auto}.xbn .xbn__tx small{font-size:10.5px}.xbn .xbn__tx b{font-size:14.5px}.xbn .xbn__go{padding:0 10px;font-size:11.5px}}
-@media(max-width:350px){.xbn{gap:8px;padding:0 8px}.xbn .xbn__tx small{font-size:9.5px}.xbn .xbn__go{padding:0 8px;gap:5px}}
-@media print{.xbn{display:none}}
+/* ===== 行き来のカード（てまへらし ⇄ フォームAIくん） ===== */
+.xc{display:flex;flex:none;align-items:center;gap:9px;height:46px;box-sizing:border-box;padding:0 12px 0 7px;border:1.5px solid #0000FF;background:#fff;box-shadow:2px 2px 6px rgba(0,0,60,.14);font-family:inherit;line-height:1.3;text-align:left;text-decoration:none;white-space:nowrap;transition:background-color .2s}
+.xc:hover{background:#ECF4FC}
+.xc:focus-visible{outline:3px solid #0000FF;outline-offset:2px}
+.xc .xc__mk{display:flex;flex:none;align-items:center;justify-content:center;width:32px;height:32px}
+.xc .xc__mk svg{display:block;width:100%;height:100%;margin:0}
+.xc .xc__tx{display:flex;flex-direction:column}
+.xc .xc__tx small{font-size:10.5px;font-weight:700;color:#595959}
+.xc .xc__tx b{font-size:14px;font-weight:700;color:#0000FF}
+.xc::after{content:"";margin-left:1px;border-left:7px solid #0000FF;border-block:4.5px solid transparent}
+@media(max-width:599px){.xc{gap:6px;height:42px;padding:0 9px 0 5px}.xc .xc__mk{width:26px;height:26px}.xc .xc__tx small{display:none}.xc .xc__tx b{font-size:12px}.xc::after{display:none}}
+@media(max-width:359px){.xc{flex-direction:column;justify-content:center;gap:1px;height:46px;padding:2px 5px}.xc .xc__mk{width:24px;height:23px}.xc .xc__tx b{font-size:9px;line-height:1.2}}
+@media print{.xc{display:none}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.hd__in .xc{margin-right:auto}
+@media(min-width:1024px) and (max-width:1199px){.hd__in .xc{gap:7px;padding:0 9px 0 6px}.hd__in .xc .xc__mk{width:26px;height:26px}.hd__in .xc .xc__tx small{display:none}.hd__in .xc .xc__tx b{font-size:13px}.hd__in .xc::after{display:none}}
+@media(max-width:599px){.hd__in{gap:8px}}
 
 /* ===== 本体サイト（temaherashi.com）と同じ「私について」「無料相談」 ===== */
 .m-tm{--b:#0000FF;--bh:#0000C4;--k:#0A0F2C;--t:#161B2E;--m:#4B5470;--g1:#F4F6FC;--g2:#E6EAF5;--g3:#D5DBEC;--g4:#A3ACC6;--g5:#6F7896;--pl:#EEF3FF;--pl2:#DCE6FF;--r:#E60000;--ord:#B4500F;--sh:0 14px 34px -16px rgba(0,0,90,.34),0 2px 6px rgba(0,0,60,.10);--sh2:0 24px 48px -18px rgba(0,0,120,.40),0 4px 10px rgba(0,0,60,.12);--ease:cubic-bezier(.22,.8,.24,1);color:var(--t);font-size:16px;line-height:1.85}
@@ -1322,6 +1360,10 @@ th .fai.th-face{display:inline-block;width:36px;height:31px;vertical-align:middl
 .m-pj-note{margin-top:16px;text-align:center;font-size:15px;color:var(--m)}
 .m-pj-note b{color:var(--b)}
 @media(max-width:700px){.m-pj-st{grid-template-columns:minmax(0,1fr);gap:18px}.m-pj-st li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 14px;text-align:left;padding:0;align-items:start}.m-pj-ic{width:62px;height:62px;margin:0}.m-pj-ic svg{width:30px;height:30px}.m-pj-st b{margin-top:2px}.m-pj-st li>.m-pj-ic{grid-column:1;grid-row:1/span 3}.m-pj-st li>b,.m-pj-st li>small,.m-pj-st li>.m-pj-tg{grid-column:2}.m-pj-st li>.m-pj-tg{justify-self:start}.m-pj-st li:not(:last-child)::before{top:66px;bottom:-16px;left:30px;right:auto;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--b) 0 7px,transparent 7px 13px)}.m-pj-st li:not(:last-child)::after{display:none}.m-pj-tg{margin-top:6px}}
+/* 流れの図：ステップ2だけ色を変える */
+#contact .m-pj-st li:nth-child(2) .m-pj-ic{background:var(--orange-pale);border-color:var(--orange)}
+#contact .m-pj-st li:nth-child(2) .m-pj-ic em{background:var(--orange)}
+#contact .m-pj-st li:nth-child(2) .m-pj-tg{background:var(--orange);border-color:var(--orange);color:#fff}
 /* フォームAIくんページ用の調整 */
 .m-ct3 svg{width:22px;height:22px}
 .m-pj-ic .fai{width:64px;height:56px;margin-top:2px}
@@ -1335,8 +1377,7 @@ th .fai.th-face{display:inline-block;width:36px;height:31px;vertical-align:middl
 .m-fbox{scroll-margin-top:120px}
 @media(max-width:700px){.m-pj-ic .fai{width:50px;height:44px}}
 
-html{scroll-padding-top:128px}
-@media(max-width:920px){.hd__in{height:60px}html{scroll-padding-top:114px}.nav{max-height:calc(100vh - 107px);max-height:calc(100dvh - 107px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:1023px){.hd__in{height:60px}html{scroll-padding-top:74px}.nav{max-height:calc(100vh - 61px);max-height:calc(100dvh - 61px);overflow-y:auto;overscroll-behavior:contain}}
 .ft__tm{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);max-width:560px;margin-inline:auto}
 .ft__tm span{color:var(--mute)}
 .tmband{padding:8px 0 64px}
@@ -1344,13 +1385,13 @@ html{scroll-padding-top:128px}
 .tmband .tmband__logo{margin:0 auto 16px;height:32px}
 .tmband h2{margin:0;color:var(--k);font-size:clamp(21px,2.4vw,30px);line-height:1.45}
 .tmband__lead{margin-top:10px!important;color:var(--m)}
-.tmband ul.tmband__list{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 28px;text-align:left}
+.tmband ul.tmband__list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 28px;text-align:left}
 .tmband__list a{display:block;height:100%;padding:14px 16px;border:1px solid var(--g3);border-top:4px solid var(--b);text-decoration:none;background:#fff;transition:background .2s}
 .tmband__list a:hover{background:var(--pl)}
 .tmband__list b{display:block;color:var(--b);font-size:16px;line-height:1.5}
 .tmband__list b::after{content:"";display:inline-block;margin-left:8px;border-left:7px solid currentColor;border-block:4.5px solid transparent}
 .tmband__list span{display:block;margin-top:4px;color:var(--m);font-size:13.5px;line-height:1.7}
-@media(max-width:920px){.tmband ul.tmband__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.tmband ul.tmband__list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.tmband ul.tmband__list{grid-template-columns:minmax(0,1fr)}.tmband__top{width:100%}}
 
 /* 私について・無料相談の見出しと区切り線は、本体サイトと同じ形にする */
@@ -1417,9 +1458,9 @@ html{scroll-padding-top:128px}
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="hd">
-  <a class="xbn" href="https://temaherashi.com/"><span class="xbn__mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11.2 12 4l9 7.2V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="#0000FF"/></svg></span><span class="xbn__tx"><small>営業・見積・顧客対応の自動化は</small><b>てまへらし</b></span><span class="xbn__go">トップへ</span></a>
   <div class="wrap hd__in">
     <a class="logo" href="#top" aria-label="フォームAIくん トップへ"><svg class="fai logo__face" aria-hidden="true"><use href="#fai-face"/></svg><span class="logo__txt"><span class="logo__name">フォームAIくん</span><span class="logo__by">by <span class="logo__box">てまへらし。</span></span></span></a>
+    <a class="xc" href="https://temaherashi.com/"><span class="xc__mk" aria-hidden="true"><svg viewBox="0 0 1319 1319"><rect width="1319" height="1319" fill="#0000FF"/><path d="M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z" fill="#fff"/></svg></span><span class="xc__tx"><small>業務のAI自動化支援</small><b>てまへらし</b></span></a>
     <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
       <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="currentColor" stroke-width="2"/></svg>
     </button>
@@ -1445,7 +1486,7 @@ html{scroll-padding-top:128px}
   <div class="wrap">
     <div class="hero__grid">
       <div>
-        <p class="eyebrow"><span><span class="nw">自社開発AI</span><wbr><span class="nw">「フォームAIくん」で、</span><wbr><span class="nw">BtoBフォーム営業を</span><wbr><span class="nw">完全代行</span></span></p>
+        <p class="eyebrow"><span><span class="nw">自社開発AI</span><wbr><span class="nw">「フォームAIくん」が、</span><wbr><span class="nw">BtoBフォーム営業を</span><wbr><span class="nw">完全代行</span></span></p>
         <h1 id="heroTitle"><span>お問い合わせフォーム営業、</span><span>丸ごと代行。</span></h1>
         
         <p class="hero__lead">フォームAIくんが、相手企業のサイトを読んで一社ずつ文面を調整し、<span class="nw">問い合わせ</span>フォームから送ります。</p>
@@ -1460,7 +1501,7 @@ html{scroll-padding-top:128px}
         <div class="visual">
           <img src="hero.webp" width="1536" height="1024" decoding="async" fetchpriority="high"
              alt="概念図：画面の上から顔を出したフォームAIくんが、相手企業を調べて、工場・飲食店・物流倉庫の問い合わせフォームへ営業文を送り、返信が担当者のパソコンに届く流れ">
-          <p class="visual__say">ぼくに任せて！</p>
+          <p class="visual__say">BtoBフォーム営業は<br>ぼくに任せて！</p>
         </div>
       </div>
     </div>
@@ -1469,17 +1510,17 @@ html{scroll-padding-top:128px}
       <p class="stats__pick">成果報酬型とサブスク型　選べる</p>
       <div class="stat">
         <p class="stat__head">成果報酬型</p>
-        <p class="stat__val"><span>アポ獲得1件</span>10,000<span>円</span></p>
+        <p class="stat__val"><span>アポ獲得1件</span>15,000<span>円</span></p>
         <p class="stat__note">面談・商談の<wbr>日程調整が<wbr>完了したら<span class="nw">（税込）</span></p>
       </div>
       <div class="stat">
         <p class="stat__head">サブスク型</p>
-        <p class="stat__val"><span>月</span>19,800<span>円〜</span></p>
-        <p class="stat__note">200件/日プラン<wbr><span class="nw">（税込・運用込み）</span></p>
+        <p class="stat__val"><span>月</span>29,800<span>円〜</span></p>
+        <p class="stat__note">5,000件/月プラン<wbr><span class="nw">（税込・運用込み）</span></p>
       </div>
       <div class="stat">
         <p class="stat__head">送信数</p>
-        <p class="stat__val stat__val--range">4,000〜30,000<span>件/月</span></p>
+        <p class="stat__val stat__val--range">5,000〜30,000<span>件/月</span></p>
         <p class="stat__note">サブスク型・<wbr>送信確認済みベース<span class="nw">（営業日20日）</span></p>
       </div>
     </div>
@@ -1492,13 +1533,25 @@ html{scroll-padding-top:128px}
     <div class="shead">
       <div class="shead__main">
         <p class="chip"><b>01</b>サービス</p>
-        <h2 class="stitle" id="t-service">見込み客リストの<wbr>準備から、<wbr>返信の<wbr>振り分けまで。</h2>
+        <h2 class="stitle" id="t-service">見込み客リストの<wbr>準備から、<wbr>日常の<wbr>運用まで。</h2>
       </div>
       <span class="logo" aria-hidden="true"><svg class="fai logo__face" aria-hidden="true"><use href="#fai-face"/></svg><span class="logo__txt"><span class="logo__name">フォームAIくん</span><span class="logo__by">by <span class="logo__box">てまへらし。</span></span></span></span>
     </div>
+    <p class="lead meet__hit"><span class="lead__hit"><span class="nw">「フォームAIくん」は、</span><wbr><span class="nw">てまへらしが開発した</span><strong><span class="mk">BtoBフォーム営業<wbr>特化AI</span>です。</strong></span></p>
     <div class="meet">
       <figure class="meet__fig"><svg class="fai fai--lg" aria-hidden="true"><use href="#fai-point"/></svg><figcaption>フォームAIくん<small>by てまへらし。</small></figcaption></figure>
-      <p class="lead"><span class="lead__hit"><span class="nw">「フォームAIくん」は、</span><wbr><span class="nw">てまへらしが開発した</span><strong><span class="mk">BtoBフォーム営業<wbr>特化AI</span>です。</strong></span><b>見込み客リストの精査</b>、送信先の判定、<b>営業文の個別化</b>、問い合わせフォームへの<b>入力・送信</b>、結果の記録・通知、<b>返信の振り分け・転送</b>まで行います。<b>当方が用意するリスト</b>のほか、<span class="mk">お客様の持ち込みリストにも対応</span>します。</p>
+      <div class="bubble bubble--l meet__bubble">
+        <p class="meet__ttl">ぼくができること</p>
+        <ul class="meet__list">
+          <li>見込み客リストの精査</li>
+          <li>送信先の判定</li>
+          <li>営業文の個別化</li>
+          <li>問い合わせフォームへの<wbr>入力・送信</li>
+          <li>結果の記録・通知</li>
+          <li>返信の振り分け・転送</li>
+        </ul>
+        <p class="meet__note"><b>当方が用意するリスト</b>のほか、<span class="mk">お客様の持ち込みリストにも対応</span>します。</p>
+      </div>
     </div>
 
     <p class="focus"><span>リスト作りも、送信も、返信の振り分けもお任せ。</span><span class="focus__main"><span>お客様は、</span><strong><span>返信・</span><span>日程調整・</span><span>商談</span></strong><span>に集中するだけ。</span></span></p>
@@ -1588,7 +1641,7 @@ html{scroll-padding-top:128px}
       </div>
     </div>
 
-    <div class="stephead"><h3 class="h3">Step2　返信が届いてから</h3><p class="say"><svg class="fai fai--sm" aria-hidden="true"><use href="#fai-sort"/></svg><span class="bubble bubble--l">人からの返信だけ、<wbr>お届けします！</span></p></div>
+    <div class="stephead"><h3 class="h3">Step2　返信が届いてから</h3><p class="say"><svg class="fai fai--sm" aria-hidden="true"><use href="#fai-sort"/></svg><span class="bubble bubble--l">大事な返信だけを、<wbr><span class="nw">自動返信の山から</span><wbr>取り出します！</span></p></div>
     <div class="fc fc--reply" role="group" aria-label="営業専用アドレスに届いた返信について、人からの返信かを判定し、YESなら普段のアドレスへ転送して、お客様が返信と日程調整を行う。自動返信（NO）なら転送しない">
       <div class="fc__grid">
         <div class="fc__box"><svg aria-hidden="true"><use href="#i-mail"/></svg><b>営業専用<wbr>アドレスに<br>返信が届く</b></div>
@@ -1747,14 +1800,14 @@ html{scroll-padding-top:128px}
     <p class="lead">アポの獲得数に応じてお得な型が変わるため、お好きな方を選べます。<span class="mk">いつでも切り替え可能</span>で、<span class="nw">切り替え</span>は次の利用サイクルから適用します。</p>
 
     <ul class="notes" style="margin:0 0 24px">
-      <li class="free"><svg class="fai free__fai" aria-hidden="true"><use href="#fai-ok"/></svg><span class="free__tag">どちらの型でも</span><span class="free__ttl">初期設定費用が<span class="mk">当面無料</span></span><span class="free__price"><span class="sr">通常</span><s>通常30,000円</s><span aria-hidden="true">→</span><b>0<small>円</small></b></span></li>
+      <li class="free"><svg class="fai free__fai" aria-hidden="true"><use href="#fai-ok"/></svg><span class="free__tag">どちらの型でも</span><span class="free__ttl">初期設定費用が<span class="mk">当面無料</span></span><span class="free__price"><s>通常30,000円</s><span aria-hidden="true">→</span><b>0<small>円</small></b></span></li>
     </ul>
 
     <div class="types">
       <article class="type">
         <div class="type__head">
           <h3 class="type__name">成果報酬型</h3>
-          <p class="type__price"><span>アポ獲得1件</span>10,000<span>円</span></p>
+          <p class="type__price"><span>アポ獲得1件</span>15,000<span>円</span><span class="type__half">相場の半額</span></p>
         </div>
         <div class="type__body">
           <span class="type__tag">まず始めるときにおすすめ</span>
@@ -1763,17 +1816,18 @@ html{scroll-padding-top:128px}
             <div class="eg__item">
               <h4>料金が発生するまで</h4>
               <ol class="eg__steps">
+                <li><b class="eg__who">フォームAIくん</b><span>日々のフォーム営業<wbr>（文面調整・送信）</span><em>0円</em></li>
                 <li><b class="eg__who eg__who--them">営業先</b><span>人からの返信が届く</span><em>0円</em></li>
                 <li><b class="eg__who">フォームAIくん</b><span>普段のアドレスへ<wbr>転送</span><em>0円</em></li>
                 <li><b class="eg__who eg__who--you">お客様</b><span>返信・日程調整</span><em>0円</em></li>
-                <li class="is-on"><b class="eg__who eg__who--you">お客様</b><span>日程調整が完了<wbr>＝アポ獲得</span><em>10,000円</em></li>
+                <li class="is-on"><b class="eg__who eg__who--you">お客様</b><span>日程調整が完了<wbr>＝アポ獲得</span><em>15,000円</em></li>
               </ol>
               <p class="eg__note">面談・商談の実施や、成約の有無は問いません。金額は税込です。</p>
             </div>
             <div class="eg__item">
               <h4>成果にならないもの（対象外）</h4>
               <ul class="eg__chips eg__chips--no">
-                <li>自動返信</li><li>営業お断りの返信</li><li>クレーム</li><li>既存顧客・商談中の先とのアポ</li><li class="eg__wide">送信日から180日を過ぎて日程調整が完了したアポ</li>
+                <li>自動返信</li><li>営業お断りの返信</li><li>クレーム</li><li>既存顧客・商談中の先とのアポ</li><li class="eg__wide">送信日から90日を過ぎて日程調整が完了したアポ</li>
               </ul>
             </div>
             <p class="eg__zero"><span>アポがなければ、お支払いは</span><span><b>0</b>円</span></p>
@@ -1783,7 +1837,7 @@ html{scroll-padding-top:128px}
       <article class="type">
         <div class="type__head">
           <h3 class="type__name">サブスク型</h3>
-          <p class="type__price"><span>月</span>19,800<span>円〜</span></p>
+          <p class="type__price"><span>月</span>29,800<span>円〜</span><small class="type__vs">相場の3分の1以下</small></p>
         </div>
         <div class="type__body">
           <span class="type__tag">獲得が安定してきたらおすすめ</span>
@@ -1797,12 +1851,12 @@ html{scroll-padding-top:128px}
                 <tr><th scope="col">プラン</th><th scope="col">1日あたりの<wbr>送信数</th><th scope="col">月額<wbr>（税込）</th><th scope="col">1件<wbr>あたり</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">4,000件/月</th><td>200件</td><td><span class="price">19,800<span>円</span></span></td><td>4.95円</td></tr>
-                <tr><th scope="row">8,000件/月</th><td>400件</td><td><span class="price">34,800<span>円</span></span></td><td>4.35円</td></tr>
-                <tr><th scope="row">12,000件/月</th><td>600件</td><td><span class="price">49,800<span>円</span></span></td><td>4.15円</td></tr>
-                <tr><th scope="row">16,000件/月</th><td>800件</td><td><span class="price">64,800<span>円</span></span></td><td>4.05円</td></tr>
-                <tr><th scope="row">20,000件/月</th><td>1,000件</td><td><span class="price">79,800<span>円</span></span></td><td>3.99円</td></tr>
-                <tr><th scope="row">30,000件/月</th><td>1,500件</td><td><span class="price">109,800<span>円</span></span></td><td>3.66円</td></tr>
+                <tr><th scope="row">5,000件/月</th><td>250件</td><td><span class="price">29,800<span>円</span></span></td><td>5.96円</td></tr>
+                <tr><th scope="row">10,000件/月</th><td>500件</td><td><span class="price">49,800<span>円</span></span></td><td>4.98円</td></tr>
+                <tr><th scope="row">15,000件/月</th><td>750件</td><td><span class="price">69,800<span>円</span></span></td><td>4.65円</td></tr>
+                <tr><th scope="row">20,000件/月</th><td>1,000件</td><td><span class="price">89,800<span>円</span></span></td><td>4.49円</td></tr>
+                <tr><th scope="row">25,000件/月</th><td>1,250件</td><td><span class="price">109,800<span>円</span></span></td><td>4.39円</td></tr>
+                <tr><th scope="row">30,000件/月</th><td>1,500件</td><td><span class="price">129,800<span>円</span></span></td><td>4.33円</td></tr>
               </tbody>
             </table>
           </div>
@@ -1811,12 +1865,30 @@ html{scroll-padding-top:128px}
             <li>月の送信数は営業日20日で換算。送信数は目安（誤差±5%）です。</li>
             <li>金額は運用込みで、すべて税込です。</li>
           </ul>
-          <p class="eg__zero eg__zero--end"><span>送信が多いほどお得。1件あたり最安</span><span><b>3.66</b>円</span></p>
+          <p class="eg__zero eg__zero--end"><span>送信が多いほどお得。1件あたり最安</span><span><b>4.33</b>円</span></p>
         </div>
       </article>
     </div>
 
 
+
+    <h3 class="h3 cx__h">比較例（送信数<span class="nw">10,000件/月</span>の場合）</h3>
+    <table class="cx" aria-label="料金の比較例">
+      <thead>
+        <tr><td></td><th scope="col">例1</th><th scope="col">例2</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">反応率 × <span class="nw">アポ獲得率</span></th><td>0.1% × 30%</td><td>0.15% × 40%</td></tr>
+        <tr><th scope="row">アポ数（期待値）</th><td>3件</td><td>6件</td></tr>
+        <tr><th scope="row">成果報酬型<small>15,000円 × アポ数</small></th><td class="is-win">45,000円</td><td>90,000円</td></tr>
+        <tr><th scope="row">サブスク型<small>10,000件/月プラン</small></th><td>49,800円</td><td class="is-win">49,800円</td></tr>
+        <tr class="cx__res"><th scope="row">お得なのは</th><td>成果報酬型<span>4,800円お得</span></td><td>サブスク型<span>40,200円お得</span></td></tr>
+      </tbody>
+    </table>
+    <p class="eg__zero eg__sum"><span>月<b>4</b>件以上のアポ獲得で、</span><span>サブスクがお得！</span></p>
+    <ul class="notes">
+      <li>反応率・アポ獲得率は計算のための仮定です。成果を保証するものではありません。金額は税込です。</li>
+    </ul>
 
     <details class="fine"><summary>サブスク型の条件</summary>
     <dl class="dl" style="margin-top:22px">
@@ -1828,12 +1900,10 @@ html{scroll-padding-top:128px}
     </details>
     <details class="fine" id="performance"><summary>成果報酬型の条件</summary>
     <dl class="dl">
-      <div><dt>成果報酬</dt><dd>アポ獲得1件あたり10,000円（税込）</dd></div>
+      <div><dt>成果報酬</dt><dd>アポ獲得1件あたり15,000円（税込）</dd></div>
       <div><dt>成果の定義</dt><dd>当サービスで送信した先との、面談・商談の日程調整が完了した時点で、アポ獲得（成果）が成立します。面談・商談の実施や、成約の有無は問いません。</dd></div>
-      <div><dt>発生する時点</dt><dd>アポ獲得が成立した時点（日程調整の完了時）で発生します。</dd></div>
-      <div><dt>対象期間</dt><dd>送信日から180日以内に日程調整が完了したアポが対象です。</dd></div>
+      <div><dt>対象期間</dt><dd>送信日から90日以内に日程調整が完了したアポが対象です。</dd></div>
       <div><dt>対象外</dt><dd>自動返信／営業お断りの返信／クレーム／送信時点で既存顧客・商談中だった先とのアポ</dd></div>
-      <div><dt>日程調整</dt><dd>お客様にご担当いただきます。</dd></div>
       <div><dt>成果の確認方法</dt><dd>月次でアポの一覧をご提出いただき、当方の送信記録と人からの返信の記録に突き合わせて確定します。</dd></div>
       <div><dt>お支払い</dt><dd>月次の確認で確定した成果報酬を、翌月末日までにお支払いいただきます。</dd></div>
       <div><dt>契約の終了</dt><dd>どちらからでも、1か月前までのご通知で終了できます。</dd></div>
@@ -1845,7 +1915,7 @@ html{scroll-padding-top:128px}
     <dl class="dl">
       <div><dt>初期設定費用</dt><dd>成果報酬型・サブスク型とも、通常30,000円（税込）のところ、当面は無料</dd></div>
       <div><dt>送信の名義</dt><dd>送信は、お客様の名義で行います。</dd></div>
-      <div><dt>返信の振り分け・転送</dt><dd>人からの返信は、お客様の普段お使いのアドレスへ転送します。自動返信は転送しません。</dd></div>
+      <div><dt>返信の振り分け・転送</dt><dd>人からの返信のみ、お客様の普段お使いのアドレスへ転送します。自動返信は転送しません。</dd></div>
       <div><dt>メール連携</dt><dd>営業専用メールボックスは読み取りのみで利用し、返信の振り分けと記録、運用状況と営業先からの反応の確認に使います。普段お使いのメールボックスには人からの返信を投入するだけで、中身は読みません。パスワードはお預かりせず、メール本文は保存しません。連携はいつでも解除できます。</dd></div>
       <div><dt>返信・日程調整</dt><dd>返信、日程調整、商談、契約は、お客様にご担当いただきます。</dd></div>
       <div><dt>配信停止</dt><dd>配信停止の依頼があった企業は送信対象外として記録し、以後は送りません。</dd></div>
@@ -1878,25 +1948,26 @@ html{scroll-padding-top:128px}
           <tr><th scope="col">比較項目</th><th scope="col"><svg class="fai th-face" aria-hidden="true"><use href="#fai-face"/></svg><span class="nw">フォームAIくん</span></th><th scope="col">一般的な<br>フォーム営業代行</th></tr>
         </thead>
         <tbody>
+          <tr class="is-key"><th scope="row">送信1件<wbr>あたり<br>（サブスク型）</th><td><span class="rate">◎</span><span class="mk">4.33〜5.96円/件</span><strong class="cmp__half">相場の3分の1以下</strong></td><td><span class="rate">△</span>20.1円/件<span class="nw">（他社23社平均＊）</span></td></tr>
+          <tr class="is-key"><th scope="row">アポ1件<wbr>あたり<br>（成果報酬型）</th><td><span class="rate">◎</span><span class="mk">15,000円</span><strong class="cmp__half">相場の半額</strong></td><td><span class="rate">△</span>30,000円〜</td></tr>
           <tr><th scope="row">料金体系</th><td><span class="rate">◎</span>成果報酬型とサブスク型を選べて<span class="mk nw">切り替え可能</span></td><td><span class="rate">△</span>料金の型を選べない場合がある</td></tr>
-          <tr><th scope="row">アポが<wbr>ないとき</th><td><span class="rate">◎</span>成果報酬型なら<span class="mk">0円</span></td><td><span class="rate">△</span>アポがなくても月額がかかる場合がある</td></tr>
-          <tr><th scope="row">返信の<wbr>受け取り</th><td><span class="rate">◎</span>人からの返信だけが普段の受信トレイへ届く</td><td><span class="rate">△</span>返信の振り分けは自分で行う場合がある</td></tr>
-          <tr class="is-key"><th scope="row">送信1件<wbr>あたり<br>（サブスク型）</th><td><span class="rate">◎</span><span class="mk">3.66〜4.95円/件</span></td><td><span class="rate">△</span>16.6円/件（他社18社平均値）</td></tr>
-          <tr class="is-key"><th scope="row">アポ1件<wbr>あたり<br>（成果報酬型）</th><td><span class="rate">◎</span><span class="mk">10,000円</span><span class="nw">（相場の3分の1）</span></td><td><span class="rate">△</span>30,000円〜</td></tr>
-          <tr><th scope="row">運用の手間</th><td><span class="rate">◎</span>初期設定から日々の運用まで完全代行。お客様は返信・日程調整・商談に集中</td><td><span class="rate">△</span>返信の振り分けまで無いことが多い</td></tr>
           <tr><th scope="row">初期費用</th><td><span class="rate">◎</span><span class="mk">当面無料</span><span class="nw">（通常30,000円）</span></td><td><span class="rate">△</span>数万円</td></tr>
           
           <tr><th scope="row">リスト</th><td><span class="rate">◎</span><span class="mk">精査済<b class="cmp__num nw">50<small>万</small></b>社分リストを用意</span><span class="nw">（持ち込み可）</span></td><td><span class="rate">◯</span>用意済みまたは持ち込み</td></tr>
           <tr><th scope="row">文面個別化</th><td><span class="rate">◎</span>相手サイトを読み、<span class="mk">AIで営業文を個別調整</span></td><td><span class="rate">△</span>全件同じ文面の場合がある</td></tr>
+          <tr><th scope="row">運用の手間</th><td><span class="rate">◎</span>初期設定から日々の運用まで完全代行。お客様は返信・日程調整・商談に集中</td><td><span class="rate">△</span>返信の振り分けまで無いことが多い</td></tr>
+          <tr><th scope="row">返信の<wbr>受け取り</th><td><span class="rate">◎</span>人からの返信だけが普段の受信トレイへ届く</td><td><span class="rate">△</span>返信の振り分けは自分で行う場合がある</td></tr>
+          <tr><th scope="row">アポが<wbr>ないとき</th><td><span class="rate">◎</span>成果報酬型なら<span class="mk">0円</span></td><td><span class="rate">△</span>アポがなくても月額がかかる場合がある</td></tr>
           <tr><th scope="row">送信数の数え方</th><td><span class="rate">◎</span>送信確認済み件数</td><td><span class="rate">△</span>試行・リクエスト数の場合がある</td></tr>
           <tr><th scope="row">安全配慮</th><td><span class="rate">◎</span>営業お断り先に送らない／再送しない／ボット認証やCAPTCHAを突破しない</td><td><span class="rate">△</span>サービスにより異なる</td></tr>
         </tbody>
       </table>
     </div>
     <ul class="notes">
-      <li>他社欄の送信1件あたりは他社18社の平均値、そのほかはフォーム営業代行の一般的な傾向です。内容はサービスにより異なります。</li>
+      <li>他社欄は、フォーム営業代行の一般的な傾向です。内容はサービスにより異なります。</li>
       
       <li>フォームAIくんの単価は、送信1件あたりがサブスク型、アポ1件あたりが成果報酬型の条件です（税込）。</li>
+      <li>＊2027年1月時点、公式サイトで送信単価を確認できたフォーム営業代行23社（AI・ロボット・人の併用および人の手による代行を含む）の公表最低単価の平均。税別表記の単価は税込に換算。初期費用・月額固定費は含みません。自社で操作するツールおよびメール専用の配信代行は除きます。当社調べ。</li>
     </ul>
     <p class="sfoot">© 2026 てまへらし<b>4</b></p>
   </div>
@@ -1935,7 +2006,6 @@ html{scroll-padding-top:128px}
           <ol class="scope__flow" aria-label="返信、日程調整（完了でアポ獲得）、商談、契約"><li>返信</li><li>日程調整</li><li>商談</li><li>契約</li></ol>
           <p class="scope__grp">ご用意いただくもの</p>
           <ul class="scope__tiles">
-            <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg></i><span>送信対象外リスト<small>既存のお客様・商談中の先など</small></span></li>
             <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></i><span>営業専用メールアドレス</span></li>
             <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 15l6-6M10 6.5l2-2a4.2 4.2 0 016 6l-2 2M14 17.500l-2 2a4.200 4.200 0 01-6-6l2-2"/></svg></i><span>メール連携へのご同意<small>営業専用と普段のメールアドレス</small></span></li>
             <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 14l2.5 2.5L16 12"/></svg></i><span>文面のご協議・ご承認<small>初期設定時</small></span></li>
@@ -1971,7 +2041,7 @@ html{scroll-padding-top:128px}
             <figcaption>プロフィールアイコン</figcaption>
           </figure>
           <div class="m-ab-tx">
-            <p>プログラミングとAIの知識を活かし、営業・見積・顧客対応など、日々の仕事に合った自動化の仕組みをご提案します。フォーム営業を代行する「フォームAIくん」も、そのひとつです。</p>
+            <p>プログラミングとAIの知識・経験を活かし、営業・見積・顧客対応など、日々の仕事に合った自動化の仕組みをご提案します。</p>
             <p>大切にしているのは、技術を見せることより、日々の仕事が本当に楽になること。お話を聞くところから、提案、開発、使い方の説明、導入後の運用まで、私が直接お手伝いします。</p>
             <p>仕事に追われる時間が少し減って、家族との時間や好きなことが増える。そんな変化を、一緒につくっていきたいと思っています。</p>
           </div>
@@ -2044,9 +2114,9 @@ html{scroll-padding-top:128px}
     <div class="m-tm">
     <div class="m-pj-steps" role="group" aria-label="ご相談から送信開始までの流れ"><h3>ご相談から送信開始まで</h3><ol class="m-pj-st">
       <li><span class="m-pj-ic" aria-hidden="true"><em>1</em><svg class="fai" aria-hidden="true"><use href="#fai-hello"/></svg></span><b>無料相談</b><small>商材と、<wbr>いまの営業を<wbr>お聞きします。</small><span class="m-pj-tg">無料</span></li>
-      <li><span class="m-pj-ic" aria-hidden="true"><em>2</em><svg class="fai" aria-hidden="true"><use href="#fai-write"/></svg></span><b>お申し込み</b><small>料金の型を<wbr>決めます。</small><span class="m-pj-tg m-o">2つの料金型</span></li>
-      <li><span class="m-pj-ic" aria-hidden="true"><em>3</em><svg class="fai" aria-hidden="true"><use href="#fai-read"/></svg></span><b>初期設定</b><small>文面のご承認、<wbr>営業専用アドレスと<wbr>送信対象外リストの<wbr>ご用意、<wbr>メール連携。</small><span class="m-pj-tg m-o">当面無料</span></li>
-      <li><span class="m-pj-ic" aria-hidden="true"><em>4</em><svg class="fai" aria-hidden="true"><use href="#fai-send"/></svg></span><b>送信開始</b><small>人からの返信は<wbr>転送し、<wbr>結果は月次で<wbr>シートに共有。<wbr>成果報酬型は<wbr>月次のアポ一覧と<wbr>突き合わせます。</small><span class="m-pj-tg m-o">月19,800円〜／成果報酬</span></li>
+      <li><span class="m-pj-ic" aria-hidden="true"><em>2</em><svg class="fai" aria-hidden="true"><use href="#fai-write"/></svg></span><b>ご契約</b><small>料金体系を<wbr>決めます。</small><span class="m-pj-tg m-o">2つの料金型</span></li>
+      <li><span class="m-pj-ic" aria-hidden="true"><em>3</em><svg class="fai" aria-hidden="true"><use href="#fai-read"/></svg></span><b>初期設定</b><small>文面のご承認、<wbr>営業専用アドレスの<wbr>ご用意、<wbr>メール連携。</small><span class="m-pj-tg m-o">当面無料</span></li>
+      <li><span class="m-pj-ic" aria-hidden="true"><em>4</em><svg class="fai" aria-hidden="true"><use href="#fai-send"/></svg></span><b>送信開始</b><small>人からの返信は<wbr>転送し、<wbr>結果は月次で<wbr>シートに共有。<wbr>成果報酬型は<wbr>月次のアポ一覧と<wbr>突き合わせます。</small><span class="m-pj-tg m-o">月29,800円〜 or 成果報酬</span></li>
     </ol><p class="m-pj-note"><b>ご相談だけで終わっても大丈夫です。</b>内容を確認してから、決めていただけます。</p></div>
 
     <div class="m-fbox" id="formBox">
@@ -2172,7 +2242,6 @@ html{scroll-padding-top:128px}
       <h2 id="t-tmband">フォーム営業のほかの「てま」も、<wbr>てまへらしで。</h2>
       <p class="tmband__lead">フォームAIくんは、てまへらしのサービスのひとつです。営業・見積・顧客対応など、日々の仕事の自動化もご相談いただけます。</p>
       <ul class="tmband__list">
-        <li><a href="https://temaherashi.com/#sv-sales"><b>BtoB営業の自動化</b><span>メールやインスタDMも含めた、営業の仕組みづくり</span></a></li>
         <li><a href="https://temaherashi.com/#sv-quote"><b>見積・提案の自動化</b><span>見積書や提案書の下書きづくり</span></a></li>
         <li><a href="https://temaherashi.com/#sv-cs"><b>顧客対応の自動化</b><span>LINE・ホームページ・メールの一次対応</span></a></li>
         <li><a href="https://temaherashi.com/#flow"><b>開発・導入の料金</b><span>税込4万円から</span></a></li>

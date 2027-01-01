@@ -23,7 +23,7 @@
 :root{--blue:#0000ff;--blue-deep:#0000c4;--blue-pale:#f0f4ff;--blue-soft:#dce3ff;--navy:#141a33;--sub:#434b63;--mute:#636a81;--line:#cfd5e6;--yellow:#ffee4a;
 --ja:"BIZ UDPGothic","Hiragino Kaku Gothic ProN","Yu Gothic Medium","Meiryo",sans-serif;--en:"Jost","Century Gothic","Futura",var(--ja)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:128px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
 body{margin:0;font-family:var(--ja);color:var(--navy);background:#fff;font-size:15.5px;line-height:1.9;overflow-wrap:break-word;line-break:strict}
 a{color:var(--blue)}
 a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
@@ -65,26 +65,27 @@ td.num{text-align:right;white-space:nowrap}
 .ft nav a:hover{color:var(--blue);text-decoration:underline}
 .ft .logo .fai{width:52px;height:44px}
 .ft__copy{margin:18px 0 0;font-family:var(--en);font-size:12px;color:var(--mute)}
-@media(max-width:760px){.nav a:not(.nav__btn){display:none}.nav a.nav__btn{font-size:12.5px;padding:8px 12px}}
-@media(max-width:600px){html{scroll-padding-top:114px}.hd__in{height:60px;padding:0 16px}main{padding:20px 16px 56px}.logo__name{font-size:16px}.logo .fai{width:36px;height:31px}
+@media(max-width:899px){.nav a:not(.nav__btn){display:none}.nav a.nav__btn{font-size:12.5px;padding:8px 12px}}
+@media(max-width:600px){html{scroll-padding-top:74px}.hd__in{height:60px;padding:0 16px}main{padding:20px 16px 56px}.logo__name{font-size:16px}.logo .fai{width:36px;height:31px}
 th,td{padding:7px 9px;font-size:13.5px}tbody th{width:34%}}
 @media print{.hd{position:static}.nav,.ft nav{display:none}}
 
-/* ===== 行き来の移動バナー（てまへらし ⇄ フォームAIくん） ===== */
-.xbn{display:flex;justify-content:center;align-items:center;gap:14px;height:46px;box-sizing:border-box;padding:0 16px;background:#0000FF;color:#fff;font-family:inherit;line-height:1.35;text-decoration:none;white-space:nowrap;view-transition-name:xbn;transition:background-color .2s}
-.xbn:hover{background:#0000C4;color:#fff}
-.xbn:focus-visible{outline:3px solid #FFEE4A;outline-offset:-5px}
-.xbn .xbn__mk{display:flex;align-items:center;justify-content:center;width:36px;height:34px;flex:none;background:#fff}
-.xbn .xbn__mk svg{display:block;width:29px;height:25px;margin:0}
-.xbn .xbn__tx{display:flex;align-items:baseline;gap:12px;min-width:0}
-.xbn .xbn__tx small{font-size:13px;font-weight:700;color:#fff}
-.xbn .xbn__tx b{font-size:17px;font-weight:700;color:#FFEE4A}
-.xbn .xbn__go{display:flex;align-items:center;gap:7px;height:30px;padding:0 14px;flex:none;background:#fff;color:#0000FF;font-size:12.5px;font-weight:700}
-.xbn .xbn__go::after{content:"";border-left:7px solid currentColor;border-block:4.5px solid transparent}
-@media(max-width:600px){.xbn{justify-content:flex-start;gap:10px;padding:0 12px}.xbn .xbn__tx{flex-direction:column;align-items:flex-start;gap:0;margin-right:auto}.xbn .xbn__tx small{font-size:10.5px}.xbn .xbn__tx b{font-size:14.5px}.xbn .xbn__go{padding:0 10px;font-size:11.5px}}
-@media(max-width:350px){.xbn{gap:8px;padding:0 8px}.xbn .xbn__tx small{font-size:9.5px}.xbn .xbn__go{padding:0 8px;gap:5px}}
-@media print{.xbn{display:none}}
+/* ===== 行き来のカード（てまへらし ⇄ フォームAIくん） ===== */
+.xc{display:flex;flex:none;align-items:center;gap:9px;height:46px;box-sizing:border-box;padding:0 12px 0 7px;border:1.5px solid #0000FF;background:#fff;box-shadow:2px 2px 6px rgba(0,0,60,.14);font-family:inherit;line-height:1.3;text-align:left;text-decoration:none;white-space:nowrap;transition:background-color .2s}
+.xc:hover{background:#ECF4FC}
+.xc:focus-visible{outline:3px solid #0000FF;outline-offset:2px}
+.xc .xc__mk{display:flex;flex:none;align-items:center;justify-content:center;width:32px;height:32px}
+.xc .xc__mk svg{display:block;width:100%;height:100%;margin:0}
+.xc .xc__tx{display:flex;flex-direction:column}
+.xc .xc__tx small{font-size:10.5px;font-weight:700;color:#595959}
+.xc .xc__tx b{font-size:14px;font-weight:700;color:#0000FF}
+.xc::after{content:"";margin-left:1px;border-left:7px solid #0000FF;border-block:4.5px solid transparent}
+@media(max-width:599px){.xc{gap:6px;height:42px;padding:0 9px 0 5px}.xc .xc__mk{width:26px;height:26px}.xc .xc__tx small{display:none}.xc .xc__tx b{font-size:12px}.xc::after{display:none}}
+@media(max-width:359px){.xc{flex-direction:column;justify-content:center;gap:1px;height:46px;padding:2px 5px}.xc .xc__mk{width:24px;height:23px}.xc .xc__tx b{font-size:9px;line-height:1.2}}
+@media print{.xc{display:none}}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.hd__in .xc{margin-right:auto}
+@media(max-width:599px){.hd__in{gap:8px}.nav a.nav__btn{display:none}}
 </style>
 </head>
 <body>
@@ -92,9 +93,9 @@ th,td{padding:7px 9px;font-size:13.5px}tbody th{width:34%}}
 <symbol id="fai-face" viewBox="30 0 180 152"><g stroke="none" fill="#000000" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter"><path d="M120 40V25" fill="none" stroke="#141a33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="15" r="9" fill="none" stroke="#141a33" stroke-width="10.5"/><circle cx="120" cy="15" r="9" fill="none" stroke="#ffee4a" stroke-width="5.5"/><rect x="35" y="72" width="20" height="40" rx="10" fill="#0000c4"/><rect x="185" y="72" width="20" height="40" rx="10" fill="#0000c4"/><rect x="46" y="36" width="148" height="114" rx="48" fill="#0000ff"/><path d="M70 51Q82 42.5 101 41.5" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><rect x="61" y="54" width="118" height="81" rx="33" fill="#ffffff"/><ellipse cx="79" cy="109" rx="9.5" ry="5.8" fill="#ff9fb2" opacity=".7"/><ellipse cx="161" cy="109" rx="9.5" ry="5.8" fill="#ff9fb2" opacity=".7"/><ellipse cx="97" cy="89" rx="7.5" ry="10.5" fill="#141a33"/><circle cx="99.8" cy="85" r="2.9" fill="#ffffff"/><ellipse cx="143" cy="89" rx="7.5" ry="10.5" fill="#141a33"/><circle cx="145.8" cy="85" r="2.9" fill="#ffffff"/><path d="M106 104Q120 107 134 104Q132 126 120 126Q108 126 106 104Z" fill="#141a33"/><path d="M112 120Q120 113 128 120Q125 124.5 120 124.5Q115 124.5 112 120Z" fill="#ff9fb2"/></g></symbol>
 </svg>
 <header class="hd">
-  <a class="xbn" href="https://temaherashi.com/"><span class="xbn__mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11.2 12 4l9 7.2V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="#0000FF"/></svg></span><span class="xbn__tx"><small>営業・見積・顧客対応の自動化は</small><b>てまへらし</b></span><span class="xbn__go">トップへ</span></a>
   <div class="hd__in">
     <a class="logo" href="./" aria-label="フォームAIくん トップへ"><svg class="fai" aria-hidden="true"><use href="#fai-face"/></svg><span class="logo__txt"><span class="logo__name">フォームAIくん</span><span class="logo__by">by <span class="logo__box">てまへらし。</span></span></span></a>
+    <a class="xc" href="https://temaherashi.com/"><span class="xc__mk" aria-hidden="true"><svg viewBox="0 0 1319 1319"><rect width="1319" height="1319" fill="#0000FF"/><path d="M252.5 323.5 265.5 460.5C381.5 435.5 585.5 413.5 679.5 403.5C612.5 454.5 531.5 568.5 531.5 712.5C531.5 928.5 729.5 1041.5 938.5 1055.5L985.5 918.5C816.5 909.5 662.5 849.5 662.5 685.5C662.5 566.5 752.5 436.5 873.5 404.5C926.5 392.5 1012.5 392.5 1066.5 391.5L1065.5 263.5C995.5 265.5 885.5 272.5 782.5 280.5C599.5 296.5 434.5 311.5 351.5 318.5C331.5 320.5 292.5 322.5 252.5 323.5Z" fill="#fff"/></svg></span><span class="xc__tx"><small>業務のAI自動化支援</small><b>てまへらし</b></span></a>
     <nav class="nav" aria-label="フォームAIくん">
       <a href="./#service">サービス</a>
       <a href="./#price">料金</a>
